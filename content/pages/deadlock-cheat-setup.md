@@ -8,7 +8,7 @@ slug: "/system-requirements/"
 
 Before you spend money on Deadlock cheat software, do your PC a favor and check it.
 
-The Deadlock cheat setup from Zadeyo has specific Windows security rules and Cloud DMA requirements. A machine that runs Deadlock just fine is not automatically a machine that qualifies.
+Deadlock cheat setup has specific Windows security rules and Cloud DMA requirements. A machine that runs Deadlock just fine is not automatically a machine that qualifies.
 
 The Deadlock license expects the Cloud DMA setup, so this page is not a footnote.
 
@@ -19,7 +19,7 @@ Here's what the product pages actually say.
 
 ## Deadlock cheat Windows 10 and Windows 11 requirements
 
-The main Deadlock listing says Windows 10 and Windows 11 are supported.
+Windows 10 and Windows 11 are supported.
 
 The Cloud DMA page is pickier:
 
@@ -27,7 +27,7 @@ The Cloud DMA page is pickier:
 
 Seeing "Windows 11" in your settings is not the whole check. Confirm it's 64-bit.
 
-They also steer the Hyper-V role toward Windows Pro, Enterprise, or Education, and they want you on the installer notes for the edition you actually have.
+We also steer the Hyper-V role toward Windows Pro, Enterprise, or Education, and we want you on the installer notes for the edition you actually have.
 
 On a different edition? Ask them before you pay.
 
@@ -44,21 +44,21 @@ The Deadlock listing names four settings.
 | TPM | ON |
 | Secure Boot | ON |
 
-Those are requirements on the supplied Deadlock page.
+Those are requirements for this setup.
 
 Don't flip random Windows security switches because a forum comment told you to. That comment was probably about a different product.
 
-Use the provider's current instructions, and confirm your PC already meets the list.
+Use the checklist on this page, and confirm your PC already meets it.
 
 ## CPU virtualization and Hyper-V
 
 Cloud DMA is a Hyper-V setup on one PC.
 
-They want CPU virtualization on: Intel VT-x or AMD-V, enabled in firmware.
+CPU virtualization has to be on: Intel VT-x or AMD-V, enabled in firmware.
 
 The Hyper-V role has to be available for the guided setup.
 
-If you don't know whether virtualization is on, check your motherboard and Windows info, then ask the provider before you start clicking through an installer.
+If you don't know whether virtualization is on, check your motherboard and Windows info, then ask us before you start the installer.
 
 Windows Pro, Enterprise, and Education are the editions they name for that Hyper-V role.
 
@@ -90,7 +90,7 @@ A short list, taken from what they published:
 - [ ] Check the recommended 16 GB RAM level.
 - [ ] Confirm a stable broadband connection.
 - [ ] Review HVCI, Core Isolation, TPM and Secure Boot requirements.
-- [ ] Read the provider's current Cloud DMA instructions.
+- [ ] Read the Cloud DMA instructions on this site.
 - [ ] Confirm the separate GREENWARD, Static Server and AWS purchases.
 
 That last box is the easy one to miss. All three are separate required purchases. They are not inside the displayed Cloud DMA price.
@@ -103,7 +103,7 @@ For the product's access plans and current displayed prices, see the [Deadlock p
 
 And if you've already checked the requirements and want to review the advertised software features, head to the [Deadlock cheats homepage](/).
 
-**Check the supplier's current setup instructions before making any changes to your PC.**
+**Check the setup notes on this page before making any changes to your PC.**
 
 [View the Deadlock product listing](AFFILIATE_LINK_PLACEHOLDER)
 

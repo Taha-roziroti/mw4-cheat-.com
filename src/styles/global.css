@@ -107,7 +107,7 @@ html::-webkit-scrollbar,
 }
 
 #main-content > :first-child:not(#hero) {
-  padding-top: var(--floating-nav-clearance);
+  padding-top: calc(var(--floating-nav-clearance) + 1.75rem);
 }
 
 #hero {

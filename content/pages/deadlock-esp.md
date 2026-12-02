@@ -18,7 +18,7 @@ That's a wide map read. Let's talk about what each line is actually claiming.
 
 Start with hero ESP.
 
-The supplier says it shows hero information, including roles and abilities.
+Hero information includes roles and abilities.
 
 That's more specific than a sticker that just says ESP. They mean hero info, not "trust us, there's an overlay."
 
@@ -39,7 +39,7 @@ This is where the list starts sounding like Deadlock instead of a generic shoote
 
 Lane creep ESP is its own line. Jungle camp timers are another.
 
-Don't assume every ESP function is just a box on a hero. The supplier is advertising creep info and camp timing.
+Don't assume every ESP function is just a box on a hero. Creep info and camp timing are their own reads.
 
 They don't publish the timer intervals or the display controls, so we won't invent them.
 
@@ -91,7 +91,7 @@ Search for Deadlock cheats and you will see wallhack sitting next to ESP like th
 
 People group the words. That does not mean every seller uses them for the same thing.
 
-Zadeyo's page mentions wallhack tools, player ESP, and several specific ESP features. It does not explain every wallhack behavior, or which objects show through geometry.
+Wallhack tools sit next to player ESP and the specific ESP features on this product. That does not spell out every wallhack behavior, or which objects show through geometry.
 
 So we are not going to say it draws every hero, object, and map piece through every wall.
 

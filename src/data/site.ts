@@ -16,7 +16,7 @@ export const TITLE_PREFIX = PLACEHOLDER_COPY.title;
 export const PRODUCT_ID = `${SITE_URL}/#product`;
 
 export const SITE_PURPOSE =
-  'Independent Deadlock cheat guides for features, prices, Cloud DMA, and Windows setup. Checkout happens on the vendor site.';
+  'Deadlock cheat guides for features, prices, Cloud DMA, and Windows setup.';
 
 export const SITE_ABOUT = ['Product guides', 'Feature pages', 'Checkout paths', 'Support', 'Windows PC'] as const;
 

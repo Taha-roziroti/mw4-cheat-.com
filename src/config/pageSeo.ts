@@ -82,7 +82,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/about/': {
     title: 'About placeholder | Publisher disclosure shell',
     description:
-      'Placeholder about page describing who publishes the domain. Add identity notes before you accept traffic.',
+      'Who publishes this domain, what the Deadlock pages cover, and how the screenshots on those pages are checked now.',
   },
   '/guides/system-requirements/': money.requirements,
   '/guides/cloud-dma-setup/': {

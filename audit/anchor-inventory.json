@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T17:49:04.607Z",
-  "count": 354,
+  "generatedAt": "2026-12-02T18:28:56.465Z",
+  "count": 351,
   "anchors": [
     {
       "page": "/about/",
@@ -359,14 +359,6 @@
       "region": "breadcrumb",
       "text": "Home",
       "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/cloud-dma/",
-      "region": "breadcrumb",
-      "text": "Deadlock cheat product and advertised features",
-      "normalized": "deadlock cheat product and advertised features",
       "href": "/",
       "rel": ""
     },
@@ -2085,8 +2077,8 @@
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "product checkout bridge",
-      "normalized": "product checkout bridge",
+      "text": "product checkout",
+      "normalized": "product checkout",
       "href": "/go/",
       "rel": ""
     },
@@ -2120,22 +2112,6 @@
       "text": "account versus hardware enforcement guide",
       "normalized": "account versus hardware enforcement guide",
       "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "pre-checkout support walkthrough",
-      "normalized": "pre-checkout support walkthrough",
-      "href": "/contact/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "independent product guides about page",
-      "normalized": "independent product guides about page",
-      "href": "/about/",
       "rel": ""
     },
     {

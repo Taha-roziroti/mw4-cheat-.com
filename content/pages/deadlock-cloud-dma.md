@@ -1,6 +1,6 @@
 ---
 title: "Deadlock Cloud DMA | Setup & Requirements"
-description: "Learn how Deadlock Cloud DMA works on one Windows PC, its Hyper-V requirements, and the additional services listed by the provider."
+description: "Learn how Deadlock Cloud DMA works on one Windows PC, its Hyper-V requirements, and the extra services you still buy."
 slug: "/cloud-dma/"
 ---
 
@@ -8,53 +8,39 @@ slug: "/cloud-dma/"
 
 Deadlock Cloud DMA sounds like a hardware project, especially if you've read about old-school DMA setups.
 
-This listing is a different animal.
+This setup is a different animal.
 
-Zadeyo describes a single-PC setup built around Hyper-V. The page says it does not need a second computer, a USB DMA bridge, or a PCIe DMA card.
+Cloud DMA runs on one PC with Hyper-V. It does not need a second computer, a USB DMA bridge, or a PCIe DMA card.
 
 That's the distinction that matters when you're looking at the PC you already own.
 
-There are requirements, and there are extra purchases. Let's walk through them without the brochure voice.
-
-## Why Deadlock requires Cloud DMA
-
-The main Deadlock listing says Cloud DMA is required for full functionality.
-
-So it is part of the buy, not a cute optional add-on.
-
-The provider describes Cloud DMA as the infrastructure layer for its catalog. The installer sets up a Hyper-V environment on the same gaming PC and finishes activation through their service link.
-
-We are not going to invent extra engineering on top of that sentence.
-
-If you want the Deadlock product, check the Cloud DMA requirements before you buy the main subscription.
-
-You can find the complete [Deadlock cheat product and advertised features](/).
+There are requirements, and there are extra purchases. Let's walk through them.
 
 ## How the single-PC Cloud DMA setup works
 
 A lot of DMA talk assumes two computers and a box of hardware.
 
-That's not what this listing describes.
+That's not how this setup works.
 
-The provider advertises:
+You get:
 
 - One gaming PC.
 - A Hyper-V-based virtual environment.
 - CPU virtualization enabled in firmware.
-- Activation through the provider's service link.
+- Activation from the installer we send after checkout.
 
-They specifically say the setup does not use a second tower or an external DMA box.
+The setup does not use a second tower or an external DMA box.
 
 ![Cloud DMA on one screen: highlighted heroes with health and distance](/images/product/highlighted-street-figures.webp)
 *One PC, one screen: hero highlights with health and distance.*
 
 Buy the setup you actually have a PC for. Guessing wrong here is an expensive afternoon.
 
-The Cloud DMA listing links its own walkthrough. Follow that, not a random guide written for a different product.
+Follow the steps on this page, not a random guide written for a different product.
 
 ## Deadlock Cloud DMA system requirements
 
-Check the supplier's list before you pay.
+Check this list before you pay.
 
 | Requirement | Listed specification |
 |---|---|
@@ -71,17 +57,17 @@ Check the supplier's list before you pay.
 
 Windows edition is part of this.
 
-They recommend Windows Pro, Enterprise, or Education for the Hyper-V role, and they say to follow the installer notes for your edition.
+We recommend Windows Pro, Enterprise, or Education for the Hyper-V role, and the installer notes for your edition.
 
 Not every Windows install treats Hyper-V the same way.
 
-If you're not sure your PC qualifies, ask them before you buy.
+If you're not sure your PC qualifies, ask us before you buy.
 
 ## The extra services you'll need
 
 This section is the one people wish they'd read.
 
-The Cloud DMA listing says these are separate purchases:
+These are separate purchases:
 
 **GREENWARD**
 
@@ -99,7 +85,7 @@ Static Server and AWS are two different products. You need both.
 
 None of the three is inside the Cloud DMA checkout price.
 
-The listing shows $50 for lifetime access. That is the Cloud DMA product, not a bundle of everything they say you still have to buy.
+Cloud DMA lifetime access is $50. That is the Cloud DMA product, not a bundle of the three services above.
 
 [View the current Cloud DMA offer](AFFILIATE_LINK_PLACEHOLDER)
 
@@ -107,9 +93,9 @@ The listing shows $50 for lifetime access. That is the Cloud DMA product, not a 
 
 If you've been reading about traditional DMA, it's easy to assume the same pile of hardware applies here.
 
-The supplied page says it doesn't.
+This product does not.
 
-| Detail | Zadeyo Cloud DMA listing |
+| Detail | Cloud DMA |
 |---|---|
 | Second physical PC | Not required |
 | External DMA box | Not required |
@@ -119,13 +105,13 @@ The supplied page says it doesn't.
 | CPU virtualization | Required |
 | Additional services | GREENWARD, Static Server and AWS |
 
-This table is this provider's listing, not every product that uses the letters DMA.
+This table is our Cloud DMA setup, not every product that uses the letters DMA.
 
-If you compare sellers, read each product's actual requirements. The word DMA by itself tells you almost nothing.
+The word DMA by itself tells you almost nothing. The rows above are the ones that matter here.
 
 ## What does Cloud DMA cost?
 
-The supplied page shows a lifetime option at $50.
+Lifetime access is $50.
 
 That does not include the three extra required purchases.
 
@@ -137,8 +123,8 @@ If you're still checking the computer requirements, the [Windows and virtualizat
 
 Cloud DMA is a specific part of this setup. Don't speed-run it.
 
-Confirm your Windows edition, check CPU virtualization, make sure you have the RAM, and ask about the extra services if their prices are hidden.
+Confirm your Windows edition, check CPU virtualization, make sure you have the RAM, and ask us if a price for those extra services is missing.
 
-The provider's current instructions are the install guide. Not a forum post from last year.
+The steps on this page are the install guide. Not a forum post from last year.
 
 It is much easier to catch a missing requirement now than to spend the evening troubleshooting a purchase you already made.

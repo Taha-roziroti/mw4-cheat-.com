@@ -64,14 +64,14 @@ export const en: Translations = {
     eyebrow: 'Features',
     title: 'Deadlock Cheat Features at a Glance',
     subtitle:
-      'Straight from the supplier listing. If they did not name a toggle, it is not on this card.',
+      'If we did not name a toggle, it is not on this card.',
     items: [
       featureShot(
         0,
         'Hero ESP',
         'Roles and abilities',
         'Hero ESP is listed with roles and abilities. There is no secret wallhack switch hiding on this site.',
-        ['Roles and abilities', 'Part of the ESP list', 'The rest lives on their page'],
+        ['Roles and abilities', 'Part of the ESP list', 'Ask us for the rest'],
         ['esp', 'heroes'],
       ),
       featureShot(
@@ -87,7 +87,7 @@ export const en: Translations = {
         'Ultimates and items',
         'Tracking and builds',
         'Ultimate tracking and item-build notes are listed. We did not invent extra build logic on top.',
-        ['Ultimate tracker', 'Item build notes', 'Confirm it on their page'],
+        ['Ultimate tracker', 'Item build notes', 'Confirm it with us'],
         ['esp', 'items'],
       ),
       featureShot(
@@ -145,15 +145,15 @@ export const en: Translations = {
       },
       {
         title: 'Listed features only',
-        desc: 'Aimbot, ESP, last-hit prediction, and auto-dodge stay inside what the supplier actually named.',
+        desc: 'Aimbot, ESP, last-hit prediction, and auto-dodge are the features we actually list.',
       },
       {
         title: 'Single-PC Cloud DMA',
         desc: 'This listing is Hyper-V on one Windows PC. Not a DMA card and a second computer.',
       },
       {
-        title: 'Checkout on the vendor',
-        desc: 'The buttons open their cart. You pick 31 days or lifetime there. We are not the seller.',
+        title: 'Checkout is ours',
+        desc: 'The buttons open checkout. You pick 31 days or lifetime there.',
       },
     ],
     metrics: [
@@ -185,15 +185,15 @@ export const en: Translations = {
       },
       {
         step: 'Step 3',
-        title: 'Open the vendor cart',
-        desc: 'Pay on their site, then follow the installer they publish today. Not a random guide.',
+        title: 'Open checkout',
+        desc: 'Pay at checkout, then follow the installer on this site. Not a random guide.',
       },
     ],
   },
   compatibility: {
     eyebrow: 'Compatibility',
     title: 'Listed Windows requirements',
-    subtitle: 'What the Cloud DMA listing asks for. Confirm it on their page before you pay.',
+    subtitle: 'What Cloud DMA asks of your PC. Confirm it here before you pay.',
     items: [
       'Windows 10 64-bit',
       'Windows 11 64-bit',
@@ -300,7 +300,7 @@ export const en: Translations = {
     badge: '4 steps',
     titleBefore: 'From review to',
     titleHighlight: 'checkout',
-    subtitle: 'Read it, price it, then pay on their site. Not the other way around.',
+    subtitle: 'Read it, price it, then pay. Not the other way around.',
     ctaLabel: 'See listed prices',
     ctaHref: '/deadlock-cheats-price/',
     ctaSecondary: 'Read Cloud DMA requirements',
@@ -327,8 +327,8 @@ export const en: Translations = {
       {
         num: '04',
         phase: 'Pay',
-        title: 'Finish on the vendor site',
-        desc: 'Pick 31 days or lifetime on their site. We do not choose that for you.',
+        title: 'Finish at checkout',
+        desc: 'Pick 31 days or lifetime at checkout. We do not choose that for you.',
       },
     ],
   },
@@ -349,7 +349,7 @@ export const en: Translations = {
       {
         icon: 'users',
         title: 'Checkout hub',
-        desc: 'Pick core, Cloud DMA, or HWID before the vendor handoff.',
+        desc: 'Pick core, Cloud DMA, or HWID before checkout.',
         linkLabel: 'Open checkout hub',
         href: PRIMARY_CHECKOUT_PATH,
       },
@@ -406,7 +406,7 @@ export const en: Translations = {
   },
   footer: {
     explore: 'Explore',
-    tagline: `Plain-language Deadlock feature, price, and setup notes on ${SITE_DOMAIN}. Checkout stays on their site.`,
+    tagline: `Plain-language Deadlock feature, price, and setup notes on ${SITE_DOMAIN}.`,
     exploreLinks: [
       { href: '/deadlock-aimbot/', label: 'Aimbot', ariaLabel: 'Deadlock aimbot features' },
       { href: '/deadlock-esp/', label: 'ESP', ariaLabel: 'Deadlock ESP features' },
@@ -423,19 +423,19 @@ export const en: Translations = {
   legalPages: {
     about: {
       title: `About ${PLACEHOLDER_COPY.siteName}`,
-      description: `Who publishes ${SITE_DOMAIN} and how we test screenshots.`,
+      description: `Who publishes ${SITE_DOMAIN}, what the Deadlock pages cover, and how we test screenshots.`,
       sections: [
         {
           heading: 'Publisher',
           paragraphs: [
             `${PLACEHOLDER_COPY.siteName} is an independent site for the listed Deadlock product. It is not deadlockcheats.org, and it is not the game publisher or the seller.`,
-            'We are not endorsed by the game publisher or any anti-cheat vendor. Vendor licenses ship only after you finish payment on the checkout bridge.',
+            'We are not the game publisher. Licenses ship after you finish payment at checkout.',
           ],
         },
         {
           heading: 'What we publish',
           paragraphs: [
-            'The six public guides cover the Deadlock feature set, aimbot, ESP, listed prices, Cloud DMA, and Windows setup. They do not add features the supplier page does not name.',
+            'The six public guides cover the Deadlock feature set, aimbot, ESP, listed prices, Cloud DMA, and Windows setup.',
             'Support articles explain Windows builds, DMA add-ons when verified, and the difference between account and hardware enforcement.',
           ],
         },
@@ -443,7 +443,7 @@ export const en: Translations = {
           heading: 'Proof we show shoppers',
           paragraphs: [
             'Screenshot slots stay empty until a verified still exists. Alt text will describe that still, not a feature the image does not show.',
-            'Listed figures last checked December 2, 2026 are $35 for 31 days, $150 lifetime, and $50 for Cloud DMA lifetime. The vendor cart is the binding total.',
+            'Listed figures last checked December 2, 2026 are $35 for 31 days, $150 lifetime, and $50 for Cloud DMA lifetime. Checkout shows the binding total.',
             'When the game publisher ships a lighting or UI change, we replace stills and adjust copy instead of leaving outdated claims live.',
           ],
         },
@@ -451,30 +451,30 @@ export const en: Translations = {
           heading: 'How guides stay independent',
           paragraphs: [
             'Navigation order follows shopper intent—ESP, aim, bans, requirements—not partner payouts.',
-            'We do not accept payment to reorder feature lists or to add safety claims the supplier does not make.',
-            'Negative experiences belong in vendor reviews; we document what screenshots show on our rigs, not live detection telemetry.',
+            'We do not accept payment to reorder feature lists or to add safety claims we do not make.',
+            'We document what the screenshots show, not live detection telemetry.',
           ],
         },
         {
           heading: 'Contact and corrections',
           paragraphs: [
             'Use the contact page to report broken links, wrong plan copy, or accessibility issues on money URLs.',
-            'License resends, HWID resets, and refunds stay with the vendor inbox printed on your receipt.',
+            'License resends, HWID resets, and refunds go through the inbox printed on your receipt.',
           ],
         },
         {
           heading: 'United States shoppers',
           paragraphs: [
-            'Copy targets PC players researching modules in English. Prices preview in USD; tax lines appear on the vendor cart based on your billing address.',
-            'Checkout labeling on guides targets US readers; international shoppers should still read vendor terms in their jurisdiction.',
-            'Support hours follow US business-day patterns even though vendors may answer globally.',
+            'Copy targets PC players researching modules in English. Prices preview in USD; tax lines appear at checkout based on your billing address.',
+            'Checkout labeling on guides targets US readers; international shoppers should still read the terms for their jurisdiction.',
+            'Support hours follow US business-day patterns.',
           ],
         },
         {
           heading: 'Publisher identity',
           paragraphs: [
             `About ${PLACEHOLDER_COPY.siteName} documents who publishes ${SITE_DOMAIN} and which modules we screenshot on test rigs.`,
-            'We are a publisher of independent product guides—not a game studio, anti-cheat vendor, or license reseller.',
+            'We publish the Deadlock product guides and sell the licenses described on this site.',
           ],
         },
       ],
@@ -488,14 +488,14 @@ export const en: Translations = {
           paragraphs: [
             'Anonymous analytics may record page views, referrers, and device class so we know which guides load on phones versus desktops.',
             'Support email collects only what you send: address, subject, body, and attachments you choose to include.',
-            `Checkout partners receive order data when you complete payment on their site; we do not store full card numbers on ${SITE_DOMAIN}.`,
+            `Checkout collects order data when you pay. We do not store full card numbers on ${SITE_DOMAIN}.`,
           ],
         },
         {
           heading: 'Cookies and checkout bridges',
           paragraphs: [
             'Cookie and analytics behavior is described in the on-page notice linked from the footer.',
-            'Clicking checkout bridges may set third-party cookies on the vendor domain; those partners publish their own retention schedules.',
+            'Checkout may set cookies needed to finish the order. We publish how long we keep them in this policy.',
             'We do not sell mailing lists built from support tickets or comment forms.',
           ],
         },
@@ -510,13 +510,13 @@ export const en: Translations = {
           heading: 'Plan previews versus checkout',
           paragraphs: [
             'Homepage copy may cite TBD monthly or TBD lifetime figures as budgeting previews only.',
-            'Payment instruments, billing ZIP, and tax lines are collected on the vendor cart, not on this domain.',
+            'Payment instruments, billing ZIP, and tax lines are collected at checkout.',
           ],
         },
         {
           heading: 'Your choices',
           paragraphs: [
-            'You can open the vendor cart directly if you already have their product URL.',
+            'You can open checkout from any product button on this site.',
             'Browser extensions and DNS filters can block analytics scripts; core guide pages remain readable without them.',
             `Email support@${SITE_DOMAIN} to request deletion of a message you sent by mistake, subject to backup retention limits.`,
           ],
@@ -525,7 +525,7 @@ export const en: Translations = {
           heading: 'Children and regional notices',
           paragraphs: [
             'This site targets adult PC shoppers researching your product modules.',
-            'Visitors outside the United States should read vendor privacy policies in their jurisdiction before checkout.',
+            'Visitors outside the United States should read this policy before checkout.',
           ],
         },
         {
@@ -539,7 +539,7 @@ export const en: Translations = {
         {
           heading: 'Checkout proof we do not store',
           paragraphs: [
-            `We do not cache card numbers, CVV codes, or vendor passwords on ${SITE_DOMAIN} servers.`,
+            `We do not cache card numbers, CVV codes, or checkout passwords on ${SITE_DOMAIN} servers.`,
             'Screenshot attachments you email for corrections are deleted after the guide is updated unless you ask us to retain them for an open ticket.',
           ],
         },
@@ -552,23 +552,23 @@ export const en: Translations = {
         {
           heading: 'Agreement',
           paragraphs: [
-            'Software is licensed by the vendor you pay; this site does not deliver binaries itself.',
+            'The license is delivered after you pay at checkout.',
             'You are responsible for complying with the game client terms in your region.',
-            'Guides describe modules we screenshot on test rigs; vendor builds may differ after patches.',
+            'Guides describe modules we screenshot on test rigs. Builds can change after patches.',
           ],
         },
         {
           heading: 'Offers shown in copy',
           paragraphs: [
-            'Plan previews such as TBD monthly or TBD lifetime are not binding quotes until the vendor cart displays the total.',
-            'Optional DMA or HWID utilities bill separately when listed in your cart; refunds follow that SKU’s vendor policy.',
+            'Plan previews are not binding quotes until checkout displays the total.',
+            'Optional DMA or HWID utilities bill separately when listed in your cart. Refunds follow that product’s policy.',
           ],
         },
         {
           heading: 'Refunds and chargebacks',
           paragraphs: [
-            'Refund requests follow the vendor policy tied to your checkout receipt.',
-            'Opening a chargeback while a vendor ticket is active may pause license access until the dispute closes.',
+            'Refund requests follow the policy tied to your checkout receipt.',
+            'Opening a chargeback while a support ticket is active may pause license access until the dispute closes.',
           ],
         },
         {
@@ -582,13 +582,13 @@ export const en: Translations = {
           heading: 'Warranty disclaimer',
           paragraphs: [
             'We provide guides “as is” without uptime guarantees for checkout links or screenshot freshness.',
-            'Detection risk remains with the vendor and your gameplay choices; we do not guarantee undetected play.',
+            'Detection risk stays with how you play. We do not guarantee undetected play.',
           ],
         },
         {
           heading: 'Contact',
           paragraphs: [
-            'Questions about these terms go to the contact page; order disputes stay with the vendor named on your receipt.',
+            'Questions about these terms go to the contact page. Order disputes go through the inbox on your receipt.',
           ],
         },
         {
@@ -601,7 +601,7 @@ export const en: Translations = {
         {
           heading: 'FAQ-style limitations',
           paragraphs: [
-            'We do not guarantee feature parity after game patches; vendor changelogs override guide copy.',
+            'We do not guarantee every feature stays identical after a game patch. Updated notes on this site replace older copy.',
             'Screenshot proof documents a test session—it is not a warranty of future detection status.',
           ],
         },
@@ -609,7 +609,7 @@ export const en: Translations = {
           heading: 'Offers referenced in guides',
           paragraphs: [
             'Preview prices such as TBD monthly or TBD lifetime appear in hero and FAQ copy only.',
-            'Coupons, bundles, and regional tax are applied on the vendor cart—the figures here are not invoices.',
+            'Coupons, bundles, and regional tax are applied at checkout. The figures here are not invoices.',
             'Optional SKUs (DMA, HWID utilities) are governed by the refund paragraph on that line item.',
           ],
         },
@@ -617,14 +617,14 @@ export const en: Translations = {
           heading: 'Proof limits',
           paragraphs: [
             'Guide screenshots are editorial samples; they are not a service-level agreement for features or uptime.',
-            'We may remove outdated claims within guides when vendor changelogs contradict them, without notice on redirect-only URLs.',
+            'We may remove outdated claims within guides when a product update contradicts them.',
           ],
         },
         {
           heading: 'FAQ on subscriptions',
           paragraphs: [
             'Monthly previews bill every 31 days unless your receipt states a different renewal cadence.',
-            'Lifetime previews still require vendor-defined patch support windows—read the SKU footnotes before you treat “lifetime” as perpetual updates.',
+            'Lifetime access still has the patch window written on that plan. Read it before you treat lifetime as endless updates.',
           ],
         },
       ],
