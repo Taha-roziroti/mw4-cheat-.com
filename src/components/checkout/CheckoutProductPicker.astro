@@ -23,23 +23,23 @@ const products: {
 }[] = [
   {
     id: 'main-product',
-    label: 'Main plan',
+    label: 'Enshrouded cheats',
     detail: priceSummary('main-product'),
-    price: `From ${formatPlanPrice(fromPriceUsd('main-product'))}`,
+    price: fromPriceUsd('main-product') > 0 ? `From ${formatPlanPrice(fromPriceUsd('main-product'))}` : 'At checkout',
     href: checkoutPathForProductId('main-product'),
   },
   {
     id: 'cloud-dma',
     label: 'Cloud DMA',
     detail: priceSummary('cloud-dma'),
-    price: formatPlanPrice(fromPriceUsd('cloud-dma')),
+    price: fromPriceUsd('cloud-dma') > 0 ? formatPlanPrice(fromPriceUsd('cloud-dma')) : 'At checkout',
     href: checkoutPathForProductId('cloud-dma'),
   },
   {
     id: 'hwid-spoofer',
     label: 'HWID Spoofer',
-    detail: `${priceSummary('hwid-spoofer')}. Check that the spoofer fits your Deadlock setup before you pay.`,
-    price: `From ${formatPlanPrice(fromPriceUsd('hwid-spoofer'))}`,
+    detail: priceSummary('hwid-spoofer'),
+    price: fromPriceUsd('hwid-spoofer') > 0 ? `From ${formatPlanPrice(fromPriceUsd('hwid-spoofer'))}` : 'At checkout',
     href: checkoutPathForProductId('hwid-spoofer'),
   },
 ];
@@ -91,6 +91,7 @@ const initial = products.find((p) => p.id === defaultProduct) ?? products[0]!;
         variant="primary"
         size="lg"
         class="w-full rounded-xl"
+        rel="sponsored noopener"
         data-checkout-product-continue
       >
         Continue to checkout

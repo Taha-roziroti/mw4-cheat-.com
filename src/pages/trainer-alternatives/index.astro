@@ -1,0 +1,27 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description =
+  'Compare the paid Enshrouded cheat package with free trainers, including feature differences, purchase models and setup requirements.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'Enshrouded Trainer Alternatives: Paid vs Free',
+    description,
+    url: '/trainer-alternatives/',
+    datePublished: '2026-12-03',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/trainer-alternatives/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Trainers', path: '/trainer-alternatives/' },
+  ]}
+  extraJsonLd={extraJsonLd}
+  noindex
+/>

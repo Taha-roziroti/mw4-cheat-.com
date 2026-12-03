@@ -1,16 +1,12 @@
-/** External checkout destinations (Zadeyo affiliate bridge). */
-const ZADEYO_BASE = 'https://zadeyo.com/go/TAHA';
-
-const zadeyoProduct = (path, query = '') =>
-  `${ZADEYO_BASE}?to=${encodeURIComponent(path)}${query ? `&${query}` : ''}`;
+/** Visible buy links use these URLs directly so checkout does not pass through a bridge page. */
+export const AFFILIATE_LINK_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
 
 export const CHECKOUT_URLS = {
-  mainProduct: zadeyoProduct('/products/deadlock', 'sf=zadeyo'),
-  cloudDma: zadeyoProduct('/products/cloud-dma'),
-  hwidSpoofer: zadeyoProduct('/products/hwid-spoofer'),
-  fragpunk: zadeyoProduct('/products/deadlock', 'sf=zadeyo'),
-  skinChanger: zadeyoProduct('/products/deadlock', 'sf=zadeyo'),
-  ugc: zadeyoProduct('/products/deadlock', 'sf=zadeyo'),
+  mainProduct: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fenshrouded&sf=zadeyo',
+  cloudDma: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma',
+  hwidSpoofer: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer',
+  skinChanger: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fenshrouded&sf=zadeyo',
+  ugc: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fenshrouded&sf=zadeyo',
 };
 
 /** Slugs served by `src/pages/go/[slug].astro` (instant client redirect — no edge 302). */
@@ -20,28 +16,20 @@ const bridgePathSet = new Set(CHECKOUT_BRIDGE_SLUGS.map((s) => `/go/${s}/`));
 
 /** Edge / serve redirects for legacy `/go/*` paths only (bridge slugs use static HTML). */
 export const CHECKOUT_PATH_REDIRECTS = new Map([
-  ['/go/borderlands-3', CHECKOUT_URLS.mainProduct],
-  ['/go/borderlands-3/', CHECKOUT_URLS.mainProduct],
-  ['/go/dota-2', CHECKOUT_URLS.fragpunk],
-  ['/go/dota-2/', CHECKOUT_URLS.fragpunk],
-  ['/go/skin-changer', CHECKOUT_URLS.skinChanger],
-  ['/go/skin-changer/', CHECKOUT_URLS.skinChanger],
-  ['/go/ugc', CHECKOUT_URLS.ugc],
-  ['/go/ugc/', CHECKOUT_URLS.ugc],
+  ['/go/skin-changer', '/'],
+  ['/go/skin-changer/', '/'],
+  ['/go/ugc', '/'],
+  ['/go/ugc/', '/'],
 ]);
 
 export function checkoutDestinationForSlug(slug) {
   switch (slug) {
     case 'main-product':
-    case 'borderlands-3':
       return CHECKOUT_URLS.mainProduct;
     case 'cloud-dma':
       return CHECKOUT_URLS.cloudDma;
     case 'hwid-spoofer':
       return CHECKOUT_URLS.hwidSpoofer;
-    case 'dota-2':
-    case 'fragpunk':
-      return CHECKOUT_URLS.fragpunk;
     case 'skin-changer':
       return CHECKOUT_URLS.skinChanger;
     case 'ugc':
@@ -53,6 +41,7 @@ export function checkoutDestinationForSlug(slug) {
 
 function mergeSearchParams(destination, search) {
   if (!search || search === '?') return destination;
+  if (!destination.startsWith('http://') && !destination.startsWith('https://')) return destination;
   const raw = search.startsWith('?') ? search.slice(1) : search;
   if (!raw) return destination;
   const dest = new URL(destination);

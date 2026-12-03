@@ -1,7 +1,7 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
-const abiMarketingPage = z.object({
+const marketingPage = z.object({
   title: z.string(),
   description: z.string(),
   slug: z.string(),
@@ -38,7 +38,7 @@ const legacyPage = z.object({
 
 const pages = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './content/pages' }),
-  schema: z.union([abiMarketingPage, legacyPage]),
+  schema: z.union([marketingPage, legacyPage]),
 });
 
 export const collections = { pages };

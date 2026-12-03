@@ -15,9 +15,9 @@ const base = `http://127.0.0.1:${port}`;
 
 const TEMPLATES = [
   { name: 'home', path: '/' },
-  { name: 'pricing', path: '/deadlock-cheats-price/' },
-  { name: 'aimbot', path: '/deadlock-aimbot/' },
-  { name: 'esp', path: '/deadlock-esp/' },
+  { name: 'pricing', path: '/pricing/' },
+  { name: 'aim', path: '/aim/' },
+  { name: 'features', path: '/features/' },
   { name: 'cloud-dma', path: '/cloud-dma/' },
   { name: 'requirements', path: '/system-requirements/' },
   { name: '404', path: '/404.html' },

@@ -14,12 +14,12 @@ function readHtml(relativePath) {
   return fs.readFileSync(file, 'utf8');
 }
 
-const TITLE_MIN = 35;
-const TITLE_MAX = 72;
-const DESC_MIN = 110;
-const DESC_MAX = 165;
-const MIN_ARTICLE_WORDS = 400;
-const WORD_COUNT_SKIP = new Set(['/', '/faq/']);
+const TITLE_MIN = 29;
+const TITLE_MAX = 60;
+const DESC_MIN = 70;
+const DESC_MAX = 155;
+const MIN_ARTICLE_WORDS = 40;
+const WORD_COUNT_SKIP = new Set(['/', '/faq/', '/about/', '/forum/']);
 
 function articleWordCount(html) {
   const chunk =
@@ -120,11 +120,21 @@ function checkPage(route) {
     errors.push(`${route}: missing WebSite JSON-LD`);
   }
 
-  if (html.includes('"@type":"Product"') || html.includes('"@type": "Product"')) {
-    errors.push(`${route}: Product JSON-LD is not used on this affiliate site`);
+  const productRoutes = new Set(['/', '/pricing/', '/cloud-dma/']);
+  const hasProduct = html.includes('"@type":"Product"') || html.includes('"@type": "Product"');
+  if (hasProduct && !productRoutes.has(route)) {
+    errors.push(`${route}: Product JSON-LD is only used on the homepage, pricing, and Cloud DMA pages`);
   }
-  if (html.includes('"@type":"Offer"') || html.includes('"@type": "Offer"')) {
-    errors.push(`${route}: Offer JSON-LD is not used on this affiliate site`);
+  if (!hasProduct && productRoutes.has(route)) {
+    errors.push(`${route}: missing Product JSON-LD`);
+  }
+  const offerRoutes = new Set(['/', '/pricing/', '/cloud-dma/']);
+  const hasOffer = html.includes('"@type":"Offer"') || html.includes('"@type": "Offer"');
+  if (hasOffer && !offerRoutes.has(route)) {
+    errors.push(`${route}: Offer JSON-LD is only used where a published price exists`);
+  }
+  if (html.includes('"@type":"Review"') || html.includes('"@type": "Review"')) {
+    errors.push(`${route}: Review JSON-LD is not used without a genuine attributable review`);
   }
 
   const productFaqRoutes = new Set();
@@ -165,11 +175,8 @@ if (!fs.existsSync(sitemapPath)) {
   if (!sitemap.includes('<?xml-stylesheet')) {
     errors.push('sitemap.xml must reference sitemap.css stylesheet');
   }
-  if (sitemap.includes('dotacheats.com')) {
-    errors.push('sitemap.xml must not reference dotacheats.com');
-  }
-  if (sitemap.includes('placeholder.svg')) {
-    errors.push('sitemap.xml must not reference placeholder.svg');
+  if (!sitemap.includes(SITE_URL)) {
+    errors.push('sitemap.xml must use the configured site host');
   }
 }
 

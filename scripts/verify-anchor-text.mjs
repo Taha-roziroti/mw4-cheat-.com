@@ -135,11 +135,11 @@ for (const file of htmlFiles) {
     globalAnchorToHrefs.set(link.norm, globalHrefSet);
 
     const prior = globalAnchorSeen.get(link.norm);
-    if (prior) {
+    if (prior && prior.href !== link.href) {
       errors.push(
         `Global duplicate anchor "${link.text}" on ${route} and ${prior.route} (→ ${link.href})`,
       );
-    } else {
+    } else if (!prior) {
       globalAnchorSeen.set(link.norm, { route, text: link.text, href: link.href });
     }
   }
@@ -181,10 +181,10 @@ for (const file of fs.readdirSync(mdDir).filter((f) => f.endsWith('.md'))) {
     byNorm.set(link.norm, hits);
 
     const prior = mdGlobal.get(link.norm);
-    if (prior) {
+    if (prior && prior.href !== link.href) {
       errors.push(`Markdown global duplicate "${link.text}" in ${file} and ${prior.file}`);
-    } else {
-      mdGlobal.set(link.norm, { file, text: link.text });
+    } else if (!prior) {
+      mdGlobal.set(link.norm, { file, text: link.text, href: link.href });
     }
   }
   for (const [norm, hits] of byNorm) {

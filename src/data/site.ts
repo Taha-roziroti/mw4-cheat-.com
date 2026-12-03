@@ -15,24 +15,23 @@ export const TITLE_PREFIX = PLACEHOLDER_COPY.title;
 
 export const PRODUCT_ID = `${SITE_URL}/#product`;
 
-export const SITE_PURPOSE =
-  'Deadlock cheat guides for features, prices, Cloud DMA, and Windows setup.';
+export const SITE_PURPOSE = 'Independent affiliate notes on Enshrouded cheat software for Windows PC. Not affiliated with Keen Games.';
 
 export const SITE_ABOUT = ['Product guides', 'Feature pages', 'Checkout paths', 'Support', 'Windows PC'] as const;
 
 export const LISTED_PRICES = {
-  monthlyUsd: 35,
-  lifetimeUsd: 150,
-  cloudDmaLifetimeUsd: 50,
+  monthlyUsd: 0,
+  lifetimeUsd: 0,
+  cloudDmaLifetimeUsd: 0,
 } as const;
 
 export const SEO_ROUTE_INTENTS: Record<string, string> = {
-  '/': 'Product guides',
-  '/deadlock-cheats-price/': 'Pricing placeholder',
-  '/deadlock-esp/': 'Features placeholder',
-  '/cloud-dma/': 'Cloud DMA requirements',
-  '/system-requirements/': 'Windows and Hyper-V requirements',
-  '/faq/': 'FAQ placeholder',
+  '/': 'Buy Enshrouded cheats',
+  '/features/': 'Enshrouded ESP',
+  '/aim/': 'Enshrouded aimbot',
+  '/pricing/': 'Enshrouded cheats price',
+  '/cloud-dma/': 'Enshrouded Cloud DMA',
+  '/system-requirements/': 'Enshrouded system requirements',
 };
 
 export { INDEXABLE_MONEY_ROUTES } from '../../config/site.mjs';
@@ -41,17 +40,14 @@ const og = (file: string) => `/og/${file}`;
 
 export const OG_IMAGES: Record<string, string> = {
   '/': og('home.jpg'),
-  '/deadlock-cheats-price/': og('pricing.jpg'),
-  '/deadlock-esp/': og('default.jpg'),
+  '/pricing/': og('pricing.jpg'),
+  '/features/': og('default.jpg'),
+  '/aim/': og('default.jpg'),
+  '/review/': og('default.jpg'),
+  '/trainer-alternatives/': og('default.jpg'),
   '/cloud-dma/': og('cloud-dma.jpg'),
   '/system-requirements/': og('requirements.jpg'),
   '/faq/': og('faq.jpg'),
-  '/fragpunk-esp/': og('default.jpg'),
-  '/fragpunk-aimbot/': og('default.jpg'),
-  '/fragpunk-triggerbot/': og('default.jpg'),
-  '/fragpunk-competitive/': og('default.jpg'),
-  '/best-fragpunk-cheats/': og('pricing.jpg'),
-  '/cloud-dma-fragpunk/': og('cloud-dma.jpg'),
   '/guides/system-requirements/': og('requirements.jpg'),
   '/guides/cloud-dma-setup/': og('cloud-dma-setup.jpg'),
   default: og('default.jpg'),
@@ -65,36 +61,26 @@ export function ogImageForPath(pathname: string): string {
 export const SITEMAP_IMAGES = buildSitemapImages(SITE_URL) as Record<string, { loc: string; title: string }[]>;
 
 /**
- * Legacy keyword paths (sync with scripts/verify-redirects.mjs).
- * Canonical Cloud DMA guide: /cloud-dma/. Canonical requirements guide: /system-requirements/.
+ * Legacy paths (sync with scripts/verify-redirects.mjs).
+ * Canonical Cloud DMA guide: /cloud-dma/. Old setup URLs redirect there.
  */
 export const KEYWORD_REDIRECTS: [string, string][] = [
-  ['/pricing', '/deadlock-cheats-price/'],
-  ['/pricing/', '/deadlock-cheats-price/'],
-  ['/guides/borderlands-3-cheat-system-requirements', '/system-requirements/'],
-  ['/guides/borderlands-3-cheat-system-requirements/', '/system-requirements/'],
-  ['/guides/system-requirements', '/system-requirements/'],
-  ['/guides/system-requirements/', '/system-requirements/'],
+  ['/contact', '/support/'],
+  ['/contact/', '/support/'],
+  ['/hwid-spoofer', '/'],
+  ['/hwid-spoofer/', '/'],
+  ['/blog', '/'],
+  ['/blog/', '/'],
   ['/cloud-dma-setup', '/cloud-dma/'],
   ['/cloud-dma-setup/', '/cloud-dma/'],
   ['/guides/cloud-dma-setup', '/cloud-dma/'],
   ['/guides/cloud-dma-setup/', '/cloud-dma/'],
-  ['/cloud-dma-fragpunk', '/cloud-dma/'],
-  ['/cloud-dma-fragpunk/', '/cloud-dma/'],
+  ['/guides/system-requirements', '/system-requirements/'],
+  ['/guides/system-requirements/', '/system-requirements/'],
+  ['/enshrouded-esp', '/features/'],
+  ['/enshrouded-esp/', '/features/'],
+  ['/enshrouded-aimbot', '/aim/'],
+  ['/enshrouded-aimbot/', '/aim/'],
   ['/sitemap-index.xml', '/sitemap.xml'],
   ['/sitemap-0.xml', '/sitemap.xml'],
-  ['/dota-2-vac-ban-risk', '/deadlock-cheats-price/'],
-  ['/dota-2-vac-ban-risk/', '/deadlock-cheats-price/'],
-  ['/dota-2-maphack', '/deadlock-esp/'],
-  ['/dota-2-maphack/', '/deadlock-esp/'],
-  ['/dota-2-hero-esp', '/deadlock-esp/'],
-  ['/dota-2-hero-esp/', '/deadlock-esp/'],
-  ['/dota-2-scripts', '/deadlock-esp/'],
-  ['/dota-2-scripts/', '/deadlock-esp/'],
-  ['/dota-2-cheats-review', '/deadlock-cheats-price/'],
-  ['/dota-2-cheats-review/', '/deadlock-cheats-price/'],
-  ['/arena-breakout-infinite-esp/', '/deadlock-esp/'],
-  ['/arena-breakout-infinite-aimbot/', '/deadlock-aimbot/'],
-  ['/arc-raiders-esp/', '/deadlock-esp/'],
-  ['/arc-raiders-aimbot/', '/deadlock-aimbot/'],
 ];

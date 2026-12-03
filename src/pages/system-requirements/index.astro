@@ -1,24 +1,12 @@
 ---
 import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
-import { guideArticleSchema } from '../../utils/schema';
-
-const extraJsonLd = [
-  guideArticleSchema({
-    name: 'Deadlock Cheat Setup and System Requirements',
-    description:
-      'Check the listed Windows, security, memory, and virtualization requirements before you change anything on your PC.',
-    url: '/system-requirements/',
-    datePublished: '2026-12-02',
-    articleType: 'Article',
-  }),
-];
 ---
 
 <MarkdownSeoPage
   id="/system-requirements/"
   breadcrumbs={[
     { name: 'Home', path: '/' },
-    { name: 'Setup', path: '/system-requirements/' },
+    { name: 'Requirements', path: '/system-requirements/' },
   ]}
-  extraJsonLd={extraJsonLd}
+  useProductShell={false}
 />

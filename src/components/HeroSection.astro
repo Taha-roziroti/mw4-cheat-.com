@@ -1,11 +1,10 @@
 ---
 import { t } from '../i18n';
-import { checkoutPath } from '../config/checkout';
+import { CHECKOUT_HUB_PATH } from '../config/checkout';
 import { heroSlides } from '../data/landingData';
 import { compatibilityIcons, heroStatIcons, heroStatusPills } from '../data/sectionIcons';
 import ImageSlider from './ImageSlider.astro';
 import { HERO_SECTION_BACKGROUND } from '../data/showcaseImages';
-import { HERO_IMAGE_WIDTHS, responsiveSrcSet } from '../utils/responsiveImage';
 import { HERO_BACKGROUND_ALT } from '../utils/imageAlt';
 import Icon from './icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
@@ -13,8 +12,7 @@ import { Badge } from '@/components/starwind/badge';
 
 const h = t.hero;
 
-const heroBg = '/images/hero/deadlock-hall-1920.webp';
-const heroSrcSet = responsiveSrcSet(HERO_SECTION_BACKGROUND, HERO_IMAGE_WIDTHS);
+const heroBg = HERO_SECTION_BACKGROUND;
 
 const heroMarqueePills = [
   ...heroStatusPills,
@@ -28,12 +26,11 @@ const heroMarqueePills = [
 <section
   id="hero"
   class="relative overflow-hidden border-b border-border"
-  aria-label="Deadlock cheats"
+  aria-label="Buy Enshrouded cheats"
 >
   <div class="pointer-events-none absolute inset-0" aria-hidden="true">
     <img
       src={heroBg}
-      srcset={heroSrcSet}
       sizes="100vw"
       alt={HERO_BACKGROUND_ALT}
       width={1920}
@@ -55,10 +52,10 @@ const heroMarqueePills = [
       <div class="w-full max-w-xl space-y-6 text-left md:space-y-7 lg:max-w-2xl">
         <Badge variant="secondary" class="normal-case tracking-normal">{h.eyebrow}</Badge>
 
-        <h1 class="max-w-xl font-[family-name:var(--font-heading)] text-4xl font-semibold leading-[0.95] tracking-tight text-foreground sm:text-5xl">
+        <p class="max-w-xl font-[family-name:var(--font-heading)] text-4xl font-semibold leading-[0.95] tracking-tight text-foreground sm:text-5xl">
           {h.titleLine1}
           <span class="mt-1 block">{h.titleLine2}</span>
-        </h1>
+        </p>
 
         <p class="max-w-xl text-sm leading-relaxed text-neutral-500 dark:text-neutral-400 md:text-base">
           {h.subtitle}
@@ -67,7 +64,7 @@ const heroMarqueePills = [
         <div class="flex flex-wrap justify-start gap-3 sm:gap-4">
           <Button
             as="a"
-            href={checkoutPath('mainProduct')}
+            href={CHECKOUT_HUB_PATH}
             variant="primary"
             size="lg"
             class="rounded-xl"

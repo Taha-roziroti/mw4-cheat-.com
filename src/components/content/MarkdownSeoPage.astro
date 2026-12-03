@@ -8,12 +8,12 @@ import CheckoutProductChooser from '../checkout/CheckoutProductChooser.astro';
 import type { CheckoutProductId } from '../checkout/CheckoutProductPicker.astro';
 import AdditionalCostsCallout from '../checkout/AdditionalCostsCallout.astro';
 import { loadContentPage } from '../../utils/loadContentPage';
-import { injectAffiliateLinks, checkoutPanelProductId, checkoutProductForSlug } from '../../utils/affiliateLinks';
+import { injectAffiliateLinksInEntry, checkoutPanelProductId, checkoutProductForSlug } from '../../utils/affiliateLinks';
 import { breadcrumbSchema, faqPageSchemaFromPairs, webPageSchema } from '../../utils/schema';
 import { SITE_NAME, ogImageForPath } from '../../data/site';
 import { faqItemsFromMarkdown, faqItemsFromNumberedHeadings } from '../../utils/markdownFaq';
 import { productJsonLdForRoute } from '../../utils/productPageJsonLd';
-import { ABI_PAGE_PREVIEW } from '../../data/abiImages';
+import { PAGE_PREVIEW, PAGE_PREVIEW_ALT } from '../../data/previewImages';
 import { checkoutChooserIntroForSlug } from '../../data/checkoutChooserIntro';
 import { SHOWCASE_SHOTS } from '../../data/showcaseImages';
 import ContentHeroImage from './ContentHeroImage.astro';
@@ -42,7 +42,7 @@ const entry = await loadContentPage(id);
 const data = entry.data as { title: string; description: string; slug: string };
 
 if (!('slug' in data) || !('title' in data) || !('description' in data)) {
-  throw new Error(`MarkdownSeoPage requires ABI marketing frontmatter (title, description, slug): ${id}`);
+  throw new Error(`MarkdownSeoPage requires title, description, and slug: ${id}`);
 }
 
 const slug = data.slug.endsWith('/') || data.slug === '/' ? data.slug : `${data.slug}/`;
@@ -51,19 +51,11 @@ const checkoutProduct: CheckoutProductId =
   checkoutProductProp ?? directPanelProduct ?? 'main-product';
 const useCheckoutChooser = !checkoutProductProp && directPanelProduct === null;
 
-const patchedEntry = {
-  ...entry,
-  body: injectAffiliateLinks(entry.body, slug),
-};
-
-const { Content } = await render(patchedEntry);
+const { Content } = await render(injectAffiliateLinksInEntry(entry, slug));
 
 const numberedFaqs = faqItemsFromNumberedHeadings(entry.body);
 const pageFaqs = numberedFaqs.length ? numberedFaqs : faqItemsFromMarkdown(entry.body);
-const productName =
-  slug === '/arena-breakout-infinite-cheats-pricing/'
-    ? 'Pricing plans (placeholder)'
-    : data.title.replace(/\s*\|.*$/, '').trim();
+const productName = '[Product name]';
 const productLd = productJsonLdForRoute(slug, productName, data.description, checkoutProduct);
 const jsonLd = [
   webPageSchema({ name: data.title, description: data.description, url: slug }),
@@ -73,7 +65,8 @@ const jsonLd = [
   ...extraJsonLd,
 ];
 const routeOg = ogImageForPath(slug);
-const previewSrc = ABI_PAGE_PREVIEW[slug];
+const previewSrc = PAGE_PREVIEW[slug];
+const previewAlt = PAGE_PREVIEW_ALT[slug];
 const previewShot = previewSrc ? SHOWCASE_SHOTS.find((s) => s.src === previewSrc) : undefined;
 const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(slug) : undefined;
 ---
@@ -98,7 +91,7 @@ const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(sl
             {previewShot ? (
               <ContentHeroImage
                 src={previewShot.src}
-                alt={previewShot.alt}
+                alt={previewAlt ?? previewShot.alt}
                 class="not-prose mb-8"
               />
             ) : null}
@@ -140,7 +133,7 @@ const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(sl
             {previewShot ? (
               <ContentHeroImage
                 src={previewShot.src}
-                alt={previewShot.alt}
+                alt={previewAlt ?? previewShot.alt}
                 class="not-prose mb-8"
               />
             ) : null}

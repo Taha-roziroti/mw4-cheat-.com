@@ -5,42 +5,33 @@ import { checkoutRedirectLines } from '../src/config/checkout-redirects.mjs';
 
 /** Keep in sync with src/data/site.ts KEYWORD_REDIRECTS */
 const KEYWORD_REDIRECTS = [
-  ['/pricing', '/deadlock-cheats-price/'],
-  ['/pricing/', '/deadlock-cheats-price/'],
-  ['/guides/borderlands-3-cheat-system-requirements', '/system-requirements/'],
-  ['/guides/borderlands-3-cheat-system-requirements/', '/system-requirements/'],
-  ['/guides/system-requirements', '/system-requirements/'],
-  ['/guides/system-requirements/', '/system-requirements/'],
+  ['/contact', '/support/'],
+  ['/contact/', '/support/'],
+  ['/hwid-spoofer', '/'],
+  ['/hwid-spoofer/', '/'],
+  ['/blog', '/'],
+  ['/blog/', '/'],
   ['/cloud-dma-setup', '/cloud-dma/'],
   ['/cloud-dma-setup/', '/cloud-dma/'],
   ['/guides/cloud-dma-setup', '/cloud-dma/'],
   ['/guides/cloud-dma-setup/', '/cloud-dma/'],
-  ['/cloud-dma-fragpunk', '/cloud-dma/'],
-  ['/cloud-dma-fragpunk/', '/cloud-dma/'],
+  ['/guides/system-requirements', '/system-requirements/'],
+  ['/guides/system-requirements/', '/system-requirements/'],
+  ['/enshrouded-esp', '/features/'],
+  ['/enshrouded-esp/', '/features/'],
+  ['/enshrouded-aimbot', '/aim/'],
+  ['/enshrouded-aimbot/', '/aim/'],
   ['/sitemap-index.xml', '/sitemap.xml'],
   ['/sitemap-0.xml', '/sitemap.xml'],
-  ['/dota-2-vac-ban-risk', '/deadlock-cheats-price/'],
-  ['/dota-2-vac-ban-risk/', '/deadlock-cheats-price/'],
-  ['/dota-2-maphack', '/deadlock-esp/'],
-  ['/dota-2-maphack/', '/deadlock-esp/'],
-  ['/dota-2-hero-esp', '/deadlock-esp/'],
-  ['/dota-2-hero-esp/', '/deadlock-esp/'],
-  ['/dota-2-scripts', '/deadlock-esp/'],
-  ['/dota-2-scripts/', '/deadlock-esp/'],
-  ['/dota-2-cheats-review', '/deadlock-cheats-price/'],
-  ['/dota-2-cheats-review/', '/deadlock-cheats-price/'],
-  ['/arena-breakout-infinite-esp/', '/deadlock-esp/'],
-  ['/arena-breakout-infinite-aimbot/', '/deadlock-aimbot/'],
-  ['/arc-raiders-esp/', '/deadlock-esp/'],
-  ['/arc-raiders-aimbot/', '/deadlock-aimbot/'],
 ];
 
 const ASTRO_REDIRECTS = [
   ["'/guides/system-requirements/': '/system-requirements/'", 'legacy system requirements'],
-  ["'/guides/borderlands-3-cheat-system-requirements/': '/system-requirements/'", 'borderlands requirements'],
-  ["'/guides/cloud-dma-setup/': '/cloud-dma/'", 'legacy cloud dma setup'],
-  ["'/cloud-dma-setup/': '/cloud-dma/'", 'cloud dma setup'],
-  ["'/cloud-dma-fragpunk/': '/cloud-dma/'", 'fragpunk cloud dma'],
+  ["'/guides/cloud-dma-setup/': '/cloud-dma/'", 'legacy cloud setup'],
+  ["'/cloud-dma-setup/': '/cloud-dma/'", 'cloud setup'],
+  ["'/enshrouded-esp/': '/features/'", 'esp alias'],
+  ["'/enshrouded-aimbot/': '/aim/'", 'aimbot alias'],
+  ["'/contact/': '/support/'", 'contact alias'],
 ];
 
 const errors = [];
@@ -51,8 +42,18 @@ for (const [snippet, label] of ASTRO_REDIRECTS) {
     errors.push(`astro.config.mjs missing ${label}: ${snippet}`);
   }
 }
-if (astroConfig.includes("'/cloud-dma/':") || astroConfig.includes("'/system-requirements/':")) {
-  errors.push('astro.config.mjs must not redirect the canonical /cloud-dma/ or /system-requirements/ pages');
+const protectedCanonicals = [
+  '/',
+  '/aim/',
+  '/features/',
+  '/pricing/',
+  '/cloud-dma/',
+  '/system-requirements/',
+];
+for (const canonical of protectedCanonicals) {
+  if (astroConfig.includes(`'${canonical}':`)) {
+    errors.push(`astro.config.mjs must not redirect the canonical ${canonical} page`);
+  }
 }
 
 for (const [from, to] of KEYWORD_REDIRECTS) {

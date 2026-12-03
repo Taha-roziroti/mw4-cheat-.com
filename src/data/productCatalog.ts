@@ -1,6 +1,5 @@
 import { checkoutPath } from '../config/checkout';
 import { MONTHLY_ACCESS_DAYS } from './productPricing';
-import { PLACEHOLDER_COPY } from './placeholders';
 
 export const PUBLISHER_DISCLAIMER =
   'Placeholder disclaimer — replace with publisher independence and risk language before taking traffic.';
@@ -10,16 +9,16 @@ export const FEATURE_TOOL_DISCLAIMER =
 
 export const CLOUD_DMA_ADDITIONAL_SERVICES = [
   {
-    name: 'Add-on A (placeholder)',
-    summary: 'Placeholder note for a separately billed component.',
+    name: 'GREENWARD',
+    summary: 'Separately purchased component named in the Cloud DMA listing.',
   },
   {
-    name: 'Add-on B (placeholder)',
-    summary: 'Placeholder note for another separately billed component.',
+    name: 'Static Server',
+    summary: 'Separately purchased component. Not the same product as AWS.',
   },
   {
-    name: 'Add-on C (placeholder)',
-    summary: 'Placeholder note for infrastructure you must budget outside core checkout.',
+    name: 'AWS',
+    summary: 'Separately purchased component. Not the same product as Static Server.',
   },
 ] as const;
 
@@ -28,21 +27,21 @@ export const CLOUD_DMA_CHECKOUT = checkoutPath('cloudDma');
 export const HWID_SPOOFER_CHECKOUT = checkoutPath('hwidSpoofer');
 
 export const mainProductOffers = [
-  { name: `${PLACEHOLDER_COPY.productName} — 31 days`, priceUsd: 35, url: MAIN_PRODUCT_CHECKOUT },
-  { name: `${PLACEHOLDER_COPY.productName} — Lifetime`, priceUsd: 150, url: MAIN_PRODUCT_CHECKOUT },
+  { name: '30 days', priceUsd: 35, url: MAIN_PRODUCT_CHECKOUT },
+  { name: 'Lifetime', priceUsd: 150, url: MAIN_PRODUCT_CHECKOUT },
 ] as const;
 
-export const faceitVersionOffers = mainProductOffers;
+export const mainProductOfferSet = mainProductOffers;
 
 export const cloudDmaOffer = {
-  name: 'Cloud DMA — Lifetime',
+  name: 'Cloud DMA',
   priceUsd: 50,
   url: CLOUD_DMA_CHECKOUT,
 } as const;
 
 export const hwidSpooferOffer = {
-  name: 'Utility license (placeholder)',
-  priceUsd: 50,
+  name: '[Plan name 2]',
+  priceUsd: 0,
   url: HWID_SPOOFER_CHECKOUT,
 } as const;
 

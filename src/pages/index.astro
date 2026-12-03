@@ -7,11 +7,13 @@ import { ogImageForPath } from '../data/site';
 import { PLACEHOLDER_COPY } from '../data/placeholders';
 import { faqPageSchemaFromPairs, itemListSchema, webPageSchema } from '../utils/schema';
 import { faqItemsFromMarkdown } from '../utils/markdownFaq';
+import { productJsonLdForRoute } from '../utils/productPageJsonLd';
 import { HERO_SECTION_LCP_PRELOAD } from '../data/showcaseImages';
 
 const homeEntry = await loadContentPage('home');
 const home = homeEntry.data as { title: string; description: string; slug: string };
 const homeFaqs = faqItemsFromMarkdown(homeEntry.body);
+const productLd = productJsonLdForRoute('/', home.title, home.description, 'main-product');
 
 const jsonLd = [
   webPageSchema({
@@ -20,12 +22,13 @@ const jsonLd = [
     url: '/',
   }),
   itemListSchema([
-    { name: 'Deadlock aimbot features', url: '/deadlock-aimbot/' },
-    { name: 'Deadlock ESP features', url: '/deadlock-esp/' },
-    { name: 'Deadlock cheat pricing', url: '/deadlock-cheats-price/' },
-    { name: 'Cloud DMA requirements', url: '/cloud-dma/' },
-    { name: 'Deadlock cheat setup requirements', url: '/system-requirements/' },
+    { name: 'Enshrouded ESP', url: '/features/' },
+    { name: 'Enshrouded aimbot', url: '/aim/' },
+    { name: 'Enshrouded cheats pricing', url: '/pricing/' },
+    { name: 'Enshrouded Cloud DMA', url: '/cloud-dma/' },
+    { name: 'Enshrouded cheats review', url: '/review/' },
   ]),
+  ...(productLd ? [productLd] : []),
   ...jsonLdForContentPage({
     route: '/',
     seoTitle: home.title,
@@ -49,7 +52,7 @@ const jsonLd = [
     rel="preload"
     as="image"
     href={HERO_SECTION_LCP_PRELOAD}
-    type="image/webp"
+    type="image/svg+xml"
     fetchpriority="high"
   />
   <HomeLanding />

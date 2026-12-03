@@ -1,8 +1,6 @@
 import { CHECKOUT_URLS } from './checkout-redirects.mjs';
 
-/**
- * External checkout URLs — server-side redirect targets only (never use as visible href).
- */
+/** Zadeyo product URLs. Duration is chosen on Zadeyo, not on this site. */
 export const CHECKOUT = CHECKOUT_URLS;
 
 export type CheckoutProduct = keyof typeof CHECKOUT;
@@ -11,7 +9,6 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
   mainProduct: 'main-product',
   cloudDma: 'cloud-dma',
-  dota2: 'dota-2',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
   ugc: 'ugc',
@@ -21,15 +18,15 @@ export const CHECKOUT_SLUG_TO_PRODUCT = Object.fromEntries(
   Object.entries(CHECKOUT_SLUGS).map(([product, slug]) => [slug, product as CheckoutProduct]),
 ) as Record<string, CheckoutProduct>;
 
-/** Internal checkout path shown to users (hides external URL on hover). */
+/** Final Zadeyo URL for one product. Duration is chosen on that page, not here. */
 export function checkoutPath(product: CheckoutProduct = 'mainProduct'): string {
-  return `/go/${CHECKOUT_SLUGS[product]}/`;
+  return CHECKOUT[product] ?? CHECKOUT.mainProduct;
 }
 
-/** Hub where visitors pick main product, Cloud DMA, or HWID Spoofer before checkout. */
+/** Hub where visitors pick the main plan, Cloud DMA, or the HWID spoofer. */
 export const CHECKOUT_HUB_PATH = '/go/';
 
-/** Default generic buy CTA (header, support pre-checkout). */
+/** Generic buy buttons open the product choice. Product pages use checkoutPath instead. */
 export const PRIMARY_CHECKOUT_PATH = CHECKOUT_HUB_PATH;
 
 export type CheckoutProductPageId = 'main-product' | 'cloud-dma' | 'hwid-spoofer';
@@ -53,7 +50,6 @@ export function checkoutForSlug(slug: string): string {
     case 'cloud-dma':
       return checkoutPath('cloudDma');
     case 'main-product':
-    case 'borderlands-3':
       return checkoutPath('mainProduct');
     case 'lite':
     case 'pro':
@@ -80,45 +76,17 @@ export function resolveCheckoutHref(href: string): string {
   }
 
   // Legacy / encoded product paths → internal checkout
-  if (
-    href.includes('%2Fproducts%2Fcloud-dma') ||
-    href.includes('/products/cloud-dma') ||
-    (href.includes('/go/TAHA') && href.includes('cloud-dma'))
-  ) {
+  if (href.includes('%2Fproducts%2Fcloud-dma') || href.includes('/products/cloud-dma')) {
     return checkoutPath('cloudDma');
   }
-  if (
-    href.includes('borderlands-3') ||
-    href.includes('/products/borderlands-3') ||
-    (href.includes('/go/TAHA') && href.includes('borderlands-3'))
-  ) {
-    return checkoutPath('mainProduct');
-  }
-  if (
-    href.includes('%2Fproducts%2Fskin-changer') ||
-    href.includes('/products/skin-changer')
-  ) {
+  if (href.includes('%2Fproducts%2Fskin-changer') || href.includes('/products/skin-changer')) {
     return checkoutPath('skinChanger');
   }
-  if (
-    href.includes('%2Fproducts%2Fhwid-spoofer') ||
-    href.includes('/products/hwid-spoofer') ||
-    (href.includes('/go/TAHA') && href.includes('hwid-spoofer'))
-  ) {
+  if (href.includes('%2Fproducts%2Fhwid-spoofer') || href.includes('/products/hwid-spoofer')) {
     return checkoutPath('hwidSpoofer');
   }
   if (href.includes('%2Fproducts%2Fugc') || href.includes('/products/ugc')) {
     return checkoutPath('ugc');
-  }
-  if (
-    href.includes('%2Fproducts%2Fdeadlock') ||
-    href.includes('/products/deadlock') ||
-    href.includes('%2Fproducts%2Ffragpunk') ||
-    href.includes('/products/fragpunk') ||
-    href.includes('fragpunk-novaxware') ||
-    (href.includes('/go/TAHA') && href.includes('sf=zadeyo'))
-  ) {
-    return checkoutPath('mainProduct');
   }
 
   return href;

@@ -79,18 +79,10 @@ function resolveInternalHref(href) {
 }
 
 const REDIRECT_ONLY = new Set([
-  '/pricing/',
   '/hwid-spoofer/',
   '/cheats/',
-  '/dota-2-maphack/',
-  '/dota-2-hero-esp/',
-  '/dota-2-scripts/',
-  '/dota-2-cheats-review/',
-  '/arena-breakout-infinite-esp/',
-  '/arena-breakout-infinite-aimbot/',
-  '/arena-breakout-infinite-cheats-pricing/',
-  '/cloud-dma-for-arena-breakout-infinite/',
-  '/arena-breakout-infinite-hwid-spoofer/',
+  '/blog/',
+  '/contact/',
 ]);
 
 const TITLE_MIN = 35;
@@ -98,18 +90,10 @@ const TITLE_MAX = 72;
 const DESC_MIN = 110;
 const DESC_MAX = 165;
 
-/** Legacy / wrong-domain or wrong-game copy on fragpunk-cheat.com. */
+/** Copy that should not ship on a live page. */
 const LEAK_PATTERNS = [
-  /dotacheats\.com/i,
-  /isle-hack/i,
-  /Arena Breakout/i,
-  /Gearbox/i,
-  /\b2K\b/,
-  /placeholder\.svg/i,
-  /AFFILIATE_LINK_PLACEHOLDER/,
   /lorem ipsum/i,
   /Site template/i,
-  /\bABI\s+Cheats\b/i,
 ];
 
 function auditPage(route, html, file) {
@@ -254,11 +238,11 @@ function runSubcommand(cmd, args, label) {
 function runCspell() {
   const globs = [
     'content/pages/index.md',
-    'content/pages/deadlock-aimbot.md',
-    'content/pages/deadlock-esp.md',
-    'content/pages/deadlock-cheats-price.md',
-    'content/pages/deadlock-cloud-dma.md',
-    'content/pages/deadlock-cheat-setup.md',
+    'content/pages/aim.md',
+    'content/pages/features.md',
+    'content/pages/pricing.md',
+    'content/pages/cloud-dma.md',
+    'content/pages/system-requirements.md',
     'src/data/faq.ts',
     'src/i18n/en.ts',
     'src/pages/404.astro',
@@ -432,8 +416,8 @@ function main() {
 
   if (fs.existsSync(path.join(dist, '404.html'))) {
     const html = fs.readFileSync(path.join(dist, '404.html'), 'utf8');
-    if (html.includes('dotacheats')) {
-      fail('hygiene', '404 page: dotacheats reference');
+    if (!html.includes('<title>')) {
+      fail('hygiene', '404 page: missing title');
     }
   } else {
     fail('links', 'dist/404.html missing');

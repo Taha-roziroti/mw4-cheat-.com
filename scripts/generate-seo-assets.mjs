@@ -4,13 +4,8 @@ import sharp from 'sharp';
 
 const root = process.cwd();
 const ogDir = path.join(root, 'public', 'og');
-const placeholderSvg = path.join(root, 'public', 'images', 'placeholder.svg');
-const heroWebp = path.join(root, 'public', 'images', 'hero', 'fragpunk-hero.webp');
-const heroSource = fs.existsSync(placeholderSvg)
-  ? placeholderSvg
-  : fs.existsSync(heroWebp)
-    ? heroWebp
-    : null;
+const placeholderSvg = path.join(root, 'public', 'images', 'showcase', 'slot-16x9.svg');
+const heroSource = fs.existsSync(placeholderSvg) ? placeholderSvg : null;
 
 const outputs = [
   'default.jpg',
@@ -24,7 +19,7 @@ const outputs = [
 
 if (!heroSource) {
   console.error(
-    'generate-seo-assets: need public/images/placeholder.svg or public/images/hero/fragpunk-hero.webp',
+    'generate-seo-assets: need public/images/showcase/slot-16x9.svg',
   );
   process.exit(1);
 }

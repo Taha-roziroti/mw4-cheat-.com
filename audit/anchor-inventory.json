@@ -1,21 +1,13 @@
 {
-  "generatedAt": "2026-12-02T18:28:56.465Z",
-  "count": 351,
+  "generatedAt": "2026-12-03T18:43:03.433Z",
+  "count": 390,
   "anchors": [
     {
       "page": "/about/",
       "region": "header",
-      "text": "deadlock-cheats.org",
-      "normalized": "deadlock-cheats.org",
+      "text": "enshrouded-cheats.com",
+      "normalized": "enshrouded-cheats.com",
       "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/about/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
@@ -23,7 +15,15 @@
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/deadlock-esp/",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/about/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -31,7 +31,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -45,9 +45,9 @@
     {
       "page": "/about/",
       "region": "header",
-      "text": "Setup primary nav",
-      "normalized": "setup primary nav",
-      "href": "/system-requirements/",
+      "text": "Review primary nav",
+      "normalized": "review primary nav",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -61,17 +61,17 @@
     {
       "page": "/about/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/deadlock-aimbot/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/deadlock-esp/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -79,7 +79,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -93,9 +93,9 @@
     {
       "page": "/about/",
       "region": "header",
-      "text": "Setup mobile menu",
-      "normalized": "setup mobile menu",
-      "href": "/system-requirements/",
+      "text": "Review mobile menu",
+      "normalized": "review mobile menu",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -109,9 +109,33 @@
     {
       "page": "/about/",
       "region": "breadcrumb",
+      "text": "feature information",
+      "normalized": "feature information",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/about/",
+      "region": "breadcrumb",
+      "text": "price page",
+      "normalized": "price page",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/about/",
+      "region": "breadcrumb",
+      "text": "forum page",
+      "normalized": "forum page",
+      "href": "/forum/",
+      "rel": ""
+    },
+    {
+      "page": "/about/",
+      "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fabout%2F&amp;text=About%20placeholder%20%7C%20Publisher%20disclosure%20shell",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fabout%2F&amp;text=About%20enshrouded-cheats.com%20%7C%20Product%20information",
       "rel": "noopener noreferrer"
     },
     {
@@ -119,7 +143,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fabout%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fabout%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -127,7 +151,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fabout%2F&amp;text=About%20placeholder%20%7C%20Publisher%20disclosure%20shell",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fabout%2F&amp;text=About%20enshrouded-cheats.com%20%7C%20Product%20information",
       "rel": "noopener noreferrer"
     },
     {
@@ -135,7 +159,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fabout%2F&amp;title=About%20placeholder%20%7C%20Publisher%20disclosure%20shell",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fabout%2F&amp;title=About%20enshrouded-cheats.com%20%7C%20Product%20information",
       "rel": "noopener noreferrer"
     },
     {
@@ -143,23 +167,15 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=About%20placeholder%20%7C%20Publisher%20disclosure%20shell%20https%3A%2F%2Fdeadlock-cheats.org%2Fabout%2F",
+      "href": "https://wa.me/?text=About%20enshrouded-cheats.com%20%7C%20Product%20information%20https%3A%2F%2Fexample.com%2Fabout%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "deadlock-cheats.org site footer",
-      "normalized": "deadlock-cheats.org site footer",
+      "text": "enshrouded-cheats.com site footer",
+      "normalized": "enshrouded-cheats.com site footer",
       "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/about/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
@@ -167,7 +183,15 @@
       "region": "breadcrumb",
       "text": "ESP",
       "normalized": "esp",
-      "href": "/deadlock-esp/",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/about/",
+      "region": "breadcrumb",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -175,7 +199,7 @@
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -189,9 +213,9 @@
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Setup",
-      "normalized": "setup",
-      "href": "/system-requirements/",
+      "text": "Review",
+      "normalized": "review",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -221,9 +245,9 @@
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Windows checklist",
-      "normalized": "windows checklist",
-      "href": "/system-requirements/",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
       "rel": ""
     },
     {
@@ -259,19 +283,299 @@
       "rel": ""
     },
     {
-      "page": "/cloud-dma/",
+      "page": "/aim/",
       "region": "header",
-      "text": "deadlock-cheats.org",
-      "normalized": "deadlock-cheats.org",
+      "text": "enshrouded-cheats.com",
+      "normalized": "enshrouded-cheats.com",
       "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "header",
+      "text": "Review primary nav",
+      "normalized": "review primary nav",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "header",
+      "text": "Home mobile menu",
+      "normalized": "home mobile menu",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "header",
+      "text": "Review mobile menu",
+      "normalized": "review mobile menu",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "full package information",
+      "normalized": "full package information",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "ESP feature information",
+      "normalized": "esp feature information",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA requirements page",
+      "normalized": "cloud dma requirements page",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "View the Enshrouded Aimbot Product",
+      "normalized": "view the enshrouded aimbot product",
+      "href": "/go/main-product/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Share on X",
+      "normalized": "share on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Faim%2F&amp;text=Enshrouded%20Aimbot%20Cheat%20%7C%20Feature%20Details",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Share on Facebook",
+      "normalized": "share on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Faim%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Share on Telegram",
+      "normalized": "share on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Faim%2F&amp;text=Enshrouded%20Aimbot%20Cheat%20%7C%20Feature%20Details",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Share on Reddit",
+      "normalized": "share on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Faim%2F&amp;title=Enshrouded%20Aimbot%20Cheat%20%7C%20Feature%20Details",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Share on WhatsApp",
+      "normalized": "share on whatsapp",
+      "href": "https://wa.me/?text=Enshrouded%20Aimbot%20Cheat%20%7C%20Feature%20Details%20https%3A%2F%2Fexample.com%2Faim%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "enshrouded-cheats.com site footer",
+      "normalized": "enshrouded-cheats.com site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Review",
+      "normalized": "review",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/aim/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/deadlock-aimbot/",
+      "text": "enshrouded-cheats.com",
+      "normalized": "enshrouded-cheats.com",
+      "href": "/",
       "rel": ""
     },
     {
@@ -279,7 +583,15 @@
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/deadlock-esp/",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -287,7 +599,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -301,9 +613,9 @@
     {
       "page": "/cloud-dma/",
       "region": "header",
-      "text": "Setup primary nav",
-      "normalized": "setup primary nav",
-      "href": "/system-requirements/",
+      "text": "Review primary nav",
+      "normalized": "review primary nav",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -317,17 +629,17 @@
     {
       "page": "/cloud-dma/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/deadlock-aimbot/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/deadlock-esp/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -335,7 +647,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -349,9 +661,9 @@
     {
       "page": "/cloud-dma/",
       "region": "header",
-      "text": "Setup mobile menu",
-      "normalized": "setup mobile menu",
-      "href": "/system-requirements/",
+      "text": "Review mobile menu",
+      "normalized": "review mobile menu",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -365,32 +677,40 @@
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "View the current Cloud DMA offer",
-      "normalized": "view the current cloud dma offer",
+      "text": "Enshrouded access plans",
+      "normalized": "enshrouded access plans",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
+      "region": "breadcrumb",
+      "text": "Enshrouded feature and product page",
+      "normalized": "enshrouded feature and product page",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
+      "region": "breadcrumb",
+      "text": "review of the published listing",
+      "normalized": "review of the published listing",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
+      "region": "breadcrumb",
+      "text": "View the Enshrouded Cloud DMA Product",
+      "normalized": "view the enshrouded cloud dma product",
       "href": "/go/main-product/",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Deadlock cheats pricing page",
-      "normalized": "deadlock cheats pricing page",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/cloud-dma/",
-      "region": "breadcrumb",
-      "text": "Windows and virtualization setup guide",
-      "normalized": "windows and virtualization setup guide",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/cloud-dma/",
-      "region": "breadcrumb",
-      "text": "addon billing help",
-      "normalized": "addon billing help",
+      "text": "Read the separate-billing note",
+      "normalized": "read the separate-billing note",
       "href": "/support/",
       "rel": ""
     },
@@ -399,7 +719,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fcloud-dma%2F&amp;text=Deadlock%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fcloud-dma%2F&amp;text=Enshrouded%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
       "rel": "noopener noreferrer"
     },
     {
@@ -407,7 +727,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fcloud-dma%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fcloud-dma%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -415,7 +735,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fcloud-dma%2F&amp;text=Deadlock%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fcloud-dma%2F&amp;text=Enshrouded%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
       "rel": "noopener noreferrer"
     },
     {
@@ -423,7 +743,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fcloud-dma%2F&amp;title=Deadlock%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fcloud-dma%2F&amp;title=Enshrouded%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
       "rel": "noopener noreferrer"
     },
     {
@@ -431,23 +751,15 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Deadlock%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements%20https%3A%2F%2Fdeadlock-cheats.org%2Fcloud-dma%2F",
+      "href": "https://wa.me/?text=Enshrouded%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements%20https%3A%2F%2Fexample.com%2Fcloud-dma%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "deadlock-cheats.org site footer",
-      "normalized": "deadlock-cheats.org site footer",
+      "text": "enshrouded-cheats.com site footer",
+      "normalized": "enshrouded-cheats.com site footer",
       "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/cloud-dma/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
@@ -455,7 +767,15 @@
       "region": "breadcrumb",
       "text": "ESP",
       "normalized": "esp",
-      "href": "/deadlock-esp/",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
+      "region": "breadcrumb",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -463,7 +783,7 @@
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -477,9 +797,9 @@
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Setup",
-      "normalized": "setup",
-      "href": "/system-requirements/",
+      "text": "Review",
+      "normalized": "review",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -509,9 +829,9 @@
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Windows checklist",
-      "normalized": "windows checklist",
-      "href": "/system-requirements/",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
       "rel": ""
     },
     {
@@ -555,875 +875,571 @@
       "rel": ""
     },
     {
-      "page": "/deadlock-aimbot/",
+      "page": "/faq/",
       "region": "header",
-      "text": "deadlock-cheats.org",
-      "normalized": "deadlock-cheats.org",
+      "text": "enshrouded-cheats.com",
+      "normalized": "enshrouded-cheats.com",
       "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "header",
-      "text": "Setup primary nav",
-      "normalized": "setup primary nav",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "header",
-      "text": "Home mobile menu",
-      "normalized": "home mobile menu",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "header",
-      "text": "Setup mobile menu",
-      "normalized": "setup mobile menu",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "main Deadlock cheats product page",
-      "normalized": "main deadlock cheats product page",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Deadlock Cloud DMA requirements",
-      "normalized": "deadlock cloud dma requirements",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Deadlock pricing guide",
-      "normalized": "deadlock pricing guide",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Check the Deadlock aimbot product offer",
-      "normalized": "check the deadlock aimbot product offer",
-      "href": "/go/main-product/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-aimbot%2F&amp;text=Deadlock%20Aimbot%20%7C%20Features%20%26%20Product%20Details",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-aimbot%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-aimbot%2F&amp;text=Deadlock%20Aimbot%20%7C%20Features%20%26%20Product%20Details",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-aimbot%2F&amp;title=Deadlock%20Aimbot%20%7C%20Features%20%26%20Product%20Details",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Deadlock%20Aimbot%20%7C%20Features%20%26%20Product%20Details%20https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-aimbot%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "deadlock-cheats.org site footer",
-      "normalized": "deadlock-cheats.org site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Setup",
-      "normalized": "setup",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Plan cards on this page",
-      "normalized": "plan cards on this page",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Choose a checkout",
-      "normalized": "choose a checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Windows checklist",
-      "normalized": "windows checklist",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-aimbot/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "deadlock-cheats.org",
-      "normalized": "deadlock-cheats.org",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "Setup primary nav",
-      "normalized": "setup primary nav",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "Home mobile menu",
-      "normalized": "home mobile menu",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "header",
-      "text": "Setup mobile menu",
-      "normalized": "setup mobile menu",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Check the current Deadlock product price",
-      "normalized": "check the current deadlock product price",
-      "href": "/go/main-product/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA pricing and setup explanation",
-      "normalized": "cloud dma pricing and setup explanation",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Deadlock setup requirements",
-      "normalized": "deadlock setup requirements",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "View the current Deadlock plans and pricing",
-      "normalized": "view the current deadlock plans and pricing",
-      "href": "/go/main-product/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-cheats-price%2F&amp;text=Deadlock%20Cheats%20Price%20%7C%20Plans%20%26%20Costs",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-cheats-price%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-cheats-price%2F&amp;text=Deadlock%20Cheats%20Price%20%7C%20Plans%20%26%20Costs",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-cheats-price%2F&amp;title=Deadlock%20Cheats%20Price%20%7C%20Plans%20%26%20Costs",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Deadlock%20Cheats%20Price%20%7C%20Plans%20%26%20Costs%20https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-cheats-price%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "deadlock-cheats.org site footer",
-      "normalized": "deadlock-cheats.org site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Setup",
-      "normalized": "setup",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Plan cards on this page",
-      "normalized": "plan cards on this page",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Choose a checkout",
-      "normalized": "choose a checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Windows checklist",
-      "normalized": "windows checklist",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-cheats-price/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "deadlock-cheats.org",
-      "normalized": "deadlock-cheats.org",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "Setup primary nav",
-      "normalized": "setup primary nav",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "Home mobile menu",
-      "normalized": "home mobile menu",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "header",
-      "text": "Setup mobile menu",
-      "normalized": "setup mobile menu",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Deadlock aimbot page",
-      "normalized": "deadlock aimbot page",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "main Deadlock cheats page",
-      "normalized": "main deadlock cheats page",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Deadlock cheats pricing guide",
-      "normalized": "deadlock cheats pricing guide",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "View the current Deadlock ESP product offer",
-      "normalized": "view the current deadlock esp product offer",
-      "href": "/go/main-product/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-esp%2F&amp;text=Deadlock%20ESP%20%7C%20Hero%2C%20Lane%20%26%20Map%20Features",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-esp%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-esp%2F&amp;text=Deadlock%20ESP%20%7C%20Hero%2C%20Lane%20%26%20Map%20Features",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-esp%2F&amp;title=Deadlock%20ESP%20%7C%20Hero%2C%20Lane%20%26%20Map%20Features",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Deadlock%20ESP%20%7C%20Hero%2C%20Lane%20%26%20Map%20Features%20https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-esp%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "deadlock-cheats.org site footer",
-      "normalized": "deadlock-cheats.org site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Setup",
-      "normalized": "setup",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Plan cards on this page",
-      "normalized": "plan cards on this page",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Choose a checkout",
-      "normalized": "choose a checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Windows checklist",
-      "normalized": "windows checklist",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/deadlock-esp/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
       "rel": ""
     },
     {
       "page": "/faq/",
-      "region": "body",
-      "text": "Redirecting from /faq/ to /system-requirements/",
-      "normalized": "redirecting from /faq/ to /system-requirements/",
-      "href": "/system-requirements/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "header",
+      "text": "Review primary nav",
+      "normalized": "review primary nav",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "header",
+      "text": "Home mobile menu",
+      "normalized": "home mobile menu",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "header",
+      "text": "Review mobile menu",
+      "normalized": "review mobile menu",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Enshrouded product details",
+      "normalized": "enshrouded product details",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "price information",
+      "normalized": "price information",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA requirements page",
+      "normalized": "cloud dma requirements page",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Share on X",
+      "normalized": "share on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Ffaq%2F&amp;text=Product%20FAQ%20%7C%20enshrouded-cheats.com",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Share on Facebook",
+      "normalized": "share on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Ffaq%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Share on Telegram",
+      "normalized": "share on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Ffaq%2F&amp;text=Product%20FAQ%20%7C%20enshrouded-cheats.com",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Share on Reddit",
+      "normalized": "share on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Ffaq%2F&amp;title=Product%20FAQ%20%7C%20enshrouded-cheats.com",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Share on WhatsApp",
+      "normalized": "share on whatsapp",
+      "href": "https://wa.me/?text=Product%20FAQ%20%7C%20enshrouded-cheats.com%20https%3A%2F%2Fexample.com%2Ffaq%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "enshrouded-cheats.com site footer",
+      "normalized": "enshrouded-cheats.com site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Review",
+      "normalized": "review",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "enshrouded-cheats.com",
+      "normalized": "enshrouded-cheats.com",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "Review primary nav",
+      "normalized": "review primary nav",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "Home mobile menu",
+      "normalized": "home mobile menu",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "header",
+      "text": "Review mobile menu",
+      "normalized": "review mobile menu",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "main Enshrouded product page",
+      "normalized": "main enshrouded product page",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "current access pricing",
+      "normalized": "current access pricing",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA setup page",
+      "normalized": "cloud dma setup page",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "View the Enshrouded ESP Product",
+      "normalized": "view the enshrouded esp product",
+      "href": "/go/main-product/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Share on X",
+      "normalized": "share on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Ffeatures%2F&amp;text=Enshrouded%20ESP%20%7C%20Shroud%2C%20Chest%20%26%20Base%20Features",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Share on Facebook",
+      "normalized": "share on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Ffeatures%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Share on Telegram",
+      "normalized": "share on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Ffeatures%2F&amp;text=Enshrouded%20ESP%20%7C%20Shroud%2C%20Chest%20%26%20Base%20Features",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Share on Reddit",
+      "normalized": "share on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Ffeatures%2F&amp;title=Enshrouded%20ESP%20%7C%20Shroud%2C%20Chest%20%26%20Base%20Features",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Share on WhatsApp",
+      "normalized": "share on whatsapp",
+      "href": "https://wa.me/?text=Enshrouded%20ESP%20%7C%20Shroud%2C%20Chest%20%26%20Base%20Features%20https%3A%2F%2Fexample.com%2Ffeatures%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "enshrouded-cheats.com site footer",
+      "normalized": "enshrouded-cheats.com site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Review",
+      "normalized": "review",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/features/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
       "rel": ""
     },
     {
@@ -1445,17 +1461,9 @@
     {
       "page": "/",
       "region": "header",
-      "text": "deadlock-cheats.org",
-      "normalized": "deadlock-cheats.org",
+      "text": "enshrouded-cheats.com",
+      "normalized": "enshrouded-cheats.com",
       "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
@@ -1463,7 +1471,15 @@
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/deadlock-esp/",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -1471,7 +1487,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -1485,9 +1501,9 @@
     {
       "page": "/",
       "region": "header",
-      "text": "Setup primary nav",
-      "normalized": "setup primary nav",
-      "href": "/system-requirements/",
+      "text": "Review primary nav",
+      "normalized": "review primary nav",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -1501,17 +1517,17 @@
     {
       "page": "/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/deadlock-aimbot/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/deadlock-esp/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -1519,7 +1535,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -1533,16 +1549,48 @@
     {
       "page": "/",
       "region": "header",
-      "text": "Setup mobile menu",
-      "normalized": "setup mobile menu",
-      "href": "/system-requirements/",
+      "text": "Review mobile menu",
+      "normalized": "review mobile menu",
+      "href": "/review/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "body",
-      "text": "View the Deadlock cheat offer",
-      "normalized": "view the deadlock cheat offer",
+      "text": "Enshrouded ESP feature page",
+      "normalized": "enshrouded esp feature page",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "body",
+      "text": "Enshrouded aimbot feature page",
+      "normalized": "enshrouded aimbot feature page",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "body",
+      "text": "Cloud DMA setup information",
+      "normalized": "cloud dma setup information",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "body",
+      "text": "Enshrouded access pricing",
+      "normalized": "enshrouded access pricing",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "body",
+      "text": "View Enshrouded Cheats on Zadeyo",
+      "normalized": "view enshrouded cheats on zadeyo",
       "href": "/go/main-product/",
       "rel": ""
     },
@@ -1551,7 +1599,7 @@
       "region": "header",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2F&amp;text=Deadlock%20Cheats%20%7C%20Features%2C%20Pricing%2C%20and%20Setup%20Guide",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2F&amp;text=Buy%20Enshrouded%20Cheats%20for%20PC%20%7C%20Features%20%26%20Plans",
       "rel": "noopener noreferrer"
     },
     {
@@ -1559,7 +1607,7 @@
       "region": "header",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -1567,7 +1615,7 @@
       "region": "header",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2F&amp;text=Deadlock%20Cheats%20%7C%20Features%2C%20Pricing%2C%20and%20Setup%20Guide",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2F&amp;text=Buy%20Enshrouded%20Cheats%20for%20PC%20%7C%20Features%20%26%20Plans",
       "rel": "noopener noreferrer"
     },
     {
@@ -1575,7 +1623,7 @@
       "region": "header",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2F&amp;title=Deadlock%20Cheats%20%7C%20Features%2C%20Pricing%2C%20and%20Setup%20Guide",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2F&amp;title=Buy%20Enshrouded%20Cheats%20for%20PC%20%7C%20Features%20%26%20Plans",
       "rel": "noopener noreferrer"
     },
     {
@@ -1583,23 +1631,15 @@
       "region": "header",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Deadlock%20Cheats%20%7C%20Features%2C%20Pricing%2C%20and%20Setup%20Guide%20https%3A%2F%2Fdeadlock-cheats.org%2F",
+      "href": "https://wa.me/?text=Buy%20Enshrouded%20Cheats%20for%20PC%20%7C%20Features%20%26%20Plans%20https%3A%2F%2Fexample.com%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/",
       "region": "header",
-      "text": "deadlock-cheats.org site footer",
-      "normalized": "deadlock-cheats.org site footer",
+      "text": "enshrouded-cheats.com site footer",
+      "normalized": "enshrouded-cheats.com site footer",
       "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
@@ -1607,7 +1647,15 @@
       "region": "header",
       "text": "ESP",
       "normalized": "esp",
-      "href": "/deadlock-esp/",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -1615,7 +1663,7 @@
       "region": "header",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -1629,9 +1677,9 @@
     {
       "page": "/",
       "region": "header",
-      "text": "Setup",
-      "normalized": "setup",
-      "href": "/system-requirements/",
+      "text": "Review",
+      "normalized": "review",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -1661,9 +1709,9 @@
     {
       "page": "/",
       "region": "header",
-      "text": "Windows checklist",
-      "normalized": "windows checklist",
-      "href": "/system-requirements/",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
       "rel": ""
     },
     {
@@ -1699,39 +1747,39 @@
       "rel": ""
     },
     {
-      "page": "/privacy/",
+      "page": "/pricing/",
       "region": "header",
-      "text": "deadlock-cheats.org",
-      "normalized": "deadlock-cheats.org",
+      "text": "enshrouded-cheats.com",
+      "normalized": "enshrouded-cheats.com",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
+      "page": "/pricing/",
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/deadlock-esp/",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/privacy/",
+      "page": "/pricing/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
-      "page": "/privacy/",
+      "page": "/pricing/",
       "region": "header",
       "text": "Cloud DMA primary nav",
       "normalized": "cloud dma primary nav",
@@ -1739,271 +1787,15 @@
       "rel": ""
     },
     {
-      "page": "/privacy/",
+      "page": "/pricing/",
       "region": "header",
-      "text": "Setup primary nav",
-      "normalized": "setup primary nav",
-      "href": "/system-requirements/",
+      "text": "Review primary nav",
+      "normalized": "review primary nav",
+      "href": "/review/",
       "rel": ""
     },
     {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Home mobile menu",
-      "normalized": "home mobile menu",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Setup mobile menu",
-      "normalized": "setup mobile menu",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fprivacy%2F&amp;text=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fprivacy%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fprivacy%2F&amp;text=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fprivacy%2F&amp;title=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell%20https%3A%2F%2Fdeadlock-cheats.org%2Fprivacy%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "deadlock-cheats.org site footer",
-      "normalized": "deadlock-cheats.org site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Setup",
-      "normalized": "setup",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Plan cards on this page",
-      "normalized": "plan cards on this page",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Choose a checkout",
-      "normalized": "choose a checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Windows checklist",
-      "normalized": "windows checklist",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "header",
-      "text": "deadlock-cheats.org",
-      "normalized": "deadlock-cheats.org",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "header",
-      "text": "Setup primary nav",
-      "normalized": "setup primary nav",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
+      "page": "/pricing/",
       "region": "header",
       "text": "Home mobile menu",
       "normalized": "home mobile menu",
@@ -2011,31 +1803,31 @@
       "rel": ""
     },
     {
-      "page": "/support/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
+      "page": "/pricing/",
       "region": "header",
       "text": "ESP mobile menu",
       "normalized": "esp mobile menu",
-      "href": "/deadlock-esp/",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/support/",
+      "page": "/pricing/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
-      "page": "/support/",
+      "page": "/pricing/",
       "region": "header",
       "text": "Cloud DMA mobile menu",
       "normalized": "cloud dma mobile menu",
@@ -2043,15 +1835,15 @@
       "rel": ""
     },
     {
-      "page": "/support/",
+      "page": "/pricing/",
       "region": "header",
-      "text": "Setup mobile menu",
-      "normalized": "setup mobile menu",
-      "href": "/system-requirements/",
+      "text": "Review mobile menu",
+      "normalized": "review mobile menu",
+      "href": "/review/",
       "rel": ""
     },
     {
-      "page": "/support/",
+      "page": "/pricing/",
       "region": "breadcrumb",
       "text": "Home",
       "normalized": "home",
@@ -2059,355 +1851,875 @@
       "rel": ""
     },
     {
-      "page": "/support/",
+      "page": "/pricing/",
       "region": "breadcrumb",
-      "text": "price breakdown",
-      "normalized": "price breakdown",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "setup and system requirements page",
-      "normalized": "setup and system requirements page",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "product checkout",
-      "normalized": "product checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "player and loot marker guide",
-      "normalized": "player and loot marker guide",
-      "href": "/fragpunk-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "FOV and smoothing field notes",
-      "normalized": "fov and smoothing field notes",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA preparation article",
-      "normalized": "cloud dma preparation article",
-      "href": "/guides/cloud-dma-setup/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "account versus hardware enforcement guide",
-      "normalized": "account versus hardware enforcement guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsupport%2F&amp;text=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fsupport%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsupport%2F&amp;text=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsupport%2F&amp;title=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell%20https%3A%2F%2Fdeadlock-cheats.org%2Fsupport%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "deadlock-cheats.org site footer",
-      "normalized": "deadlock-cheats.org site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
+      "text": "Cloud DMA cost and setup details",
+      "normalized": "cloud dma cost and setup details",
       "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/support/",
+      "page": "/pricing/",
       "region": "breadcrumb",
-      "text": "Setup",
-      "normalized": "setup",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Plan cards on this page",
-      "normalized": "plan cards on this page",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Choose a checkout",
-      "normalized": "choose a checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Windows checklist",
-      "normalized": "windows checklist",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "deadlock-cheats.org",
-      "normalized": "deadlock-cheats.org",
+      "text": "main product details",
+      "normalized": "main product details",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "Setup primary nav",
-      "normalized": "setup primary nav",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "Home mobile menu",
-      "normalized": "home mobile menu",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/deadlock-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/deadlock-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "Setup mobile menu",
-      "normalized": "setup mobile menu",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
+      "page": "/pricing/",
       "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
+      "text": "published product review",
+      "normalized": "published product review",
+      "href": "/review/",
       "rel": ""
     },
     {
-      "page": "/system-requirements/",
+      "page": "/pricing/",
       "region": "breadcrumb",
-      "text": "Deadlock Cloud DMA guide",
-      "normalized": "deadlock cloud dma guide",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "breadcrumb",
-      "text": "Deadlock pricing breakdown",
-      "normalized": "deadlock pricing breakdown",
-      "href": "/deadlock-cheats-price/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "breadcrumb",
-      "text": "Deadlock cheats homepage",
-      "normalized": "deadlock cheats homepage",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "breadcrumb",
-      "text": "View the Deadlock product listing",
-      "normalized": "view the deadlock product listing",
+      "text": "View Current Enshrouded Cheats Pricing",
+      "normalized": "view current enshrouded cheats pricing",
       "href": "/go/main-product/",
       "rel": ""
     },
     {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Share on X",
+      "normalized": "share on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fpricing%2F&amp;text=Enshrouded%20Cheats%20Price%20%7C%20Monthly%20vs%20Lifetime",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Share on Facebook",
+      "normalized": "share on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fpricing%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Share on Telegram",
+      "normalized": "share on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fpricing%2F&amp;text=Enshrouded%20Cheats%20Price%20%7C%20Monthly%20vs%20Lifetime",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Share on Reddit",
+      "normalized": "share on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fpricing%2F&amp;title=Enshrouded%20Cheats%20Price%20%7C%20Monthly%20vs%20Lifetime",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Share on WhatsApp",
+      "normalized": "share on whatsapp",
+      "href": "https://wa.me/?text=Enshrouded%20Cheats%20Price%20%7C%20Monthly%20vs%20Lifetime%20https%3A%2F%2Fexample.com%2Fpricing%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "enshrouded-cheats.com site footer",
+      "normalized": "enshrouded-cheats.com site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Review",
+      "normalized": "review",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/pricing/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "enshrouded-cheats.com",
+      "normalized": "enshrouded-cheats.com",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Review primary nav",
+      "normalized": "review primary nav",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Home mobile menu",
+      "normalized": "home mobile menu",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Review mobile menu",
+      "normalized": "review mobile menu",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Share on X",
+      "normalized": "share on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;text=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Share on Facebook",
+      "normalized": "share on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fprivacy%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Share on Telegram",
+      "normalized": "share on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;text=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Share on Reddit",
+      "normalized": "share on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;title=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Share on WhatsApp",
+      "normalized": "share on whatsapp",
+      "href": "https://wa.me/?text=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell%20https%3A%2F%2Fexample.com%2Fprivacy%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "enshrouded-cheats.com site footer",
+      "normalized": "enshrouded-cheats.com site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Review",
+      "normalized": "review",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "enshrouded-cheats.com",
+      "normalized": "enshrouded-cheats.com",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "Review primary nav",
+      "normalized": "review primary nav",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "Home mobile menu",
+      "normalized": "home mobile menu",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "Review mobile menu",
+      "normalized": "review mobile menu",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "support price notes",
+      "normalized": "support price notes",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "support Cloud DMA notes",
+      "normalized": "support cloud dma notes",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "support checkout link",
+      "normalized": "support checkout link",
+      "href": "/go/main-product/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "support ESP notes",
+      "normalized": "support esp notes",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "support aimbot notes",
+      "normalized": "support aimbot notes",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "support add-on notes",
+      "normalized": "support add-on notes",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "support review notes",
+      "normalized": "support review notes",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Share on X",
+      "normalized": "share on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;text=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Share on Facebook",
+      "normalized": "share on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fsupport%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Share on Telegram",
+      "normalized": "share on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;text=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Share on Reddit",
+      "normalized": "share on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;title=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Share on WhatsApp",
+      "normalized": "share on whatsapp",
+      "href": "https://wa.me/?text=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell%20https%3A%2F%2Fexample.com%2Fsupport%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "enshrouded-cheats.com site footer",
+      "normalized": "enshrouded-cheats.com site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Review",
+      "normalized": "review",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "enshrouded-cheats.com",
+      "normalized": "enshrouded-cheats.com",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Review primary nav",
+      "normalized": "review primary nav",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Home mobile menu",
+      "normalized": "home mobile menu",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/aim/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Review mobile menu",
+      "normalized": "review mobile menu",
+      "href": "/review/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA architecture page",
+      "normalized": "cloud dma architecture page",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
       "page": "/system-requirements/",
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsystem-requirements%2F&amp;text=Deadlock%20Cheat%20Setup%20%7C%20Windows%20%26%20Hyper-V",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fsystem-requirements%2F&amp;text=Enshrouded%20System%20Requirements%20%7C%20Listed%20Checks",
       "rel": "noopener noreferrer"
     },
     {
@@ -2415,7 +2727,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fsystem-requirements%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fsystem-requirements%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -2423,7 +2735,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsystem-requirements%2F&amp;text=Deadlock%20Cheat%20Setup%20%7C%20Windows%20%26%20Hyper-V",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fsystem-requirements%2F&amp;text=Enshrouded%20System%20Requirements%20%7C%20Listed%20Checks",
       "rel": "noopener noreferrer"
     },
     {
@@ -2431,7 +2743,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsystem-requirements%2F&amp;title=Deadlock%20Cheat%20Setup%20%7C%20Windows%20%26%20Hyper-V",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fsystem-requirements%2F&amp;title=Enshrouded%20System%20Requirements%20%7C%20Listed%20Checks",
       "rel": "noopener noreferrer"
     },
     {
@@ -2439,23 +2751,15 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Deadlock%20Cheat%20Setup%20%7C%20Windows%20%26%20Hyper-V%20https%3A%2F%2Fdeadlock-cheats.org%2Fsystem-requirements%2F",
+      "href": "https://wa.me/?text=Enshrouded%20System%20Requirements%20%7C%20Listed%20Checks%20https%3A%2F%2Fexample.com%2Fsystem-requirements%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "deadlock-cheats.org site footer",
-      "normalized": "deadlock-cheats.org site footer",
+      "text": "enshrouded-cheats.com site footer",
+      "normalized": "enshrouded-cheats.com site footer",
       "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
@@ -2463,7 +2767,15 @@
       "region": "breadcrumb",
       "text": "ESP",
       "normalized": "esp",
-      "href": "/deadlock-esp/",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -2471,7 +2783,7 @@
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -2485,9 +2797,9 @@
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "Setup",
-      "normalized": "setup",
-      "href": "/system-requirements/",
+      "text": "Review",
+      "normalized": "review",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -2517,9 +2829,9 @@
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "Windows checklist",
-      "normalized": "windows checklist",
-      "href": "/system-requirements/",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
       "rel": ""
     },
     {
@@ -2557,17 +2869,9 @@
     {
       "page": "/terms/",
       "region": "header",
-      "text": "deadlock-cheats.org",
-      "normalized": "deadlock-cheats.org",
+      "text": "enshrouded-cheats.com",
+      "normalized": "enshrouded-cheats.com",
       "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/terms/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
@@ -2575,7 +2879,15 @@
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/deadlock-esp/",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/terms/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -2583,7 +2895,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -2597,9 +2909,9 @@
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Setup primary nav",
-      "normalized": "setup primary nav",
-      "href": "/system-requirements/",
+      "text": "Review primary nav",
+      "normalized": "review primary nav",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -2613,17 +2925,17 @@
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/deadlock-aimbot/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/deadlock-esp/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -2631,7 +2943,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -2645,9 +2957,9 @@
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Setup mobile menu",
-      "normalized": "setup mobile menu",
-      "href": "/system-requirements/",
+      "text": "Review mobile menu",
+      "normalized": "review mobile menu",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -2663,7 +2975,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fterms%2F&amp;text=Terms%20of%20service%20placeholder%20%7C%20Site%20guide%20rules",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;text=Terms%20of%20service%20%7C%20Purchase%20and%20refund%20rules",
       "rel": "noopener noreferrer"
     },
     {
@@ -2671,7 +2983,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fterms%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fterms%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -2679,7 +2991,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fterms%2F&amp;text=Terms%20of%20service%20placeholder%20%7C%20Site%20guide%20rules",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;text=Terms%20of%20service%20%7C%20Purchase%20and%20refund%20rules",
       "rel": "noopener noreferrer"
     },
     {
@@ -2687,7 +2999,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fterms%2F&amp;title=Terms%20of%20service%20placeholder%20%7C%20Site%20guide%20rules",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;title=Terms%20of%20service%20%7C%20Purchase%20and%20refund%20rules",
       "rel": "noopener noreferrer"
     },
     {
@@ -2695,23 +3007,15 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Terms%20of%20service%20placeholder%20%7C%20Site%20guide%20rules%20https%3A%2F%2Fdeadlock-cheats.org%2Fterms%2F",
+      "href": "https://wa.me/?text=Terms%20of%20service%20%7C%20Purchase%20and%20refund%20rules%20https%3A%2F%2Fexample.com%2Fterms%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "deadlock-cheats.org site footer",
-      "normalized": "deadlock-cheats.org site footer",
+      "text": "enshrouded-cheats.com site footer",
+      "normalized": "enshrouded-cheats.com site footer",
       "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/terms/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
@@ -2719,7 +3023,15 @@
       "region": "breadcrumb",
       "text": "ESP",
       "normalized": "esp",
-      "href": "/deadlock-esp/",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/terms/",
+      "region": "breadcrumb",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/aim/",
       "rel": ""
     },
     {
@@ -2727,7 +3039,7 @@
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/deadlock-cheats-price/",
+      "href": "/pricing/",
       "rel": ""
     },
     {
@@ -2741,9 +3053,9 @@
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Setup",
-      "normalized": "setup",
-      "href": "/system-requirements/",
+      "text": "Review",
+      "normalized": "review",
+      "href": "/review/",
       "rel": ""
     },
     {
@@ -2773,9 +3085,9 @@
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Windows checklist",
-      "normalized": "windows checklist",
-      "href": "/system-requirements/",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
       "rel": ""
     },
     {

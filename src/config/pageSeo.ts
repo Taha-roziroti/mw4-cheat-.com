@@ -43,36 +43,15 @@ const money = {
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': money.home,
-  '/fragpunk-cheats-pricing/': money.pricing,
+  '/pricing/': money.pricing,
   '/features/': money.features,
+  '/aim/': {
+    title: '[Page title] Aim page shell for new copy',
+    description:
+      '[Page description] Aim placeholder summary for this route. Replace this sentence with the real summary before you publish the page.',
+  },
   '/cloud-dma/': money.cloudDma,
   '/system-requirements/': money.requirements,
-  '/fragpunk-aimbot/': {
-    title: 'Aim module placeholder | Feature shell route',
-    description:
-      'Placeholder aim-related landing page for sliders, settings bullets, and checkout context. Swap in vendor-accurate toggles and screenshots before you run ads.',
-  },
-  '/fragpunk-esp/': {
-    title: 'ESP module placeholder | Overlay shell route',
-    description:
-      'Placeholder ESP route for box styles, distance caps, and team filters. Keep copy unique from the features hub and attach stills that match each toggle name.',
-  },
-  '/fragpunk-triggerbot/': {
-    title: 'Trigger module placeholder | Feature shell route',
-    description:
-      'Placeholder trigger route for timing modules and safety notes. Replace with vendor-listed keys, delays, and risk language once the build is verified.',
-  },
-  '/fragpunk-competitive/': {
-    title: 'Competitive tier placeholder | Variant shell',
-    description:
-      'Placeholder variant page for higher-pressure lobbies or ranked modes. Document differences from the core SKU and add unique stills before publishing comparisons.',
-  },
-  '/best-fragpunk-cheats/': {
-    title: 'Compare plans placeholder | Ranking shell page',
-    description:
-      'Placeholder comparison page for shoppers who want a table before checkout. Add real rows and screenshots before you rank this URL in search.',
-  },
-  '/cloud-dma-fragpunk/': money.cloudDma,
   '/faq/': money.faq,
   '/support/': {
     title: 'Support placeholder | Orders and setup shell',
@@ -82,7 +61,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/about/': {
     title: 'About placeholder | Publisher disclosure shell',
     description:
-      'Who publishes this domain, what the Deadlock pages cover, and how the screenshots on those pages are checked now.',
+      '[Page description] Who publishes this site, which pages are placeholders, and where new screenshots will go.',
   },
   '/guides/system-requirements/': money.requirements,
   '/guides/cloud-dma-setup/': {
@@ -96,9 +75,9 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
       'Placeholder privacy policy for analytics, support email, and affiliate cookies. Replace with counsel-reviewed language before collecting identifiable support mail.',
   },
   '/terms/': {
-    title: 'Terms of service placeholder | Site guide rules',
+    title: 'Terms of service | Purchase and refund rules',
     description:
-      'Placeholder terms page for visitors using guides and checkout bridges. Vendor license and refund rules still govern payment after you configure partner URLs.',
+      'Terms for visitors using the guides and checkout bridges. The vendor license and refund rules govern payment after checkout.',
   },
   '/contact/': {
     title: 'Contact placeholder | Support routing shell',
@@ -115,12 +94,12 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     description:
       'Forum shell with placeholder threads and moderation rules. Replace topics with real community discussion once you launch support or Discord bridges.',
   },
-  '/products/fragpunk-cheats/': {
+  '/products/': {
     title: 'Product catalog placeholder | Tier shell index',
     description:
       'Placeholder catalog for tier and utility SKUs. Wire checkout bridges, carousel images, and requirement blocks before you list products in search.',
   },
-  '/products/fragpunk-cheats/utilities/': {
+  '/products/utilities/': {
     title: 'Utilities placeholder | Add-on compare shell',
     description:
       'Placeholder utility comparison for HWID and infrastructure SKUs. Document scope, billing, and screenshots before you link utilities from the homepage.',

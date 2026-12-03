@@ -1,13 +1,5 @@
 import { checkoutPath, PRIMARY_CHECKOUT_PATH } from '../config/checkout';
-import {
-  cloudDmaOffer,
-  CLOUD_DMA_CHECKOUT,
-  hwidSpooferOffer,
-  HWID_SPOOFER_CHECKOUT,
-  MAIN_PRODUCT_CHECKOUT,
-  mainProductOffers,
-} from '../data/productCatalog';
-import { PLACEHOLDER_COPY, PLACEHOLDER_IMAGE } from '../data/placeholders';
+import { CLOUD_DMA_CHECKOUT, MAIN_PRODUCT_CHECKOUT } from '../data/productCatalog';
 import { PRODUCT_ID, SITE_URL } from '../data/site';
 import {
   breadcrumbSchema,
@@ -22,7 +14,7 @@ export function breadcrumbsForRoute(route: string): BreadcrumbItem[] {
   if (route === '/pricing/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Pricing', path: '/pricing/' },
+      { name: '[Nav pricing]', path: '/pricing/' },
     ];
   }
   if (route === '/cloud-dma/') {
@@ -50,64 +42,16 @@ export function breadcrumbsForRoute(route: string): BreadcrumbItem[] {
       { name: 'System requirements', path: '/guides/system-requirements/' },
     ];
   }
-  if (route === '/fragpunk-cheats-pricing/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: 'Pricing', path: '/fragpunk-cheats-pricing/' },
-    ];
-  }
   if (route === '/features/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Features', path: '/features/' },
+      { name: '[Nav features]', path: '/features/' },
     ];
   }
-  if (route === '/cloud-dma/') {
+  if (route === '/aim/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Cloud DMA', path: '/cloud-dma/' },
-    ];
-  }
-  if (route === '/system-requirements/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: 'Requirements', path: '/system-requirements/' },
-    ];
-  }
-  if (route === '/fragpunk-esp/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: 'Fragpunk ESP', path: '/fragpunk-esp/' },
-    ];
-  }
-  if (route === '/fragpunk-aimbot/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: 'Fragpunk Aimbot', path: '/fragpunk-aimbot/' },
-    ];
-  }
-  if (route === '/fragpunk-triggerbot/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: 'Fragpunk Triggerbot', path: '/fragpunk-triggerbot/' },
-    ];
-  }
-  if (route === '/fragpunk-competitive/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: 'Competitive variant', path: '/fragpunk-competitive/' },
-    ];
-  }
-  if (route === '/best-fragpunk-cheats/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: 'Compare listings', path: '/best-fragpunk-cheats/' },
-    ];
-  }
-  if (route === '/cloud-dma-fragpunk/') {
-    return [
-      { name: 'Home', path: '/' },
-      { name: 'Cloud DMA', path: '/cloud-dma-fragpunk/' },
+      { name: '[Nav aim]', path: '/aim/' },
     ];
   }
   return [{ name: 'Home', path: '/' }];
@@ -127,51 +71,37 @@ export function jsonLdForContentPage(input: {
     if (input.route === '/') {
       blocks.push(
         productSchema({
-          name: PLACEHOLDER_COPY.productName,
+          name: 'Enshrouded cheats for PC',
           description: input.metaDescription,
           url: '/',
           offerUrl: MAIN_PRODUCT_CHECKOUT,
-          sku: 'main-product',
-          image: PLACEHOLDER_IMAGE,
+          sku: 'enshrouded-cheats',
           productId: PRODUCT_ID,
-          offers: [...mainProductOffers],
+          omitOffers: true,
         }),
       );
-    } else if (input.route === '/cloud-dma/' || input.route === '/cloud-dma-fragpunk/') {
-      const productUrl = input.route;
+    } else if (input.route === '/pricing/') {
       blocks.push(
         productSchema({
-          name: 'Cloud DMA (placeholder)',
+          name: 'Enshrouded cheats',
           description: input.metaDescription,
-          url: productUrl,
+          url: '/pricing/',
+          offerUrl: MAIN_PRODUCT_CHECKOUT,
+          sku: 'enshrouded-cheats-license',
+          productId: `${SITE_URL}/pricing/#product`,
+          omitOffers: true,
+        }),
+      );
+    } else if (input.route === '/cloud-dma/') {
+      blocks.push(
+        productSchema({
+          name: 'Enshrouded Cloud DMA',
+          description: input.metaDescription,
+          url: '/cloud-dma/',
           offerUrl: CLOUD_DMA_CHECKOUT,
-          sku: 'cloud-dma-fragpunk',
-          productId: `${SITE_URL}${productUrl}#product`,
-          offers: [
-            {
-              name: cloudDmaOffer.name,
-              priceUsd: cloudDmaOffer.priceUsd,
-              url: CLOUD_DMA_CHECKOUT,
-            },
-          ],
-        }),
-      );
-    } else if (input.route === '/hwid-spoofer/') {
-      blocks.push(
-        productSchema({
-          name: 'HWID Spoofer',
-          description: input.metaDescription,
-          url: '/hwid-spoofer/',
-          offerUrl: HWID_SPOOFER_CHECKOUT,
-          sku: 'hwid-spoofer',
-          productId: `${SITE_URL}/hwid-spoofer/#product`,
-          offers: [
-            {
-              name: hwidSpooferOffer.name,
-              priceUsd: hwidSpooferOffer.priceUsd,
-              url: HWID_SPOOFER_CHECKOUT,
-            },
-          ],
+          sku: 'enshrouded-cloud-dma',
+          productId: `${SITE_URL}/cloud-dma/#product`,
+          omitOffers: true,
         }),
       );
     }

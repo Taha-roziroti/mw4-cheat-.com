@@ -63,11 +63,13 @@ const mergedJsonLd = jsonLd
 
 const sharePaths = new Set<string>([
   ...INDEXABLE_MONEY_ROUTES,
-  '/deadlock-aimbot/',
-  '/deadlock-esp/',
-  '/deadlock-cheats-price/',
-  '/cloud-dma/',
+  '/aim/',
+  '/features/',
   '/system-requirements/',
+  '/pricing/',
+  '/cloud-dma/',
+  '/review/',
+  '/trainer-alternatives/',
   '/about/',
   '/privacy/',
   '/terms/',
@@ -175,14 +177,8 @@ const showShareLinks = sharePaths.has(pathname.endsWith('/') ? pathname : `${pat
       import '../scripts/site.ts';
     </script>
     <script>
-      const startMotion = () => {
-        import('../scripts/motion.ts').then((mod) => mod.initMotion());
-      };
-      if ('requestIdleCallback' in window) {
-        requestIdleCallback(startMotion, { timeout: 2500 });
-      } else {
-        window.addEventListener('load', startMotion, { once: true });
-      }
+      import { initMotion } from '../scripts/motion.ts';
+      initMotion();
     </script>
     {
       GA_MEASUREMENT_ID && (

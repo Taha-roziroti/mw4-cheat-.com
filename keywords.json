@@ -1,67 +1,49 @@
 {
-  "website": "deadlock-cheats.org",
+  "website": "example.com",
   "language": "en-US",
   "market": "United States",
-  "seo_strategy": "One primary keyword per live Deadlock money URL, taken from the page title already on the site.",
+  "seo_strategy": "One primary phrase per indexable page, taken from the supplied page copy.",
   "pages": [
     {
       "path": "/",
       "page_type": "Homepage",
-      "primary_keyword": "Deadlock cheats",
-      "secondary_keywords": ["Cloud DMA", "access plans"],
-      "title_tag": "Deadlock Cheats | Features, Pricing & Setup",
-      "meta_description": "Compare the listed Deadlock cheats, access plans, and Cloud DMA requirements. Check the current offer before buying.",
-      "h1": "Deadlock Cheats for Competitive Deadlock Gameplay",
-      "intent": "commercial"
+      "primary_keyword": "Buy Enshrouded cheats",
+      "secondary_keywords": ["Enshrouded cheat software", "Enshrouded cheats for PC"],
+      "intent": "transactional"
     },
     {
-      "path": "/deadlock-aimbot/",
+      "path": "/features/",
       "page_type": "Feature spoke",
-      "primary_keyword": "Deadlock aimbot",
-      "secondary_keywords": ["last-hit prediction", "auto-dodge"],
-      "title_tag": "Deadlock Aimbot | Features & Product Details",
-      "meta_description": "See what the Deadlock aimbot listing includes, what details are missing, and where to check the current product offer.",
-      "h1": "Deadlock Aimbot and Its Available Features",
+      "primary_keyword": "Enshrouded ESP",
+      "secondary_keywords": ["Shroud ESP", "chest ESP", "player-base ESP", "boss ESP"],
       "intent": "commercial"
     },
     {
-      "path": "/deadlock-esp/",
+      "path": "/aim/",
       "page_type": "Feature spoke",
-      "primary_keyword": "Deadlock ESP",
-      "secondary_keywords": ["lane creep ESP", "wallhack"],
-      "title_tag": "Deadlock ESP | Hero, Lane & Map Features",
-      "meta_description": "Review Deadlock ESP features for heroes, lanes, camps, objectives, and souls. Check the listed details before visiting the offer.",
-      "h1": "Deadlock ESP and Hero Information Features",
+      "primary_keyword": "Enshrouded aimbot",
+      "secondary_keywords": ["Enshrouded aimbot for PC", "Enshrouded aim assist cheat"],
       "intent": "commercial"
     },
     {
-      "path": "/deadlock-cheats-price/",
+      "path": "/pricing/",
       "page_type": "Pricing",
-      "primary_keyword": "Deadlock cheats price",
-      "secondary_keywords": ["Cloud DMA", "lifetime"],
-      "title_tag": "Deadlock Cheats Price | Plans & Costs",
-      "meta_description": "Compare the Deadlock cheats price, Cloud DMA, and the other required purchases. Check the supplier checkout for the current total.",
-      "h1": "Deadlock Cheats Price and Available Plans",
+      "primary_keyword": "Enshrouded cheats price",
+      "secondary_keywords": ["30 days", "lifetime access"],
       "intent": "transactional"
     },
     {
       "path": "/cloud-dma/",
-      "page_type": "Product add-on",
-      "primary_keyword": "Deadlock Cloud DMA",
-      "secondary_keywords": ["Hyper-V", "single-PC"],
-      "title_tag": "Deadlock Cloud DMA | Setup & Requirements",
-      "meta_description": "Learn how Deadlock Cloud DMA works on one Windows PC, its Hyper-V requirements, and the additional services listed by the provider.",
-      "h1": "Deadlock Cloud DMA and How the Setup Works",
+      "page_type": "Setup",
+      "primary_keyword": "Enshrouded Cloud DMA",
+      "secondary_keywords": ["one-PC Hyper-V", "GREENWARD"],
       "intent": "commercial"
     },
     {
       "path": "/system-requirements/",
-      "page_type": "Requirements guide",
-      "primary_keyword": "Deadlock cheat setup",
-      "secondary_keywords": ["Windows 10", "Hyper-V"],
-      "title_tag": "Deadlock Cheat Setup | Windows & Hyper-V",
-      "meta_description": "Check the Deadlock cheat setup requirements for Windows, security, memory, and virtualization before you buy it.",
-      "h1": "Deadlock Cheat Setup and System Requirements",
+      "page_type": "Requirements",
+      "primary_keyword": "Enshrouded system requirements",
+      "secondary_keywords": ["HVCI", "Secure Boot"],
       "intent": "informational"
     }
   ]

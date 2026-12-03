@@ -1,58 +1,49 @@
 ---
-title: "FAQ placeholder hub | Pre-purchase answers"
-description: "Placeholder FAQ shell for updates, compatibility, checkout routing, and support policy. Replace answers with verified text after you confirm the vendor listing."
+title: "Product FAQ | enshrouded-cheats.com"
+description: "Answers about Enshrouded product features, access plans, Windows support and Cloud DMA requirements."
 slug: "/faq/"
 ---
 
-# faq placeholder heading
+# Frequently Asked Questions
 
-This markdown body is a **shell** for route `/faq/`. Sections below intentionally repeat structured filler so automated SEO checks see enough words while you draft real copy.
+## Which Windows versions does the Enshrouded product support?
 
-## Overview for faq
+The supplied Enshrouded product listing specifies Windows 10 and Windows 11 support.
 
-Intro copy unique to **faq** should explain what this URL will cover once your listing is wired. Until then, treat every sentence here as replaceable scaffolding.
+## Which ESP features are listed?
 
-### What to add before launch
+The product listing names Shroud ESP, chest ESP, player-base ESP and boss ESP.
 
-- Pricing tables tied to the vendor cart, not this domain.
-- Module lists that mirror the vendor feature names, not marketing shorthand.
-- Risk notes that describe ban policy in plain language.
-- Screenshots saved as WebP under `/public/images/` with matching alt text.
+## Does the Enshrouded package include an aimbot?
 
-Paragraph 1 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+Yes. The supplied Enshrouded product information lists an aimbot feature.
 
-Paragraph 2 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+## Does the product include a stream-proof overlay?
 
-Paragraph 3 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+Yes. A stream-proof overlay is listed among the Enshrouded product features.
 
-Paragraph 4 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+## How much is the 30-day Enshrouded plan?
 
-Paragraph 5 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+The 30-day access option is listed at $35.
 
-Paragraph 6 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+## How much is Enshrouded lifetime access?
 
-Paragraph 7 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+Lifetime access is listed at $150.
 
-Paragraph 8 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+## What is the listed Cloud DMA price?
 
-Paragraph 9 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+The Cloud DMA product is listed at $50.
 
-Paragraph 10 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+## What setup architecture does Cloud DMA use?
 
-Paragraph 11 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+The supplied Cloud DMA listing describes a one-PC Hyper-V setup.
 
-Paragraph 12 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+## Which system requirements are listed for Cloud DMA?
 
-Paragraph 13 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+The listed requirements are HVCI, Core Isolation, TPM and Secure Boot.
 
-Paragraph 14 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+## Which additional components are named in the Cloud DMA listing?
 
-Paragraph 15 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+GREENWARD, Static Server and AWS are listed as separately purchased components.
 
-Paragraph 16 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
-
-Paragraph 17 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
-
-Paragraph 18 on the **faq** placeholder page (/faq/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
-
-![Placeholder still for faq route — swap before launch](/images/placeholder.svg)
+For the main product information, visit the [Enshrouded product details](/). You can also review the [price information](/pricing/) and the [Cloud DMA requirements page](/cloud-dma/).

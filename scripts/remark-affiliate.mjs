@@ -1,20 +1,21 @@
 import { visit } from 'unist-util-visit';
+import { CHECKOUT_URLS } from '../src/config/checkout-redirects.mjs';
 
 function affiliateHrefForContentSlug(slug) {
   const normalized = slug.endsWith('/') ? slug : `${slug}/`;
-  if (normalized.includes('cloud-dma')) return '/go/cloud-dma/';
-  if (normalized.includes('hwid-spoofer')) return '/go/hwid-spoofer/';
+  if (normalized.includes('cloud-dma')) return CHECKOUT_URLS.cloudDma;
+  if (normalized.includes('hwid-spoofer')) return CHECKOUT_URLS.hwidSpoofer;
   return '/go/';
 }
 
 const FILE_SLUG = [
   ['index.md', '/'],
-  ['dota-2-maphack.md', '/dota-2-maphack/'],
-  ['dota-2-hero-esp.md', '/dota-2-hero-esp/'],
-  ['dota-2-cheats-review.md', '/dota-2-cheats-review/'],
-  ['dota-2-scripts.md', '/dota-2-scripts/'],
+  ['aim.md', '/aim/'],
+  ['features.md', '/features/'],
+  ['pricing.md', '/pricing/'],
+  ['cloud-dma.md', '/cloud-dma/'],
+  ['system-requirements.md', '/system-requirements/'],
   ['cloud-dma-setup.md', '/guides/cloud-dma-setup/'],
-  ['system-requirements.md', '/guides/system-requirements/'],
 ];
 
 function slugFromFile(file) {

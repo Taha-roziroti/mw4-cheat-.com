@@ -1,95 +1,52 @@
-import {
-  cloudDmaOffer,
-  CLOUD_DMA_CHECKOUT,
-  faceitVersionOffers,
-  hwidSpooferOffer,
-  HWID_SPOOFER_CHECKOUT,
-  MAIN_PRODUCT_CHECKOUT,
-  mainProductOffers,
-} from '../data/productCatalog';
+import { CLOUD_DMA_CHECKOUT, MAIN_PRODUCT_CHECKOUT, cloudDmaOffer, mainProductOffers } from '../data/productCatalog';
 export type CheckoutProductKind = 'main-product' | 'cloud-dma' | 'hwid-spoofer';
 import { PRODUCT_ID, SITE_URL } from '../data/site';
-import { PLACEHOLDER_COPY } from '../data/placeholders';
 import { productSchema } from './schema';
 
-const ROUTE_PRODUCT_IMAGE: Record<string, string> = {};
+const LISTED_PRODUCT_PAGES: Record<string, { name: string; sku: string; offerUrl: string }> = {
+  '/': {
+    name: 'Enshrouded cheats for PC',
+    sku: 'enshrouded-cheats',
+    offerUrl: MAIN_PRODUCT_CHECKOUT,
+  },
+  '/pricing/': {
+    name: 'Enshrouded cheats',
+    sku: 'enshrouded-cheats-license',
+    offerUrl: MAIN_PRODUCT_CHECKOUT,
+  },
+  '/cloud-dma/': {
+    name: 'Enshrouded Cloud DMA',
+    sku: 'enshrouded-cloud-dma',
+    offerUrl: CLOUD_DMA_CHECKOUT,
+  },
+};
 
+/** Product node with the published Zadeyo prices only. */
 export function productJsonLdForRoute(
   route: string,
-  name: string,
+  _name: string,
   description: string,
-  checkout: CheckoutProductKind,
+  _checkout: CheckoutProductKind,
 ): Record<string, unknown> | null {
-  const image = ROUTE_PRODUCT_IMAGE[route];
-  if (!image) return null;
+  const spec = LISTED_PRODUCT_PAGES[route];
+  if (!spec) return null;
 
-  if (route === '/fragpunk-competitive/') {
-    return productSchema({
-      name: 'Fragpunk competitive variant (placeholder)',
-      description,
-      url: route,
-      offerUrl: MAIN_PRODUCT_CHECKOUT,
-      sku: 'fragpunk-competitive',
-      image,
-      productId: `${SITE_URL}${route}#product`,
-      offers: faceitVersionOffers.map((o) => ({
-        name: o.name,
-        priceUsd: o.priceUsd,
-        url: o.url,
-      })),
-    });
-  }
-
-  if (checkout === 'cloud-dma') {
-    return productSchema({
-      name: 'Cloud DMA (placeholder)',
-      description,
-      url: route,
-      offerUrl: CLOUD_DMA_CHECKOUT,
-      sku: 'cloud-dma-license',
-      image,
-      productId: `${SITE_URL}${route}#product`,
-      offers: [
-        {
-          name: cloudDmaOffer.name,
-          priceUsd: cloudDmaOffer.priceUsd,
-          url: CLOUD_DMA_CHECKOUT,
-        },
-      ],
-    });
-  }
-
-  if (checkout === 'hwid-spoofer') {
-    return productSchema({
-      name: 'Utility product (placeholder)',
-      description,
-      url: route,
-      offerUrl: HWID_SPOOFER_CHECKOUT,
-      sku: 'hwid-spoofer',
-      image,
-      productId: `${SITE_URL}${route}#product`,
-      offers: [
-        {
-          name: hwidSpooferOffer.name,
-          priceUsd: hwidSpooferOffer.priceUsd,
-          url: HWID_SPOOFER_CHECKOUT,
-        },
-      ],
-    });
-  }
+  const offers =
+    route === '/cloud-dma/'
+      ? [{ name: cloudDmaOffer.name, priceUsd: cloudDmaOffer.priceUsd, url: cloudDmaOffer.url }]
+      : mainProductOffers.map((offer) => ({
+          name: offer.name,
+          priceUsd: offer.priceUsd,
+          url: offer.url,
+        }));
 
   return productSchema({
-    name: name || PLACEHOLDER_COPY.productName,
+    name: spec.name,
     description,
     url: route,
-    offerUrl: MAIN_PRODUCT_CHECKOUT,
-    sku: 'main-product',
-    image,
-    productId: PRODUCT_ID,
-    offers: mainProductOffers.map((o) => ({
-      name: o.name,
-      priceUsd: o.priceUsd,
-      url: o.url,
-    })),
+    offerUrl: spec.offerUrl,
+    sku: spec.sku,
+    productId: route === '/' ? PRODUCT_ID : `${SITE_URL}${route}#product`,
+    offers,
   });
 }

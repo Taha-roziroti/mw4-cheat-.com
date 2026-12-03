@@ -30,7 +30,7 @@ const imgSrc = isRaster ? defaultWebpSrc(src, HERO_IMAGE_WIDTHS) : src;
     loading={priority ? 'eager' : 'lazy'}
     decoding={priority ? 'sync' : 'async'}
     fetchpriority={priority ? 'high' : 'auto'}
-    class="aspect-video w-full object-cover"
+    class="aspect-video w-full bg-black object-contain"
   />
   <figcaption class="border-t border-border px-4 py-2 text-xs text-muted-foreground">{alt}</figcaption>
 </figure>

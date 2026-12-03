@@ -176,6 +176,8 @@ export function productSchema(input: {
   sku?: string;
   offers?: ProductOfferInput[];
   productId?: string;
+  /** Skip Offer markup when the supplier listing has no confirmed price. */
+  omitOffers?: boolean;
 }) {
   const offersBlock =
     input.offers && input.offers.length > 0
@@ -205,7 +207,7 @@ export function productSchema(input: {
       name: SITE_BRAND,
     },
     ...(input.image ? { image: absoluteAssetUrl(input.image) } : {}),
-    offers: offersBlock,
+    ...(input.omitOffers ? {} : { offers: offersBlock }),
   };
 }
 

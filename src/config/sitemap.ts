@@ -46,10 +46,7 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
     return undefined;
   }
 
-  if (
-    path.startsWith('/products/') &&
-    path !== '/products/fragpunk-cheats/hwid-spoofer/'
-  ) {
+  if (path.startsWith('/products/')) {
     return undefined;
   }
 
@@ -61,13 +58,13 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
     return item;
   }
 
-  if (path === '/fragpunk-cheats-pricing/' || path === '/features/') {
+  if (path === '/pricing/' || path === '/features/' || path === '/aim/' || path === '/system-requirements/') {
     item.priority = 0.9;
     item.changefreq = 'weekly';
     return item;
   }
 
-  if (path === '/cloud-dma/' || path === '/system-requirements/') {
+  if (path === '/cloud-dma/' || path === '/review/' || path === '/trainer-alternatives/') {
     item.priority = 0.8;
     item.changefreq = 'monthly';
     return item;

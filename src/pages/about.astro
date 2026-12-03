@@ -1,36 +1,12 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { t } from '../i18n';
-import { resolvePageSeo } from '../config/seo';
-
-const seo = resolvePageSeo('/about/');
-import LegalPage from '../components/LegalPage.astro';
-import { breadcrumbSchema, organizationSchema, webPageSchema } from '../utils/schema';
-
-const content = t.legalPages.about;
+import MarkdownSeoPage from '../components/content/MarkdownSeoPage.astro';
 ---
 
-<BaseLayout
-  title={seo.title}
-  description={seo.description}
-  logoAlt="About – site logo"
-  jsonLd={[
-    organizationSchema(),
-    webPageSchema({
-      name: content.title,
-      description: content.description,
-      url: '/about/',
-    }),
-    breadcrumbSchema([
-      { name: 'Home', path: '/' },
-      { name: 'About', path: '/about/' },
-    ]),
+<MarkdownSeoPage
+  id="/about/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'About', path: '/about/' },
   ]}
->
-  <LegalPage
-    title={content.title}
-    description={content.description}
-    breadcrumbLabel="About"
-    sections={content.sections}
-  />
-</BaseLayout>
+  useProductShell={false}
+/>

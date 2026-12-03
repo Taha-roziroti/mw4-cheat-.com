@@ -1,6 +1,6 @@
 # Static Astro output in dist/ — no Worker script, no `astro add cloudflare`.
 # CI: use deploy command `npm run deploy` (or leave deploy empty on classic Pages).
-name = "fragpunk-cheat--com"
+name = "site-placeholder"
 compatibility_date = "2025-11-30"
 
 [assets]

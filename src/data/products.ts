@@ -57,7 +57,7 @@ export interface ProductPage {
   relatedBlogSlugs: string[];
 }
 
-const productBase = '/products/fragpunk-cheats/';
+const productBase = '/';
 
 const showcaseSlide = (index: number): ProductSlide => {
   const s = SHOWCASE_SHOTS[index % SHOWCASE_SHOTS.length]!;
@@ -152,7 +152,7 @@ function buildTierPages(): ProductPage[] {
 
 function slugFromHref(href: string): string {
   const segment = href.replace(productBase, '').replace(/^\//, '').replace(/\/$/, '');
-  return segment || 'dota-2-cheats';
+  return segment || 'utility';
 }
 
 function buildUtilityPages(): ProductPage[] {

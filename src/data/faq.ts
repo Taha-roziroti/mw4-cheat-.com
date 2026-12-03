@@ -47,7 +47,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqDiscordHelp',
     q: 'Which operating systems will you list?',
     a: a(
-      `Placeholder answer. Replace with verified OS notes on the ${link('requirements page', '/system-requirements/')}.`,
+      `The listing names Windows 10 and 11. Read the ${link('Cloud DMA requirements page', '/cloud-dma/')}.`,
     ),
   },
   {
@@ -56,7 +56,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqComparePlans',
     q: 'How should shoppers read prices on this shell?',
     a: a(
-      `Placeholder answer. Hero metrics and cards show TBD until you publish figures on the ${link('plan placeholder page', '/fragpunk-cheats-pricing/')}.`,
+      `Published figures are on the ${link('license lengths page', '/pricing/')}.`,
     ),
   },
   {
@@ -83,7 +83,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqProductsPage',
     q: 'Where will module groups be explained?',
     a: a(
-      `Placeholder answer. Use the ${link('features page', '/features/')} until you split aim, ESP, or radar into dedicated URLs.`,
+      `ESP names are on the ${link('Shroud and chest page', '/features/')}.`,
     ),
   },
   {

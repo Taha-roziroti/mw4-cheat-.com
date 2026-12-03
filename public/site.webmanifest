@@ -1,7 +1,7 @@
 {
-  "name": "Fragpunk Cheat",
-  "short_name": "Fragpunk",
-  "description": "Fragpunk product guides and checkout paths (placeholder shell).",
+  "name": "enshrouded-cheats.com",
+  "short_name": "enshrouded-cheats.com",
+  "description": "Independent affiliate notes on Enshrouded cheat software for Windows PC.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f0f14",
