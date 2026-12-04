@@ -8,12 +8,11 @@
 - Canonical money pages are the eight Rust routes in `keywords.json` / `INDEXABLE_MONEY_ROUTES`. Legacy paths remain single-hop 301s only; body/chrome links use final URLs.
 - “Image alt-text suggestions” blocks published in markdown were treated as hygiene leakage (editorial notes), not product copy, and removed in Pass 1.
 - `[NEEDS INFO]` markers stay until the user confirms facts; they are Inputs needed, not silent invention.
-- Product showcase slots remain gray SVG placeholders until the user authorizes placing the attached product images (prior image-placement Step 1 awaiting **go**). Visual-balance judgment for money spokes is Blocked for that reason—not “fixed” by decorative fillers.
+- Product stills from the Step 1 inventory are placed on money pages and the homepage (hero, feature bento, ContentHeroImage, and section figures). Pricing has no dedicated UI still; campfire hero is used in the sitemap image entry only.
 
 ## Blocked
 
 - `npm run audit:perf` (Lighthouse median-of-3 on every template): not completed in this goal run. Lighthouse CLI is available (`13.7.0`), but a full mobile+desktop median-of-3 across templates was not finished here (time/risk of stall). Required for Definition of Done A.
-- Visual balance on money spokes (section 8): need real product stills (ESP/aimbot/weapon/HWID/DMA UI) in place of `slot-16x9.svg`. User images exist in the Cursor assets folder but placement was gated on an earlier **go**.
 - Local `git commit` after green passes: no `user.name` / `user.email` configured; cannot set git config per safety rules.
 - Forum / FAQ remain `noindex` by design (supporting pages); not treated as money-route failures.
 
@@ -21,7 +20,6 @@
 
 - Real affiliate URL to replace `AFFILIATE_LINK_PLACEHOLDER`.
 - Confirm Rust monthly duration (30 vs 31 days) and GREENWARD / Static Server / AWS prices.
-- **go** to place the attached product images (visual balance).
 - Git identity if local commits after each green pass are required.
 
 ## Pass 0 (baseline)

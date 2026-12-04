@@ -20,34 +20,58 @@ export const INDEXABLE_MONEY_ROUTES = [
 /** Google sitemap image namespace entries. */
 export function buildSitemapImages(siteUrl = SITE_URL) {
   const image = (file, title) => ({ loc: `${siteUrl}${file}`, title });
-  const slot = '/images/showcase/slot-16x9.svg';
   return {
     '/': [
       image(
         '/images/hero/rust-campfire-night.webp',
         'Shirtless Rust character in burlap pants standing beside a campfire in a dark forest at night, with the Rust logo in the corner.',
       ),
+      image(
+        '/images/showcase/esp-fov-stone-base.webp',
+        'Rust ESP over a stone base with blue player boxes, white skeletons, and a circular FOV indicator.',
+      ),
     ],
     '/rust-esp-cheats/': [
-      image(slot, '[Image description] Rust ESP screenshot showing player and world visibility options'),
+      image(
+        '/images/showcase/esp-courtyard.webp',
+        'Rust player ESP in a courtyard with red silhouettes and distance labels on nearby players.',
+      ),
     ],
     '/rust-aimbot/': [
-      image(slot, '[Image description] Rust aimbot interface showing FOV and smoothing settings'),
+      image(
+        '/images/showcase/aim-sight-circle.webp',
+        'Rust view through a holographic sight with a green skeleton ESP and red aim circle.',
+      ),
     ],
     '/rust-no-recoil/': [
-      image(slot, '[Image description] Rust weapon settings interface showing recoil control options'),
+      image(
+        '/images/showcase/skin-changer-weapons.webp',
+        'Rust Skin Changer weapons tab showing AK skin options and a weapon preview panel.',
+      ),
     ],
     '/rust-cheat-price/': [
-      image(slot, '[Image description] Rust cheat pricing comparison showing monthly and lifetime plans'),
+      image(
+        '/images/hero/rust-campfire-night.webp',
+        'Shirtless Rust character in burlap pants standing beside a campfire in a dark forest at night, with the Rust logo in the corner.',
+      ),
     ],
     '/cloud-dma-for-rust/': [
-      image(slot, '[Image description] Cloud DMA for Rust showing Hyper-V style setup requirements'),
+      image(
+        '/images/showcase/cloud-dma-dashboard.webp',
+        'Cloud DMA for Rust dashboard with ESP, Aimbot, and Misc feature cards over a forest base.',
+      ),
     ],
     '/rust-hwid-spoofer/': [
-      image(slot, '[Image description] Rust HWID spoofer product interface showing EAC compatibility detail'),
+      image(
+        '/images/showcase/hwid-spoofer-overlay.webp',
+        'Rust HWID Spoofer window overlaid on sunset gameplay with hardware spoof controls visible.',
+      ),
     ],
     '/rust-cheats-review/': [
-      image(slot, '[Image description] Rust cheats review showing listed product feature categories'),
+      image(
+        '/images/showcase/esp-night-labels.webp',
+        'Nighttime Rust ESP with a yellow skeleton box and item labels over a dark compound.',
+      ),
     ],
   };
 }

@@ -48,6 +48,8 @@ The product page groups these settings under Visual ESP Features.
 
 ## Ores and collectables
 
+![Rust loot and world ESP labels on wood, rock, and spear through bushland under a purple sky.](/images/showcase/esp-loot-bushland.webp)
+
 The ore section has a toggle and distance slider. Its individual entries include sulfur, metal and stone ESP, with separate color settings listed for sulfur, metal and stone.
 
 Collectables have a separate toggle, color setting and distance slider. The listed collectable types are wood, berry, hemp and food.
@@ -72,6 +74,8 @@ The visual ESP section also lists Hidden Stashes, Tool Cupboards and Dropped Ite
 A Weapons Only toggle is included in the same visual feature section.
 
 ## Vehicle ESP
+
+![Rust player ESP on a pier with blue boxes and skeleton overlays, including a labeled player.](/images/showcase/esp-pier-skeletons.webp)
 
 Vehicles have a separate toggle, color option and distance slider.
 

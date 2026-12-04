@@ -27,6 +27,8 @@ The product also has an FOV Changer and FOV Value Slider under Misc Options. Tho
 
 ## Smoothing and aim-bone selection
 
+![Rust aimbot settings menu at sunset showing FOV, smoothing, aim bone, and key options.](/images/showcase/aimbot-menu-sunset.webp)
+
 The Aimbot Smoothing Slider is another dedicated control.
 
 The product also lists Custom Aim Bone, giving the aimbot section its own aim-bone setting alongside the FOV and smoothing controls.

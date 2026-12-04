@@ -1,4 +1,4 @@
-/** Neutral image slots used by the hero, feature cards, and page previews. */
+/** Product stills for the hero carousel, feature cards, and money-page previews. */
 
 export const SHOWCASE_BASE = '/images';
 
@@ -9,34 +9,85 @@ export interface ShowcaseShot {
   captionDesc?: string;
 }
 
-/** One 16:9 placeholder per role so layout does not shift before real assets arrive. */
-const slot = '/images/showcase/slot-16x9.svg';
-
-const espAlt = '[Image description] Rust ESP screenshot showing player and world visibility options';
-const aimAlt = '[Image description] Rust aimbot interface showing FOV and smoothing settings';
-const worldAlt = '[Image description] Rust weapon settings interface showing recoil control options';
-const cloudAlt = '[Image description] Cloud DMA for Rust showing Hyper-V style setup requirements';
-
-function shot(alt: string, caption: string): ShowcaseShot {
-  return { src: slot, alt, caption, captionDesc: alt };
+function shot(file: string, alt: string, caption: string): ShowcaseShot {
+  return {
+    src: `/images/showcase/${file}`,
+    alt,
+    caption,
+    captionDesc: alt,
+  };
 }
 
+/**
+ * Placement follows the Step 1 inventory (each still used for its role):
+ * hero overview → ESP/aimbot/Cloud DMA; money pages get the matching UI/gameplay still.
+ */
 export const SHOWCASE_SHOTS: ShowcaseShot[] = [
-  shot(espAlt, 'ESP'),
-  shot(aimAlt, 'Aimbot'),
-  shot(worldAlt, 'World'),
-  shot(cloudAlt, 'Cloud DMA'),
-  shot(espAlt, 'ESP'),
-  shot(worldAlt, 'World'),
-  shot(cloudAlt, 'Cloud DMA'),
-  shot(aimAlt, 'Aimbot'),
-  shot(espAlt, 'ESP'),
-  shot(worldAlt, 'World'),
-  shot(cloudAlt, 'Cloud DMA'),
-  shot(aimAlt, 'Aimbot'),
+  // 0–2: homepage hero carousel
+  shot(
+    'esp-fov-stone-base.webp',
+    'Rust ESP over a stone base with blue player boxes, white skeletons, and a circular FOV indicator.',
+    'Player ESP',
+  ),
+  shot(
+    'aimbot-menu-sunset.webp',
+    'Rust aimbot settings menu at sunset showing FOV, smoothing, aim bone, and key options.',
+    'Aimbot',
+  ),
+  shot(
+    'cloud-dma-dashboard.webp',
+    'Cloud DMA for Rust dashboard with ESP, Aimbot, and Misc feature cards over a forest base.',
+    'Cloud DMA',
+  ),
+  // 3: homepage feature / aim overlay
+  shot(
+    'watery-aim-overlay.webp',
+    'First-person Rust view through water with distance and target overlay markers.',
+    'Aim overlay',
+  ),
+  // 4–6: ESP page stills
+  shot(
+    'esp-courtyard.webp',
+    'Rust player ESP in a courtyard with red silhouettes and distance labels on nearby players.',
+    'Player ESP',
+  ),
+  shot(
+    'esp-loot-bushland.webp',
+    'Rust loot and world ESP labels on wood, rock, and spear through bushland under a purple sky.',
+    'World ESP',
+  ),
+  shot(
+    'esp-pier-skeletons.webp',
+    'Rust player ESP on a pier with blue boxes and skeleton overlays, including a labeled player.',
+    'Player ESP',
+  ),
+  // 7: aimbot FOV / sight
+  shot(
+    'aim-sight-circle.webp',
+    'Rust view through a holographic sight with a green skeleton ESP and red aim circle.',
+    'Aimbot FOV',
+  ),
+  // 8: weapon / no-recoil page (closest weapon UI provided)
+  shot(
+    'skin-changer-weapons.webp',
+    'Rust Skin Changer weapons tab showing AK skin options and a weapon preview panel.',
+    'Weapons',
+  ),
+  // 9: HWID
+  shot(
+    'hwid-spoofer-overlay.webp',
+    'Rust HWID Spoofer window overlaid on sunset gameplay with hardware spoof controls visible.',
+    'HWID Spoofer',
+  ),
+  // 10: review
+  shot(
+    'esp-night-labels.webp',
+    'Nighttime Rust ESP with a yellow skeleton box and item labels over a dark compound.',
+    'ESP review',
+  ),
 ];
 
-export const HERO_SHOWCASE_SLIDES = SHOWCASE_SHOTS.slice(0, 4).map((s) => ({
+export const HERO_SHOWCASE_SLIDES = SHOWCASE_SHOTS.slice(0, 3).map((s) => ({
   src: s.src,
   alt: s.alt,
   caption: s.caption ?? 'Product',
