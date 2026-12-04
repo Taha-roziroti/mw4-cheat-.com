@@ -97,6 +97,27 @@ function initThemeMetaColor() {
   if (metaTheme) metaTheme.content = '#0d0a14';
 }
 
+function initMobileNav() {
+  document.querySelectorAll<HTMLDetailsElement>('details[data-mobile-nav]').forEach((nav) => {
+    nav.addEventListener('toggle', () => {
+      if (!nav.open) return;
+      const onPointerDown = (event: PointerEvent) => {
+        const target = event.target as Node | null;
+        if (target && nav.contains(target)) return;
+        nav.open = false;
+        document.removeEventListener('pointerdown', onPointerDown);
+      };
+      document.addEventListener('pointerdown', onPointerDown);
+    });
+
+    nav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        nav.open = false;
+      });
+    });
+  });
+}
+
 function bootSite() {
   initFonts();
   initFaqFilters();
@@ -104,6 +125,7 @@ function bootSite() {
   initInPageScroll();
   initSkipLink();
   initThemeMetaColor();
+  initMobileNav();
 }
 
 if (document.readyState === 'loading') {

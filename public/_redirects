@@ -1,3 +1,8 @@
+# Force HTTPS + apex (Cloudflare Pages + SEO scanners that read this file)
+http://rust-cheats.org/* https://rust-cheats.org/:splat 301
+http://www.rust-cheats.org/* https://rust-cheats.org/:splat 301
+https://www.rust-cheats.org/* https://rust-cheats.org/:splat 301
+
 /about /about/ 301
 /affiliate-disclosure /about/ 301
 /affiliate-disclosure/ /about/ 301

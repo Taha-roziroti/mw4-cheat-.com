@@ -123,7 +123,11 @@ function sendFile(req, res, filePath, statusCode = 200) {
     'Content-Type': MIME[ext] ?? 'application/octet-stream',
     'Cache-Control': getCacheControl(filePath),
     Vary: 'Accept-Encoding',
+    'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload',
   };
+  if (ext === '.html') {
+    headers['Content-Security-Policy'] = 'upgrade-insecure-requests';
+  }
 
   const encoding =
     COMPRESSIBLE.has(ext) && !res.getHeader?.('Content-Encoding')

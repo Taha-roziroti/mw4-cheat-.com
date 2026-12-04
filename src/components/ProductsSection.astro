@@ -4,13 +4,6 @@ import { t } from '../i18n';
 import { landingProducts } from '../data/landingData';
 import SectionHeader from './SectionHeader.astro';
 import CatalogCard from './CatalogCard.astro';
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from '@/components/starwind/carousel';
 
 const s = t.products;
 
@@ -34,48 +27,26 @@ function cardLabel(product: (typeof landingProducts)[number]) {
       motionReveal="up"
     />
 
-    <div class="products-carousel" data-products-carousel data-lenis-prevent>
-      <Carousel
-        autoInit
-        opts={{ align: 'start', containScroll: 'trimSnaps', dragFree: false }}
-        class="products-carousel__root"
-      >
-        <div class="products-carousel__stage">
-          <CarouselPrevious class="products-carousel__arrow products-carousel__arrow--prev" hidden />
-          <CarouselNext class="products-carousel__arrow products-carousel__arrow--next is-visible" />
-          <div class="products-carousel__viewport">
-            <CarouselContent class="products-carousel__track">
-              {
-                landingProducts.map((product) => (
-                  <CarouselItem class="products-carousel__slide">
-                    <CatalogCard
-                      class="catalog-card--carousel"
-                      label={cardLabel(product)}
-                      title={product.title}
-                      href={product.href}
-                      buyUrl={product.buyUrl}
-                      features={product.features}
-                      more={product.more}
-                      icon={cardIcon(product)}
-                      badge={product.badge}
-                      variant={product.variant}
-                      buyLabel={`Checkout: ${product.title}`}
-                      showPageLink={false}
-                      viewLabel={`${product.title} details`}
-                      maxFeatures={5}
-                    />
-                  </CarouselItem>
-                ))
-              }
-            </CarouselContent>
-          </div>
-        </div>
-      </Carousel>
+    <div class="mt-12 grid gap-6 sm:grid-cols-2" data-reveal-stagger>
+      {
+        landingProducts.map((product) => (
+          <CatalogCard
+            label={cardLabel(product)}
+            title={product.title}
+            href={product.href}
+            buyUrl={product.buyUrl}
+            features={product.features}
+            more={product.more}
+            icon={cardIcon(product)}
+            badge={product.badge}
+            variant={product.variant}
+            buyLabel={`Checkout: ${product.title}`}
+            showPageLink={false}
+            viewLabel={`${product.title} details`}
+            maxFeatures={5}
+          />
+        ))
+      }
     </div>
   </div>
 </section>
-
-<script>
-  import { setupProductsCarousel } from '../scripts/products-carousel.ts';
-  setupProductsCarousel();
-</script>

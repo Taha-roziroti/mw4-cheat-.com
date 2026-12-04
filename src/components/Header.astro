@@ -2,16 +2,10 @@
 import { t } from '../i18n';
 import { CHECKOUT_HUB_PATH, checkoutPath } from '../config/checkout';
 import { Button } from '@/components/starwind/button';
-import {
-  Sheet,
-  SheetContent,
-  SheetHeader,
-  SheetTrigger,
-} from '@/components/starwind/sheet';
 import Icon from './icons/Icon.astro';
 import { SITE_LOGO_ALT } from '../utils/imageAlt';
 import { PLACEHOLDER_COPY } from '../data/placeholders';
-import { sheetTitle } from '@/components/starwind/sheet/variants';
+import { button } from '@/components/starwind/button/variants';
 
 import type { IconName } from './icons/types';
 
@@ -76,59 +70,55 @@ const purchaseRel = purchaseUrl.startsWith('http') ? 'sponsored noopener' : unde
         </Button>
       </div>
 
-      <Sheet class="xl:hidden">
-        <SheetTrigger
-          class="inline-flex size-9 items-center justify-center rounded-lg border border-border/80 bg-background/50 text-foreground transition-colors hover:bg-muted xl:hidden"
+      <details class="relative xl:hidden" data-mobile-nav>
+        <summary
+          class="inline-flex size-9 list-none items-center justify-center rounded-lg border border-border/80 bg-background/50 text-foreground transition-colors hover:bg-muted [&::-webkit-details-marker]:hidden"
           aria-label={t.ui.menuOpen}
         >
           <Icon name="menu" size={20} />
-        </SheetTrigger>
-        <SheetContent
-          side="right"
-          class="!flex !w-[min(calc(100vw-2rem),18.75rem)] !max-w-[min(calc(100vw-2rem),18.75rem)] flex-col overflow-x-hidden p-0 sm:!max-w-[18.75rem]"
+        </summary>
+        <div
+          class="absolute right-0 top-[calc(100%+0.5rem)] z-50 flex w-[min(calc(100vw-2rem),18.75rem)] flex-col overflow-hidden rounded-xl border border-border bg-card shadow-lg"
+          data-lenis-prevent
+          data-native-scroll
         >
-          <SheetHeader class="border-b border-border px-4 py-3">
-            <p class={sheetTitle()}>{t.site.name}</p>
-          </SheetHeader>
-          <div class="flex min-h-0 flex-1 flex-col overflow-y-auto px-2 py-2" data-lenis-prevent data-native-scroll>
-            <nav class="flex flex-col gap-0.5" aria-label="Mobile">
+          <div class="border-b border-border px-4 py-3">
+            <p class="m-0 text-sm font-semibold text-foreground">{t.site.name}</p>
+          </div>
+          <nav class="flex max-h-[min(70vh,28rem)] flex-col gap-0.5 overflow-y-auto px-2 py-2" aria-label="Mobile">
+            <a
+              href="/"
+              class="nav-link mb-1 flex items-center gap-2 rounded-lg border border-border bg-muted/50 px-3 py-2.5 text-sm font-semibold text-foreground transition-colors hover:bg-muted"
+              data-nav-link
+            >
+              Home
+              <span class="sr-only"> mobile menu</span>
+            </a>
+            {t.nav.map((link) => (
               <a
-                href="/"
-                class="nav-link mb-1 flex items-center gap-2 rounded-lg border border-border bg-muted/50 px-3 py-2.5 text-sm font-semibold text-foreground transition-colors hover:bg-muted"
+                href={link.href}
+                class="nav-link flex items-center gap-2 rounded-md px-3 py-2.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
                 data-nav-link
+                {...(link.scrollTarget ? { 'data-scroll-target': link.scrollTarget } : {})}
               >
-                Home
+                <Icon name={navIcons[link.href] ?? 'navFeatures'} size={16} />
+                {link.label}
                 <span class="sr-only"> mobile menu</span>
               </a>
-              {t.nav.map((link) => (
-                <a
-                  href={link.href}
-                  class="nav-link flex items-center gap-2 rounded-md px-3 py-2.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-                  data-nav-link
-                  {...(link.scrollTarget ? { 'data-scroll-target': link.scrollTarget } : {})}
-                >
-                  <Icon name={navIcons[link.href] ?? 'navFeatures'} size={16} />
-                  {link.label}
-                  <span class="sr-only"> mobile menu</span>
-                </a>
-              ))}
-            </nav>
-          </div>
+            ))}
+          </nav>
           <div class="shrink-0 border-t border-border p-4">
-            <Button
-              as="a"
+            <a
               href={purchaseUrl}
               rel={purchaseRel}
-              variant="primary"
-              size="sm"
-              class="box-border w-full max-w-full justify-center"
+              class:list={[button({ variant: 'primary', size: 'sm' }), 'box-border w-full max-w-full justify-center rounded-lg']}
               aria-label={t.ui.checkoutAria}
             >
               {t.ui.browseCheatsMobile}
-            </Button>
+            </a>
           </div>
-        </SheetContent>
-      </Sheet>
+        </div>
+      </details>
     </div>
     </div>
   </div>
