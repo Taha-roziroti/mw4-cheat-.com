@@ -58,13 +58,20 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
     return item;
   }
 
-  if (path === '/pricing/' || path === '/features/' || path === '/aim/' || path === '/system-requirements/') {
+  if (
+    path === '/rust-cheat-price/' ||
+    path === '/rust-esp-cheats/' ||
+    path === '/rust-aimbot/' ||
+    path === '/rust-no-recoil/' ||
+    path === '/cloud-dma-for-rust/' ||
+    path === '/rust-hwid-spoofer/'
+  ) {
     item.priority = 0.9;
     item.changefreq = 'weekly';
     return item;
   }
 
-  if (path === '/cloud-dma/' || path === '/review/' || path === '/trainer-alternatives/') {
+  if (path === '/rust-cheats-review/' || path === '/trainer-alternatives/') {
     item.priority = 0.8;
     item.changefreq = 'monthly';
     return item;
@@ -98,12 +105,6 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
     item.priority = 0.7;
     item.changefreq = 'monthly';
     item.lastmod = blogLastmod.get(path) ?? buildDate;
-    return item;
-  }
-
-  if (path === '/pricing/' || path === '/cloud-dma/' || path === '/hwid-spoofer/') {
-    item.priority = 0.9;
-    item.changefreq = 'weekly';
     return item;
   }
 

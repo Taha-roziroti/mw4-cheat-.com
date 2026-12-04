@@ -1,27 +1,21 @@
 ---
-title: "About enshrouded-cheats.com | Product information"
-description: "Learn what enshrouded-cheats.com covers: the Enshrouded product features, the published prices, and the Cloud DMA setup notes."
+title: "About rust-cheats.org | Product Information"
+description: "Learn what rust-cheats.org covers: listed Rust cheat features, published prices, and Cloud DMA setup notes for PC."
 slug: "/about/"
 ---
 
 # About This Site
 
-enshrouded-cheats.com is a US-English affiliate website focused on Enshrouded cheat products.
+rust-cheats.org is a US-English affiliate website focused on the listed Rust cheat products for Windows PC.
 
-The website organizes the supplied product information into dedicated pages so visitors can read about the product, its individual features, listed prices and Cloud DMA setup.
+The site organizes supplier information into dedicated pages so visitors can review features, prices, and Cloud DMA requirements before checkout.
 
 ## What You'll Find Here
 
-The site has dedicated pages covering the Enshrouded product information.
+The [ESP page](/rust-esp-cheats/) covers player and world visibility options. The [pricing page](/rust-cheat-price/) shows published access prices and separate Cloud DMA costs. The [review page](/rust-cheats-review/) summarizes the listing without star ratings.
 
-The [feature information](/features/) covers the ESP entries listed for the package. The [price page](/pricing/) provides the published access prices.
-
-There is also a [forum page](/forum/) for the site's forum destination.
+There is also a [forum page](/forum/) for community discussion destinations linked from this site.
 
 ## Product Information
 
-The content on enshrouded-cheats.com is based on the supplied Enshrouded product information and the associated Zadeyo listings.
-
-The aim is to keep the product information organized by topic, with separate pages for the main product and its related details.
-
-**Image alt-text suggestion:** No image required.
+Content on rust-cheats.org follows the supplied Rust product listing and related Zadeyo pages. Affiliate links can earn a commission. This site is not affiliated with Facepunch Studios.

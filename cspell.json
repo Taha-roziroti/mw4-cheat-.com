@@ -27,14 +27,20 @@
     "chargeback",
     "reqs",
     "resends",
-    "Enshrouded",
-    "Keen",
+    "Facepunch",
     "GREENWARD",
-    "Shroud",
     "Zadeyo",
     "aimbot",
     "Aimbot",
-    "playtests"
+    "playtests",
+    "Eoka",
+    "Fullbright",
+    "Spiderman",
+    "Flyhack",
+    "AdminFlag",
+    "Samsite",
+    "Longneck",
+    "Shortneck"
   ],
   "ignorePaths": ["dist/**", "node_modules/**", "audit/**", "public/**"]
 }

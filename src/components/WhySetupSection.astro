@@ -29,6 +29,7 @@ const lastRowIndex = why.rows.length - 1;
     >
       <div
         class="why-compare-layout grid w-full max-w-4xl grid-cols-[minmax(0,1fr)_9.25rem_9.25rem] items-stretch gap-x-10 xl:max-w-5xl xl:gap-x-14"
+        data-reveal="scale"
       >
         <div class="why-compare-features flex min-w-0 flex-col pe-2">
           <span class="sr-only">Feature</span>
@@ -107,7 +108,7 @@ const lastRowIndex = why.rows.length - 1;
     </div>
 
     {/* Mobile / tablet stacked rows */}
-    <ul class="mt-10 space-y-4 lg:hidden" role="list">
+    <ul class="mt-10 space-y-4 lg:hidden" role="list" data-reveal-stagger>
       {
         why.rows.map((row) => (
           <li>

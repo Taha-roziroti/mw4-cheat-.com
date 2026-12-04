@@ -18,12 +18,14 @@ import type { IconName } from './icons/types';
 const navIcons: Record<string, IconName> = {
   '/#features': 'navFeatures',
   '/#products': 'navProducts',
-  '/pricing/': 'navProducts',
-  '/cloud-dma/': 'reqCpu',
-  '/hwid-spoofer/': 'shieldCheck',
+  '/rust-cheat-price/': 'navProducts',
+  '/rust-esp-cheats/': 'navFeatures',
+  '/rust-aimbot/': 'navFeatures',
+  '/rust-no-recoil/': 'navFeatures',
+  '/cloud-dma-for-rust/': 'reqCpu',
+  '/rust-hwid-spoofer/': 'shieldCheck',
+  '/rust-cheats-review/': 'navBlog',
   '/faq/': 'navFaq',
-  '/guides/cloud-dma-setup/': 'navBlog',
-  '/guides/system-requirements/': 'reqSettings',
   '/support/': 'navSupport',
 };
 
@@ -88,7 +90,7 @@ const purchaseRel = purchaseUrl.startsWith('http') ? 'sponsored noopener' : unde
           <SheetHeader class="border-b border-border px-4 py-3">
             <p class={sheetTitle()}>{t.site.name}</p>
           </SheetHeader>
-          <div class="flex min-h-0 flex-1 flex-col overflow-y-auto px-2 py-2">
+          <div class="flex min-h-0 flex-1 flex-col overflow-y-auto px-2 py-2" data-lenis-prevent data-native-scroll>
             <nav class="flex flex-col gap-0.5" aria-label="Mobile">
               <a
                 href="/"

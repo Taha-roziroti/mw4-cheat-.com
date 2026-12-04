@@ -40,8 +40,8 @@ export const cloudDmaOffer = {
 } as const;
 
 export const hwidSpooferOffer = {
-  name: '[Plan name 2]',
-  priceUsd: 0,
+  name: 'HWID Spoofer',
+  priceUsd: 150,
   url: HWID_SPOOFER_CHECKOUT,
 } as const;
 

@@ -1,25 +1,35 @@
 ---
-title: "Forum | enshrouded-cheats.com"
-description: "Visit the forum page for enshrouded-cheats.com. Add the confirmed forum platform and access details."
+title: "Rust Community Forum | Discussions"
+seo_title: "Rust Community Forum | Discussions"
+description: "Rust discussion area for product-related topics and community conversations."
 slug: "/forum/"
 ---
 
-# Forum
+# Rust Community Forum
 
-This is the forum entry point for enshrouded-cheats.com.
+This is the forum area for rust-cheats.org.
 
-The forum page is intended for discussions related to Enshrouded cheats and the product information covered across the website.
+Connect the forum component or discussion platform here.
 
-## Forum Access
+[NEEDS INFO: Specify the forum platform, embed or integration used by the website.]
 
-Forum platform: [NEEDS INFO]
+## Forum access and posting
 
-Forum URL: [NEEDS INFO]
+[NEEDS INFO: Confirm whether visitors can browse without an account, how registration works, and who can create discussions or replies.]
 
-Add the confirmed platform and destination to this page so visitors have the correct forum address.
+## Discussion categories
 
-## Related Website Pages
+[NEEDS INFO: Confirm the forum categories and whether separate sections will be created for Rust ESP, aimbot, weapon settings, product setup and general discussion.]
 
-Visitors can also read the [site background](/about/), visit the [Enshrouded product page](/) or browse the [answers to product questions](/faq/).
+## Community guidelines
 
-**Image alt-text suggestion:** No image required.
+[NEEDS INFO: Provide the posting rules, moderation process, reporting method and any account requirements.]
+
+## Product information
+
+Visitors looking for product information can read the [Rust feature and product pages](/).
+
+For short answers about product settings and access, visit the [Rust product question page](/faq/).
+
+The [feature and configuration review](/rust-cheats-review/) covers the listed product settings, updates and support information.
+

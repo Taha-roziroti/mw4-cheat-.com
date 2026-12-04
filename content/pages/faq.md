@@ -1,49 +1,80 @@
 ---
-title: "Product FAQ | enshrouded-cheats.com"
-description: "Answers about Enshrouded product features, access plans, Windows support and Cloud DMA requirements."
+title: "Rust Product FAQ | Features & Setup"
+seo_title: "Rust Product FAQ | Features & Setup"
+description: "Find answers about Rust product features, system requirements, access plans, updates and support."
 slug: "/faq/"
 ---
 
-# Frequently Asked Questions
+# Rust Product FAQ
 
-## Which Windows versions does the Enshrouded product support?
+These answers cover the product information listed by Zadeyo for Rust, including the feature categories, access plans, system requirements and support details.
 
-The supplied Enshrouded product listing specifies Windows 10 and Windows 11 support.
+## What feature categories are listed for Rust?
 
-## Which ESP features are listed?
+The Rust product feature list is divided into Visual ESP Features, Weapon Options, Aimbot Options, Misc Options and Config Options.
 
-The product listing names Shroud ESP, chest ESP, player-base ESP and boss ESP.
+Each category has its own group of settings on the product page.
 
-## Does the Enshrouded package include an aimbot?
+## Does the Rust product include stream-proof mode?
 
-Yes. The supplied Enshrouded product information lists an aimbot feature.
+Yes. The Rust product FAQ lists stream-proof mode.
 
-## Does the product include a stream-proof overlay?
+The page states that the mode hides ESP and menus from OBS, Streamlabs and most capture tools.
 
-Yes. A stream-proof overlay is listed among the Enshrouded product features.
+## Which Windows versions are supported?
 
-## How much is the 30-day Enshrouded plan?
+The Rust product page lists Windows 10 and Windows 11 as supported operating systems.
 
-The 30-day access option is listed at $35.
+It lists 8 GB RAM as the minimum and also specifies a dedicated GPU.
 
-## How much is Enshrouded lifetime access?
+## Which system settings are listed?
 
-Lifetime access is listed at $150.
+The Rust product requirements include:
 
-## What is the listed Cloud DMA price?
+- HVCI enabled.
+- Core Isolation enabled.
+- TPM enabled.
+- Secure Boot enabled.
 
-The Cloud DMA product is listed at $50.
+These settings are listed under the Rust system requirements.
 
-## What setup architecture does Cloud DMA use?
+## How much is the Rust monthly plan?
 
-The supplied Cloud DMA listing describes a one-PC Hyper-V setup.
+The Rust Monthly plan is listed at **$35**.
 
-## Which system requirements are listed for Cloud DMA?
+Its duration is marked for confirmation because the product page gives both 30-day and 31-day descriptions.
 
-The listed requirements are HVCI, Core Isolation, TPM and Secure Boot.
+[NEEDS INFO: Confirm the monthly access duration before publishing.]
 
-## Which additional components are named in the Cloud DMA listing?
+## How much is Rust Lifetime access?
 
-GREENWARD, Static Server and AWS are listed as separately purchased components.
+The Lifetime plan is listed at **$150** as a one-time payment with lifetime access.
 
-For the main product information, visit the [Enshrouded product details](/). You can also review the [price information](/pricing/) and the [Cloud DMA requirements page](/cloud-dma/).
+## Do Monthly and Lifetime include the same features?
+
+Yes. The Rust product FAQ states that both Monthly and Lifetime include the same feature set.
+
+## How are Rust compatibility updates handled?
+
+The product page states that it tracks live game patches and pushes compatibility updates after major game changes.
+
+It also states that active subscribers receive these updates at no extra cost.
+
+## How do I contact product support?
+
+The Rust product page lists site tickets and Discord as support options.
+
+It asks customers to include their order ID when requesting help with loader setup or configuration.
+
+## Does the HWID spoofer list Rust?
+
+Yes. Rust appears under the Easy Anti-Cheat section of the supplied HWID spoofer product page.
+
+The Rust entry also specifies Cleaner Included.
+
+For the [main Rust feature catalogue](/), see the homepage.
+
+The [Cloud DMA details for Rust](/cloud-dma-for-rust/) are on the technical setup page.
+
+For plan information, visit [available Rust pricing](/rust-cheat-price/).
+

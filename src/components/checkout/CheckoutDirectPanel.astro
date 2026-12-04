@@ -14,7 +14,7 @@ const { product, class: className } = Astro.props;
 
 const catalog: Record<CheckoutProductId, { label: string; detail: string }> = {
   'main-product': {
-    label: 'Enshrouded cheats',
+    label: 'Rust cheats',
     detail: priceSummary('main-product'),
   },
   'cloud-dma': {
@@ -29,7 +29,13 @@ const catalog: Record<CheckoutProductId, { label: string; detail: string }> = {
 
 const meta = catalog[product];
 const listed = fromPriceUsd(product);
-const price = listed > 0 ? formatPlanPrice(listed) : 'At checkout';
+const multiPrice = product === 'main-product';
+const price =
+  listed > 0
+    ? multiPrice
+      ? `From ${formatPlanPrice(listed)}`
+      : formatPlanPrice(listed)
+    : 'At checkout';
 const href = checkoutPathForProductId(product);
 ---
 

@@ -3,11 +3,11 @@
 const DEFAULT = 'Pick a licence below. The amount is confirmed at checkout.';
 
 export const CHECKOUT_CHOOSER_INTRO: Record<string, string> = {
-  '/pricing/': 'Pricing page. Licence cost and Cloud DMA cost are separate.',
-  '/features/': 'ESP page. The listing names Shroud, chests, bases, and bosses.',
-  '/aim/': 'Aimbot page. Weapon lists and accuracy figures are not published.',
-  '/review/': 'Review page. No star rating and no customer quotes are claimed.',
-  '/trainer-alternatives/': 'Comparison page. Free trainers and the paid package differ.',
+  '/rust-cheat-price/': 'Pricing page. Licence cost and Cloud DMA cost are separate.',
+  '/rust-esp-cheats/': 'ESP page. Pick a product, then finish checkout on the partner site.',
+  '/rust-aimbot/': 'Aimbot page. Pick a product, then finish checkout on the partner site.',
+  '/rust-no-recoil/': 'Weapon page. Pick a product, then finish checkout on the partner site.',
+  '/rust-cheats-review/': 'Review page. No star rating and no customer quotes are claimed.',
 };
 
 export function checkoutChooserIntroForSlug(slug: string): string {

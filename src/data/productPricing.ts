@@ -1,6 +1,6 @@
 /**
- * Listed prices are placeholders until a real offer is connected.
- * Plan length is chosen at checkout.
+ * Listed prices mirrored from Zadeyo product pages (display only).
+ * Plan / duration is chosen on Zadeyo — this site only chooses product.
  */
 
 export const MONTHLY_ACCESS_DAYS = 30;
@@ -18,10 +18,7 @@ export const LISTED_PRODUCT_PRICES: Record<string, ListedPrice[]> = {
     { label: 'Lifetime', priceUsd: 150 },
   ],
   'cloud-dma': [{ label: 'Unlimited', priceUsd: 50 }],
-  'hwid-spoofer': [
-    { label: '31 days', priceUsd: 50 },
-    { label: 'Lifetime', priceUsd: 150 },
-  ],
+  'hwid-spoofer': [{ label: 'Unlimited', priceUsd: 150 }],
 };
 
 export interface ProductPlan {

@@ -1,5 +1,5 @@
 import type { ProductSlide } from './products';
-import { CHECKOUT_HUB_PATH } from '../config/checkout';
+import { checkoutPath } from '../config/checkout';
 import type { IconName } from '../components/icons/types';
 import { PLACEHOLDER_COPY } from './placeholders';
 import { HERO_SHOWCASE_SLIDES } from './showcaseImages';
@@ -25,19 +25,19 @@ export const landingProducts: LandingCatalogProduct[] = [
     label: 'Cheat licence',
     title: PLACEHOLDER_COPY.productName,
     href: '/',
-    buyUrl: CHECKOUT_HUB_PATH,
+    buyUrl: checkoutPath('mainProduct'),
     variant: 'popular',
     icon: 'coreProduct',
     badge: 'Licence',
-    features: ['ESP', 'Aimbot', 'Overlay', 'Windows PC'],
+    features: ['ESP', 'Aimbot', 'Weapon options', 'Windows PC'],
     more: 0,
   },
   {
     slug: 'cloud-dma',
     label: 'Separate setup',
     title: 'Cloud DMA',
-    href: '/cloud-dma/',
-    buyUrl: CHECKOUT_HUB_PATH,
+    href: '/cloud-dma-for-rust/',
+    buyUrl: checkoutPath('cloudDma'),
     variant: 'essential',
     icon: 'dmaHardware',
     badge: 'Separate',
@@ -48,33 +48,39 @@ export const landingProducts: LandingCatalogProduct[] = [
 
 export const guideCards = [
   {
-    title: 'Shroud, chest, and base ESP',
-    desc: 'The four ESP names on the listing.',
-    href: '/features/',
-    readLabel: 'Open the Shroud and chest notes',
+    title: 'Player and world ESP',
+    desc: 'Player, loot, resource, and threat ESP from the listing.',
+    href: '/rust-esp-cheats/',
+    readLabel: 'Open the Rust ESP notes',
   },
   {
     title: 'Aimbot feature',
-    desc: 'What the listing confirms, and what it does not.',
-    href: '/aim/',
+    desc: 'FOV, smoothing, aim bone, and key options.',
+    href: '/rust-aimbot/',
     readLabel: 'Open the aimbot notes',
+  },
+  {
+    title: 'No recoil options',
+    desc: 'Yaw, pitch, sway, spread, and fire helpers.',
+    href: '/rust-no-recoil/',
+    readLabel: 'Open the weapon control notes',
   },
   {
     title: 'Monthly and lifetime',
     desc: 'Licence lengths, with extra costs kept separate.',
-    href: '/pricing/',
-    readLabel: 'Open the monthly and lifetime notes',
+    href: '/rust-cheat-price/',
+    readLabel: 'Open the pricing notes',
   },
   {
     title: 'One-PC Hyper-V',
     desc: 'Windows requirements and the separate activation products.',
-    href: '/cloud-dma/',
-    readLabel: 'Open the Hyper-V setup notes',
+    href: '/cloud-dma-for-rust/',
+    readLabel: 'Open the Cloud DMA notes',
   },
   {
     title: 'Independent review',
     desc: 'Features, costs, and limits without a star rating.',
-    href: '/review/',
-    readLabel: 'Open the independent write-up',
+    href: '/rust-cheats-review/',
+    readLabel: 'Open the review',
   },
 ] as const;

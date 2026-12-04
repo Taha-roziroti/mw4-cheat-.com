@@ -6,6 +6,11 @@ import { compatibilityIcons, heroStatIcons, heroStatusPills } from '../data/sect
 import ImageSlider from './ImageSlider.astro';
 import { HERO_SECTION_BACKGROUND } from '../data/showcaseImages';
 import { HERO_BACKGROUND_ALT } from '../utils/imageAlt';
+import {
+  defaultWebpSrc,
+  HERO_IMAGE_WIDTHS,
+  responsiveSrcSet,
+} from '../utils/responsiveImage';
 import Icon from './icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
 import { Badge } from '@/components/starwind/badge';
@@ -13,6 +18,8 @@ import { Badge } from '@/components/starwind/badge';
 const h = t.hero;
 
 const heroBg = HERO_SECTION_BACKGROUND;
+const heroSrc = defaultWebpSrc(heroBg, HERO_IMAGE_WIDTHS);
+const heroSrcSet = responsiveSrcSet(heroBg, HERO_IMAGE_WIDTHS);
 
 const heroMarqueePills = [
   ...heroStatusPills,
@@ -26,11 +33,12 @@ const heroMarqueePills = [
 <section
   id="hero"
   class="relative overflow-hidden border-b border-border"
-  aria-label="Buy Enshrouded cheats"
+  aria-label="Rust cheats for PC"
 >
   <div class="pointer-events-none absolute inset-0" aria-hidden="true">
     <img
-      src={heroBg}
+      src={heroSrc}
+      srcset={heroSrcSet}
       sizes="100vw"
       alt={HERO_BACKGROUND_ALT}
       width={1920}

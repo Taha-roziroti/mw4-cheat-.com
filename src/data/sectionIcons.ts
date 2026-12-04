@@ -61,12 +61,12 @@ export const blogTagIcons: Record<string, IconName> = {
 };
 
 export const heroStatusPills: { icon: IconName; label: string }[] = [
-  { icon: 'espActive', label: 'Shroud ESP' },
-  { icon: 'radarOnline', label: 'Chest ESP' },
-  { icon: 'seasonBuild', label: 'Base ESP' },
-  { icon: 'undetected', label: 'Boss ESP' },
+  { icon: 'espActive', label: 'Player ESP' },
+  { icon: 'radarOnline', label: 'World ESP' },
+  { icon: 'seasonBuild', label: 'Loot ESP' },
+  { icon: 'undetected', label: 'Trap ESP' },
   { icon: 'softAim', label: 'Aimbot' },
-  { icon: 'noRecoil', label: 'Overlay' },
+  { icon: 'noRecoil', label: 'No recoil' },
   { icon: 'streamProof', label: 'Windows 10' },
   { icon: 'lootEsp', label: 'Windows 11' },
   { icon: 'skeletonEsp', label: 'Hyper-V' },

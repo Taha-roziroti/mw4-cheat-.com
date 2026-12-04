@@ -5,7 +5,7 @@ import sharp from 'sharp';
 const root = process.cwd();
 const publicDir = path.join(root, 'public');
 const source = path.join(publicDir, 'brand', 'favicon-source.png');
-const BRAND_LABEL = 'enshrouded-cheats.com';
+const BRAND_LABEL = 'rust-cheats.org';
 
 if (!fs.existsSync(source)) {
   throw new Error(`Missing logo source: ${source}`);

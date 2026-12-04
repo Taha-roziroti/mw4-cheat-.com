@@ -11,47 +11,46 @@ import {
 
 export function breadcrumbsForRoute(route: string): BreadcrumbItem[] {
   if (route === '/') return [{ name: 'Home', path: '/' }];
-  if (route === '/pricing/') {
+  if (route === '/rust-cheat-price/') {
     return [
       { name: 'Home', path: '/' },
-      { name: '[Nav pricing]', path: '/pricing/' },
+      { name: 'Pricing', path: '/rust-cheat-price/' },
     ];
   }
-  if (route === '/cloud-dma/') {
+  if (route === '/cloud-dma-for-rust/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Cloud DMA', path: '/cloud-dma/' },
+      { name: 'Cloud DMA', path: '/cloud-dma-for-rust/' },
     ];
   }
-  if (route === '/hwid-spoofer/') {
+  if (route === '/rust-hwid-spoofer/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'HWID Spoofer', path: '/hwid-spoofer/' },
+      { name: 'HWID Spoofer', path: '/rust-hwid-spoofer/' },
     ];
   }
-  if (route === '/guides/cloud-dma-setup/') {
+  if (route === '/rust-esp-cheats/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Setup guide', path: '/guides/cloud-dma-setup/' },
+      { name: 'Rust ESP', path: '/rust-esp-cheats/' },
     ];
   }
-  if (route === '/guides/system-requirements/') {
+  if (route === '/rust-aimbot/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Plans', path: '/#products' },
-      { name: 'System requirements', path: '/guides/system-requirements/' },
+      { name: 'Rust Aimbot', path: '/rust-aimbot/' },
     ];
   }
-  if (route === '/features/') {
+  if (route === '/rust-no-recoil/') {
     return [
       { name: 'Home', path: '/' },
-      { name: '[Nav features]', path: '/features/' },
+      { name: 'No Recoil', path: '/rust-no-recoil/' },
     ];
   }
-  if (route === '/aim/') {
+  if (route === '/rust-cheats-review/') {
     return [
       { name: 'Home', path: '/' },
-      { name: '[Nav aim]', path: '/aim/' },
+      { name: 'Review', path: '/rust-cheats-review/' },
     ];
   }
   return [{ name: 'Home', path: '/' }];
@@ -71,36 +70,36 @@ export function jsonLdForContentPage(input: {
     if (input.route === '/') {
       blocks.push(
         productSchema({
-          name: 'Enshrouded cheats for PC',
+          name: 'Rust cheats for PC',
           description: input.metaDescription,
           url: '/',
           offerUrl: MAIN_PRODUCT_CHECKOUT,
-          sku: 'enshrouded-cheats',
+          sku: 'rust-cheats',
           productId: PRODUCT_ID,
           omitOffers: true,
         }),
       );
-    } else if (input.route === '/pricing/') {
+    } else if (input.route === '/rust-cheat-price/') {
       blocks.push(
         productSchema({
-          name: 'Enshrouded cheats',
+          name: 'Rust cheats',
           description: input.metaDescription,
-          url: '/pricing/',
+          url: '/rust-cheat-price/',
           offerUrl: MAIN_PRODUCT_CHECKOUT,
-          sku: 'enshrouded-cheats-license',
-          productId: `${SITE_URL}/pricing/#product`,
+          sku: 'rust-cheats-license',
+          productId: `${SITE_URL}/rust-cheat-price/#product`,
           omitOffers: true,
         }),
       );
-    } else if (input.route === '/cloud-dma/') {
+    } else if (input.route === '/cloud-dma-for-rust/') {
       blocks.push(
         productSchema({
-          name: 'Enshrouded Cloud DMA',
+          name: 'Cloud DMA',
           description: input.metaDescription,
-          url: '/cloud-dma/',
+          url: '/cloud-dma-for-rust/',
           offerUrl: CLOUD_DMA_CHECKOUT,
-          sku: 'enshrouded-cloud-dma',
-          productId: `${SITE_URL}/cloud-dma/#product`,
+          sku: 'rust-cloud-dma',
+          productId: `${SITE_URL}/cloud-dma-for-rust/#product`,
           omitOffers: true,
         }),
       );
@@ -142,7 +141,7 @@ export function defaultEndCtaHref(
   if (checkout === 'cloud-dma') return checkoutPath('cloudDma');
   if (checkout === 'hwid-spoofer') return checkoutPath('hwidSpoofer');
   if (checkout === 'main-product') return checkoutPath('mainProduct');
-  if (route === '/pricing/') return PRIMARY_CHECKOUT_PATH;
+  if (route === '/rust-cheat-price/') return PRIMARY_CHECKOUT_PATH;
   if (route.includes('cloud-dma')) return checkoutPath('cloudDma');
   if (route.includes('hwid-spoofer')) return checkoutPath('hwidSpoofer');
   return PRIMARY_CHECKOUT_PATH;

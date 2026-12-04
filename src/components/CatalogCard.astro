@@ -46,6 +46,7 @@ const {
 } = Astro.props;
 
 const displayFeatures = features.slice(0, maxFeatures);
+const buyRel = buyUrl.startsWith('http') ? 'sponsored noopener' : undefined;
 
 const statusBadgeIcon = (text: string): IconName => {
   if (/limited/i.test(text)) return 'alert';
@@ -110,7 +111,7 @@ const statusBadgeIcon = (text: string): IconName => {
     </ul>
   </CardContent>
   <CardFooter class="flex flex-col gap-2 sm:flex-row">
-    <Button as="a" href={buyUrl} variant="primary" size="sm" class="w-full sm:flex-1">
+    <Button as="a" href={buyUrl} rel={buyRel} variant="primary" size="sm" class="w-full sm:flex-1">
       {buyLabel}
       <Icon name="arrowRight" size={17} />
     </Button>

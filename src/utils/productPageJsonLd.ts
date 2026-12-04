@@ -5,18 +5,18 @@ import { productSchema } from './schema';
 
 const LISTED_PRODUCT_PAGES: Record<string, { name: string; sku: string; offerUrl: string }> = {
   '/': {
-    name: 'Enshrouded cheats for PC',
-    sku: 'enshrouded-cheats',
+    name: 'Rust cheats for PC',
+    sku: 'rust-cheats',
     offerUrl: MAIN_PRODUCT_CHECKOUT,
   },
-  '/pricing/': {
-    name: 'Enshrouded cheats',
-    sku: 'enshrouded-cheats-license',
+  '/rust-cheat-price/': {
+    name: 'Rust cheats',
+    sku: 'rust-cheats-license',
     offerUrl: MAIN_PRODUCT_CHECKOUT,
   },
-  '/cloud-dma/': {
-    name: 'Enshrouded Cloud DMA',
-    sku: 'enshrouded-cloud-dma',
+  '/cloud-dma-for-rust/': {
+    name: 'Cloud DMA',
+    sku: 'rust-cloud-dma',
     offerUrl: CLOUD_DMA_CHECKOUT,
   },
 };
@@ -32,7 +32,7 @@ export function productJsonLdForRoute(
   if (!spec) return null;
 
   const offers =
-    route === '/cloud-dma/'
+    route === '/cloud-dma-for-rust/'
       ? [{ name: cloudDmaOffer.name, priceUsd: cloudDmaOffer.priceUsd, url: cloudDmaOffer.url }]
       : mainProductOffers.map((offer) => ({
           name: offer.name,

@@ -7,30 +7,30 @@ import { checkoutRedirectLines } from '../src/config/checkout-redirects.mjs';
 const KEYWORD_REDIRECTS = [
   ['/contact', '/support/'],
   ['/contact/', '/support/'],
-  ['/hwid-spoofer', '/'],
-  ['/hwid-spoofer/', '/'],
+  ['/hwid-spoofer', '/rust-hwid-spoofer/'],
+  ['/hwid-spoofer/', '/rust-hwid-spoofer/'],
   ['/blog', '/'],
   ['/blog/', '/'],
-  ['/cloud-dma-setup', '/cloud-dma/'],
-  ['/cloud-dma-setup/', '/cloud-dma/'],
-  ['/guides/cloud-dma-setup', '/cloud-dma/'],
-  ['/guides/cloud-dma-setup/', '/cloud-dma/'],
-  ['/guides/system-requirements', '/system-requirements/'],
-  ['/guides/system-requirements/', '/system-requirements/'],
-  ['/enshrouded-esp', '/features/'],
-  ['/enshrouded-esp/', '/features/'],
-  ['/enshrouded-aimbot', '/aim/'],
-  ['/enshrouded-aimbot/', '/aim/'],
+  ['/cloud-dma-setup', '/cloud-dma-for-rust/'],
+  ['/cloud-dma-setup/', '/cloud-dma-for-rust/'],
+  ['/guides/cloud-dma-setup', '/cloud-dma-for-rust/'],
+  ['/guides/cloud-dma-setup/', '/cloud-dma-for-rust/'],
+  ['/guides/system-requirements', '/cloud-dma-for-rust/'],
+  ['/guides/system-requirements/', '/cloud-dma-for-rust/'],
+  ['/enshrouded-esp', '/rust-esp-cheats/'],
+  ['/enshrouded-esp/', '/rust-esp-cheats/'],
+  ['/enshrouded-aimbot', '/rust-aimbot/'],
+  ['/enshrouded-aimbot/', '/rust-aimbot/'],
   ['/sitemap-index.xml', '/sitemap.xml'],
   ['/sitemap-0.xml', '/sitemap.xml'],
 ];
 
 const ASTRO_REDIRECTS = [
-  ["'/guides/system-requirements/': '/system-requirements/'", 'legacy system requirements'],
-  ["'/guides/cloud-dma-setup/': '/cloud-dma/'", 'legacy cloud setup'],
-  ["'/cloud-dma-setup/': '/cloud-dma/'", 'cloud setup'],
-  ["'/enshrouded-esp/': '/features/'", 'esp alias'],
-  ["'/enshrouded-aimbot/': '/aim/'", 'aimbot alias'],
+  ["'/guides/system-requirements/': '/cloud-dma-for-rust/'", 'legacy system requirements'],
+  ["'/guides/cloud-dma-setup/': '/cloud-dma-for-rust/'", 'legacy cloud setup'],
+  ["'/cloud-dma-setup/': '/cloud-dma-for-rust/'", 'cloud setup'],
+  ["'/enshrouded-esp/': '/rust-esp-cheats/'", 'esp alias'],
+  ["'/enshrouded-aimbot/': '/rust-aimbot/'", 'aimbot alias'],
   ["'/contact/': '/support/'", 'contact alias'],
 ];
 
@@ -44,11 +44,13 @@ for (const [snippet, label] of ASTRO_REDIRECTS) {
 }
 const protectedCanonicals = [
   '/',
-  '/aim/',
-  '/features/',
-  '/pricing/',
-  '/cloud-dma/',
-  '/system-requirements/',
+  '/rust-esp-cheats/',
+  '/rust-aimbot/',
+  '/rust-no-recoil/',
+  '/rust-cheat-price/',
+  '/cloud-dma-for-rust/',
+  '/rust-hwid-spoofer/',
+  '/rust-cheats-review/',
 ];
 for (const canonical of protectedCanonicals) {
   if (astroConfig.includes(`'${canonical}':`)) {

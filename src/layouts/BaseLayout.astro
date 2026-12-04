@@ -63,20 +63,12 @@ const mergedJsonLd = jsonLd
 
 const sharePaths = new Set<string>([
   ...INDEXABLE_MONEY_ROUTES,
-  '/aim/',
-  '/features/',
-  '/system-requirements/',
-  '/pricing/',
-  '/cloud-dma/',
-  '/review/',
   '/trainer-alternatives/',
   '/about/',
   '/privacy/',
   '/terms/',
   '/support/',
   '/faq/',
-  '/guides/system-requirements/',
-  '/guides/cloud-dma-setup/',
 ]);
 const showShareLinks = sharePaths.has(pathname.endsWith('/') ? pathname : `${pathname}/`);
 ---

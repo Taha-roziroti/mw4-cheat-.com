@@ -76,6 +76,9 @@ export function resolveCheckoutHref(href: string): string {
   }
 
   // Legacy / encoded product paths → internal checkout
+  if (href.includes('%2Fproducts%2Frust') || href.includes('/products/rust')) {
+    return checkoutPath('mainProduct');
+  }
   if (href.includes('%2Fproducts%2Fcloud-dma') || href.includes('/products/cloud-dma')) {
     return checkoutPath('cloudDma');
   }

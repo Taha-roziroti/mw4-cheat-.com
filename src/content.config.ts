@@ -3,6 +3,7 @@ import { glob } from 'astro/loaders';
 
 const marketingPage = z.object({
   title: z.string(),
+  seo_title: z.string().optional(),
   description: z.string(),
   slug: z.string(),
 });

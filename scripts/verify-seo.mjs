@@ -120,7 +120,7 @@ function checkPage(route) {
     errors.push(`${route}: missing WebSite JSON-LD`);
   }
 
-  const productRoutes = new Set(['/', '/pricing/', '/cloud-dma/']);
+  const productRoutes = new Set(['/', '/rust-cheat-price/', '/cloud-dma-for-rust/']);
   const hasProduct = html.includes('"@type":"Product"') || html.includes('"@type": "Product"');
   if (hasProduct && !productRoutes.has(route)) {
     errors.push(`${route}: Product JSON-LD is only used on the homepage, pricing, and Cloud DMA pages`);
@@ -128,7 +128,7 @@ function checkPage(route) {
   if (!hasProduct && productRoutes.has(route)) {
     errors.push(`${route}: missing Product JSON-LD`);
   }
-  const offerRoutes = new Set(['/', '/pricing/', '/cloud-dma/']);
+  const offerRoutes = new Set(['/', '/rust-cheat-price/', '/cloud-dma-for-rust/']);
   const hasOffer = html.includes('"@type":"Offer"') || html.includes('"@type": "Offer"');
   if (hasOffer && !offerRoutes.has(route)) {
     errors.push(`${route}: Offer JSON-LD is only used where a published price exists`);

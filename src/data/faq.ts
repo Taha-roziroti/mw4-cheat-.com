@@ -47,7 +47,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqDiscordHelp',
     q: 'Which operating systems will you list?',
     a: a(
-      `The listing names Windows 10 and 11. Read the ${link('Cloud DMA requirements page', '/cloud-dma/')}.`,
+      `The listing names Windows 10 and 11. Read the ${link('Cloud DMA for Rust page', '/cloud-dma-for-rust/')}.`,
     ),
   },
   {
@@ -56,7 +56,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqComparePlans',
     q: 'How should shoppers read prices on this shell?',
     a: a(
-      `Published figures are on the ${link('license lengths page', '/pricing/')}.`,
+      `Published figures are on the ${link('Rust cheat price page', '/rust-cheat-price/')}.`,
     ),
   },
   {
@@ -65,7 +65,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqProductsPage',
     q: 'Is Cloud DMA bundled with the core SKU?',
     a: a(
-      `Placeholder answer. Document add-on SKUs on the ${link('Cloud DMA page', '/cloud-dma/')} when terms are confirmed.`,
+      `No. Cloud DMA is separate at $50, with GREENWARD, Static Server, and AWS also billed separately. See ${link('Cloud DMA for Rust', '/cloud-dma-for-rust/')}.`,
     ),
   },
   {
@@ -74,7 +74,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqAfterBuy',
     q: 'How does checkout work on this template?',
     a: a(
-      `Placeholder answer. The ${link('checkout hub', PRIMARY_CHECKOUT_PATH)} hands off to vendor URLs you configure under /go/.`,
+      `The ${link('checkout hub', PRIMARY_CHECKOUT_PATH)} lets you choose Rust, Cloud DMA, or HWID, then continues to the partner site.`,
     ),
   },
   {
@@ -83,7 +83,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqProductsPage',
     q: 'Where will module groups be explained?',
     a: a(
-      `ESP names are on the ${link('Shroud and chest page', '/features/')}.`,
+      `ESP details are on the ${link('Rust ESP cheats page', '/rust-esp-cheats/')}.`,
     ),
   },
   {
@@ -92,7 +92,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: 'faqBanRisk',
     q: 'Will you list HWID utilities here?',
     a: a(
-      'Placeholder answer. Add HWID SKUs only when the vendor listing names them and you have screenshots ready.',
+      `Rust under Easy Anti-Cheat is named on the ${link('Rust HWID spoofer page', '/rust-hwid-spoofer/')}.`,
     ),
   },
   {

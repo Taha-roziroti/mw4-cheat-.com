@@ -1,5 +1,5 @@
 {
-  "website": "example.com",
+  "website": "rust-cheats.org",
   "language": "en-US",
   "market": "United States",
   "seo_strategy": "One primary phrase per indexable page, taken from the supplied page copy.",
@@ -7,44 +7,58 @@
     {
       "path": "/",
       "page_type": "Homepage",
-      "primary_keyword": "Buy Enshrouded cheats",
-      "secondary_keywords": ["Enshrouded cheat software", "Enshrouded cheats for PC"],
+      "primary_keyword": "rust cheats",
+      "secondary_keywords": ["buy rust cheats", "rust cheat software"],
       "intent": "transactional"
     },
     {
-      "path": "/features/",
+      "path": "/rust-esp-cheats/",
       "page_type": "Feature spoke",
-      "primary_keyword": "Enshrouded ESP",
-      "secondary_keywords": ["Shroud ESP", "chest ESP", "player-base ESP", "boss ESP"],
+      "primary_keyword": "rust esp cheats",
+      "secondary_keywords": ["rust player esp", "rust wallhack"],
       "intent": "commercial"
     },
     {
-      "path": "/aim/",
+      "path": "/rust-aimbot/",
       "page_type": "Feature spoke",
-      "primary_keyword": "Enshrouded aimbot",
-      "secondary_keywords": ["Enshrouded aimbot for PC", "Enshrouded aim assist cheat"],
+      "primary_keyword": "rust aimbot",
+      "secondary_keywords": ["rust aimbot cheat", "rust aimbot FOV"],
       "intent": "commercial"
     },
     {
-      "path": "/pricing/",
+      "path": "/rust-no-recoil/",
+      "page_type": "Feature spoke",
+      "primary_keyword": "rust no recoil cheat",
+      "secondary_keywords": ["rust recoil control", "rust no recoil"],
+      "intent": "commercial"
+    },
+    {
+      "path": "/rust-cheat-price/",
       "page_type": "Pricing",
-      "primary_keyword": "Enshrouded cheats price",
-      "secondary_keywords": ["30 days", "lifetime access"],
+      "primary_keyword": "rust cheat price",
+      "secondary_keywords": ["rust cheats price", "how much do rust cheats cost"],
       "intent": "transactional"
     },
     {
-      "path": "/cloud-dma/",
+      "path": "/cloud-dma-for-rust/",
       "page_type": "Setup",
-      "primary_keyword": "Enshrouded Cloud DMA",
-      "secondary_keywords": ["one-PC Hyper-V", "GREENWARD"],
+      "primary_keyword": "cloud dma for rust",
+      "secondary_keywords": ["rust cloud dma", "cloud dma requirements for rust", "rust cheat system requirements", "rust cheats windows 11"],
       "intent": "commercial"
     },
     {
-      "path": "/system-requirements/",
-      "page_type": "Requirements",
-      "primary_keyword": "Enshrouded system requirements",
-      "secondary_keywords": ["HVCI", "Secure Boot"],
-      "intent": "informational"
+      "path": "/rust-hwid-spoofer/",
+      "page_type": "Utility",
+      "primary_keyword": "rust hwid spoofer",
+      "secondary_keywords": ["rust EAC spoofer", "rust hardware spoofer"],
+      "intent": "commercial"
+    },
+    {
+      "path": "/rust-cheats-review/",
+      "page_type": "Review",
+      "primary_keyword": "rust cheats review",
+      "secondary_keywords": ["best rust cheats", "rust cheat comparison", "rust cheat providers"],
+      "intent": "commercial"
     }
   ]
 }

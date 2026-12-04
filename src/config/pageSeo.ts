@@ -8,101 +8,80 @@ export interface PageSeoEntry {
   description: string;
 }
 
-const money = {
-  home: {
-    title: 'Product guides shell | Layout placeholder site',
-    description:
-      'Placeholder homepage for layout, navigation, and checkout bridges. Add verified product copy, pricing, and screenshots before you index or run paid traffic.',
-  },
-  pricing: {
-    title: 'Pricing placeholder page | Plans and access shell',
-    description:
-      'Placeholder pricing route for plan tables, renewal cadence, and add-on fees. Wire checkout bridges and bind figures to the vendor cart before traffic.',
-  },
-  features: {
-    title: 'Feature modules placeholder | Site shell page',
-    description:
-      'Placeholder features route for module cards and image slots. Add settings lists, vendor disclaimers, and unique stills before you treat this URL as money content.',
-  },
-  cloudDma: {
-    title: 'Cloud DMA placeholder guide | Infrastructure shell',
-    description:
-      'Placeholder Cloud DMA guide for setup notes, virtualization requirements, and add-on billing. Add diagrams once SKU terms are confirmed on the vendor cart.',
-  },
-  requirements: {
-    title: 'PC requirements placeholder | Checklist shell',
-    description:
-      'Placeholder Windows and hardware checklist for shoppers comparing specs before checkout. Replace with verified CPU, RAM, GPU, and security notes from the vendor.',
-  },
-  faq: {
-    title: 'FAQ placeholder hub | Pre-purchase answers',
-    description:
-      'Placeholder FAQ shell for updates, compatibility, checkout routing, and support policy. Replace answers with verified text after you confirm the vendor listing.',
-  },
-} as const;
-
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
-  '/': money.home,
-  '/pricing/': money.pricing,
-  '/features/': money.features,
-  '/aim/': {
-    title: '[Page title] Aim page shell for new copy',
+  '/': {
+    title: 'Rust Cheats for PC | ESP, Aimbot & Features',
     description:
-      '[Page description] Aim placeholder summary for this route. Replace this sentence with the real summary before you publish the page.',
+      'Explore rust cheats for PC with ESP, aimbot, weapon options, configuration controls, and available access plans.',
   },
-  '/cloud-dma/': money.cloudDma,
-  '/system-requirements/': money.requirements,
-  '/faq/': money.faq,
-  '/support/': {
-    title: 'Support placeholder | Orders and setup shell',
+  '/rust-esp-cheats/': {
+    title: 'Rust ESP Cheats | Player, Loot & World ESP',
     description:
-      'Placeholder support route for checkout links, setup articles, and email routing. Replace with vendor-specific delivery notes before you publish support hours.',
+      'Explore Rust ESP cheats for players, animals, resources, collectables, traps, stashes, and vehicles listed in the product.',
+  },
+  '/rust-aimbot/': {
+    title: 'Rust Aimbot | FOV, Smoothing & Aim Options',
+    description:
+      'Review the listed Rust aimbot settings, including FOV, smoothing, custom aim-bone selection and activation keys.',
+  },
+  '/rust-no-recoil/': {
+    title: 'Rust No Recoil Cheat | Weapon Control Options',
+    description:
+      'Explore the Rust no recoil cheat weapon settings for yaw, pitch, sway, spread, rapid fire and other listed options.',
+  },
+  '/rust-cheat-price/': {
+    title: 'Rust Cheat Price | Monthly & Lifetime Plans',
+    description:
+      'Compare Rust cheat price options for monthly and lifetime plans, plus listed Cloud DMA and HWID spoofer plan prices.',
+  },
+  '/cloud-dma-for-rust/': {
+    title: 'Cloud DMA for Rust | Setup & PC Requirements',
+    description:
+      'Read about Cloud DMA for Rust, its Hyper-V setup, Windows requirements, virtualization settings and listed components.',
+  },
+  '/rust-hwid-spoofer/': {
+    title: 'Rust HWID Spoofer | EAC Compatibility Details',
+    description:
+      'Check the Rust HWID spoofer compatibility entry, included cleaner, supported Windows versions, and access plans.',
+  },
+  '/rust-cheats-review/': {
+    title: 'Rust Cheats Review | Features & Pricing',
+    description:
+      'Rust cheats review of listed configuration options, miscellaneous settings, product updates, and support information.',
+  },
+  '/faq/': {
+    title: 'Rust Product FAQ | Features & Setup',
+    description:
+      'Find answers about Rust product features, system requirements, access plans, updates and support.',
+  },
+  '/support/': {
+    title: 'Support | Orders and product setup help',
+    description:
+      'Support pages for Rust product checkout links, Cloud DMA setup articles, and email routing for order questions.',
   },
   '/about/': {
-    title: 'About placeholder | Publisher disclosure shell',
+    title: 'About | Publisher disclosure',
     description:
-      '[Page description] Who publishes this site, which pages are placeholders, and where new screenshots will go.',
-  },
-  '/guides/system-requirements/': money.requirements,
-  '/guides/cloud-dma-setup/': {
-    title: 'Cloud DMA setup placeholder | Legacy guide shell',
-    description:
-      'Legacy setup route placeholder that points to your primary Cloud DMA guide when it is live. Keep URLs stable while you draft Hyper-V steps and firmware notes.',
+      'Who publishes rust-cheats.org, which pages are affiliate product notes, and where product screenshots appear.',
   },
   '/privacy/': {
-    title: 'Privacy policy placeholder | Site data use shell',
+    title: 'Privacy policy | Site data use rules',
     description:
-      'Placeholder privacy policy for analytics, support email, and affiliate cookies. Replace with counsel-reviewed language before collecting identifiable support mail.',
+      'Privacy policy covering analytics, support email, affiliate cookies, and visitor data handling on rust-cheats.org.',
   },
   '/terms/': {
     title: 'Terms of service | Purchase and refund rules',
     description:
       'Terms for visitors using the guides and checkout bridges. The vendor license and refund rules govern payment after checkout.',
   },
-  '/contact/': {
-    title: 'Contact placeholder | Support routing shell',
-    description:
-      'Placeholder contact page for order questions and accessibility reports. Wire the vendor inbox and SLA copy before you advertise response times.',
-  },
-  '/blog/': {
-    title: 'Blog placeholder index | Editorial shell',
-    description:
-      'Blog shell for dated notes and patch summaries. Posts appear when you add entries in src/data/blog/posts.ts and attach unique placeholder stills.',
-  },
   '/forum/': {
-    title: 'Forum placeholder index | Community shell',
-    description:
-      'Forum shell with placeholder threads and moderation rules. Replace topics with real community discussion once you launch support or Discord bridges.',
+    title: 'Rust Community Forum | Discussions',
+    description: 'Rust discussion area for product-related topics and community conversations.',
   },
-  '/products/': {
-    title: 'Product catalog placeholder | Tier shell index',
+  '/trainer-alternatives/': {
+    title: 'Trainer alternatives | Paid vs free tools',
     description:
-      'Placeholder catalog for tier and utility SKUs. Wire checkout bridges, carousel images, and requirement blocks before you list products in search.',
-  },
-  '/products/utilities/': {
-    title: 'Utilities placeholder | Add-on compare shell',
-    description:
-      'Placeholder utility comparison for HWID and infrastructure SKUs. Document scope, billing, and screenshots before you link utilities from the homepage.',
+      'Compare the paid Rust product listing with free trainer-style tools and what each path typically covers.',
   },
 };
 

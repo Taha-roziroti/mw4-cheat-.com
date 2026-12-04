@@ -1,3 +1,3 @@
 # Search Console
 
-[Note] When a real domain replaces `https://example.com`, add that domain in Google Search Console and submit `https://example.com/sitemap.xml`.
+Add the domain `https://rust-cheats.org` in Google Search Console and submit `https://rust-cheats.org/sitemap.xml`.

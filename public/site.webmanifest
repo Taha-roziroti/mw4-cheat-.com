@@ -1,7 +1,7 @@
 {
-  "name": "enshrouded-cheats.com",
-  "short_name": "enshrouded-cheats.com",
-  "description": "Independent affiliate notes on Enshrouded cheat software for Windows PC.",
+  "name": "rust-cheats.org",
+  "short_name": "rust-cheats.org",
+  "description": "Independent affiliate notes on Rust cheat software for Windows PC.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f0f14",

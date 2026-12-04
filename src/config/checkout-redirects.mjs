@@ -2,11 +2,11 @@
 export const AFFILIATE_LINK_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
 
 export const CHECKOUT_URLS = {
-  mainProduct: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fenshrouded&sf=zadeyo',
+  mainProduct: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frust&sf=zadeyo',
   cloudDma: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma',
   hwidSpoofer: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer',
-  skinChanger: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fenshrouded&sf=zadeyo',
-  ugc: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fenshrouded&sf=zadeyo',
+  skinChanger: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frust&sf=zadeyo',
+  ugc: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frust&sf=zadeyo',
 };
 
 /** Slugs served by `src/pages/go/[slug].astro` (instant client redirect — no edge 302). */

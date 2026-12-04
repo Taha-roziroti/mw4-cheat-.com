@@ -9,6 +9,7 @@ gsap.registerPlugin(ScrollTrigger);
 let lenis: Lenis | null = null;
 let ctx: gsap.Context | null = null;
 let started = false;
+let anchorsBound = false;
 
 const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -18,7 +19,7 @@ const isInitiallyVisible = (el: Element) => el.getBoundingClientRect().top < win
 /** Hero, header, H1, and the likely LCP image never animate. */
 const isProtected = (el: Element) =>
   el.tagName === 'H1' ||
-  el.closest('h1, #hero, [data-site-header]') !== null ||
+  el.closest('h1, #hero, [data-site-header], footer') !== null ||
   el.querySelector('h1') !== null;
 
 const tick = (time: number) => lenis?.raf(time * 1000);
@@ -89,6 +90,7 @@ function setupMarkdownMotion() {
 
 function setupParallax() {
   gsap.utils.toArray<HTMLElement>('[data-parallax]').forEach((el) => {
+    if (isProtected(el) || el.closest('#hero')) return;
     const amount = parseFloat(el.dataset.parallax || '') || 8;
     gsap.fromTo(
       el,
@@ -109,7 +111,10 @@ function setupParallax() {
 
 /** Hash links when Lenis is active (skip / data-scroll-target stay in site.ts). */
 function setupAnchorNavigation() {
+  if (anchorsBound) return;
+  anchorsBound = true;
   document.addEventListener('click', (event) => {
+    if (!lenis) return;
     const target = event.target;
     if (!(target instanceof Element)) return;
 
@@ -124,9 +129,13 @@ function setupAnchorNavigation() {
 }
 
 function markNativeScrollers() {
-  document.querySelectorAll<HTMLElement>('.content-markdown table, .content-markdown pre').forEach((el) => {
-    el.setAttribute('data-lenis-prevent', '');
-  });
+  document
+    .querySelectorAll<HTMLElement>(
+      '.content-markdown table, .content-markdown pre, [data-native-scroll]',
+    )
+    .forEach((el) => {
+      el.setAttribute('data-lenis-prevent', '');
+    });
 }
 
 function startMotion() {
@@ -134,15 +143,11 @@ function startMotion() {
   started = true;
   markNativeScrollers();
 
-  const useLenis = true;
-
-  if (useLenis) {
-    lenis = new Lenis();
-    window.__lenis = lenis;
-    lenis.on('scroll', ScrollTrigger.update);
-    gsap.ticker.add(tick);
-    gsap.ticker.lagSmoothing(0);
-  }
+  lenis = new Lenis();
+  window.__lenis = lenis;
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(tick);
+  gsap.ticker.lagSmoothing(0);
 
   ctx = gsap.context(() => {
     setupReveals();
@@ -151,10 +156,7 @@ function startMotion() {
     setupParallax();
   });
 
-  if (useLenis) {
-    setupAnchorNavigation();
-  }
-
+  setupAnchorNavigation();
   window.addEventListener('load', () => ScrollTrigger.refresh(), { once: true });
 }
 
