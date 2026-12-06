@@ -16,16 +16,10 @@ export const PAGE_PREVIEW: Record<string, string> = {
   '/r6-esp/': SHOWCASE_SHOTS[4]!.src,
   '/r6-aimbot/': SHOWCASE_SHOTS[7]!.src,
   '/cloud-dma/': SHOWCASE_SHOTS[10]!.src,
-  '/hwid-spoofer/': SHOWCASE_SHOTS[9]!.src,
-  '/r6-cheat-pricing/': SHOWCASE_SHOTS[9]!.src,
-  '/r6-cheat-requirements/': SHOWCASE_SHOTS[9]!.src,
 };
 
 export const PAGE_PREVIEW_ALT: Record<string, string> = {
   '/r6-esp/': SHOWCASE_SHOTS[4]!.alt,
   '/r6-aimbot/': SHOWCASE_SHOTS[7]!.alt,
   '/cloud-dma/': SHOWCASE_SHOTS[10]!.alt,
-  '/hwid-spoofer/': SHOWCASE_SHOTS[9]!.alt,
-  '/r6-cheat-pricing/': SHOWCASE_SHOTS[9]!.alt,
-  '/r6-cheat-requirements/': SHOWCASE_SHOTS[9]!.alt,
 };

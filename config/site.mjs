@@ -38,14 +38,11 @@ export function buildSitemapImages(siteUrl = SITE_URL) {
         'Rainbow Six Siege aimbot settings showing Enable Aimbot, smoothness 54, FOV 8 degrees, and Head selected',
       ),
     ],
-    '/r6-cheat-pricing/': [image('/images/showcase/placeholder-16x9.webp', 'Image placeholder')],
     '/cloud-dma/': [
       image(
         '/images/showcase/cloud-dma-status-panel.webp',
         'Cloud DMA status panel showing Cloud DMA and AWS marked connected beside misc key and toggle rows',
       ),
     ],
-    '/hwid-spoofer/': [image('/images/showcase/placeholder-16x9.webp', 'Image placeholder')],
-    '/r6-cheat-requirements/': [image('/images/showcase/placeholder-16x9.webp', 'Image placeholder')],
   };
 }

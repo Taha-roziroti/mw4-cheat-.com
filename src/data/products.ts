@@ -71,7 +71,7 @@ const showcaseSlide = (index: number): ProductSlide => {
 
 /** Per-SKU carousel — avoid repeating the homepage hero slider (indices 0–3). */
 const TIER_PRODUCT_GALLERY: Record<string, number[]> = {
-  elite: [8, 9, 10],
+  elite: [8, 4, 10],
 };
 
 const UTILITY_PRODUCT_GALLERY: Record<string, number[]> = {

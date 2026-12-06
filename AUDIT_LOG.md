@@ -84,6 +84,14 @@ Commands: `npm run audit` three times, exit 0. Evidence: `audit/pass-6.txt`, `au
 
 Lighthouse was not re-run. That requirement is waived.
 
+## Pass 7
+
+Pricing, the HWID spoofer, and the requirements page no longer show the gray frame that reads “Image placeholder”. Those routes also dropped that file from the sitemap. The pages stay Blocked for visual balance until a real lead image is supplied. Cloud DMA, ESP, and aimbot still use their real screenshots.
+
+Commands: `npm run audit` three times, exit 0. Evidence: `audit/pass-7.txt`, `audit/pass-7b.txt`, `audit/pass-7c.txt`. The last two runs had no edits between them.
+
+Lighthouse was not re-run.
+
 ## Review table
 
 Script checks (spelling, anchors, keyword cap, internal links) passed on the audited routes. Spacing at 375, 768, 1024, and 1440 was not re-shot this pass, so those rows stay Blocked. Pricing, the HWID spoofer, and requirements still lead with the gray frame.
@@ -93,10 +101,18 @@ Script checks (spelling, anchors, keyword cap, internal links) passed on the aud
 | / | pass | Blocked: no breakpoint shots this pass | pass: dining-hall shot describes the skeletons | pass: commercial Siege listing | pass | Blocked until spacing is reviewed | Blocked | pass 4 |
 | /r6-esp/ | pass | Blocked: no breakpoint shots this pass | pass: scope shot matches the caption | pass | pass | Blocked until spacing is reviewed | Blocked | pass 4 |
 | /r6-aimbot/ | pass | Blocked: no breakpoint shots this pass | pass: settings menu matches the caption | pass | pass | Blocked until spacing is reviewed | Blocked | pass 4 |
-| /r6-cheat-pricing/ | pass | Blocked: no breakpoint shots this pass | Blocked: gray frame, need a panel showing 31 days at $35 and lifetime at $150 | pass | pass | Blocked: gray frame | Blocked | pass 4 |
-| /cloud-dma/ | pass | Blocked: no breakpoint shots this pass | pass: status panel, not a Hyper-V diagram | pass | pass | Blocked until spacing is reviewed | Blocked | pass 4 |
-| /hwid-spoofer/ | pass | Blocked: no breakpoint shots this pass | Blocked: gray frame, need the BattlEye list or the $50 and $150 rows | pass | pass | Blocked: gray frame | Blocked | pass 4 |
-| /r6-cheat-requirements/ | pass | Blocked: no breakpoint shots this pass | Blocked: gray frame, need a one-PC Hyper-V diagram or Windows checklist | pass | pass | Blocked: gray frame | Blocked | pass 4 |
+| /r6-cheat-pricing/ | pass | Blocked: no breakpoint shots this pass | Blocked: lead image removed; need a panel showing 31 days at $35 and lifetime at $150 | pass | pass | Blocked: waiting on that image | Blocked | pass 7 |
+| /cloud-dma/ | pass | Blocked: no breakpoint shots this pass | pass: status panel, not a Hyper-V diagram | pass | pass | Blocked until spacing is reviewed | Blocked | pass 5 |
+| /hwid-spoofer/ | pass | Blocked: no breakpoint shots this pass | Blocked: lead image removed; need the BattlEye list or the $50 and $150 rows | pass | pass | Blocked: waiting on that image | Blocked | pass 7 |
+| /r6-cheat-requirements/ | pass | Blocked: no breakpoint shots this pass | Blocked: lead image removed; need a one-PC Hyper-V diagram or Windows checklist | pass | pass | Blocked: waiting on that image | Blocked | pass 7 |
 | /faq/ | pass | Blocked: no breakpoint shots this pass | no lead product shot | pass: prices match the supplier pages | pass | Blocked until spacing is reviewed | Blocked | pass 4 |
+
+## Inputs needed
+
+- Site name. The header still shows `[Site name]` because none was supplied.
+- Pricing lead image, about 1024 px wide: the vendor panel with 31 days at $35 and lifetime at $150. Suggested file: `public/images/showcase/siege-price-panel.webp`.
+- HWID lead image, about 1024 px wide: Rainbow Six Siege on the BattlEye list, or the $50 and $150 rows. Suggested file: `public/images/showcase/hwid-battleye-list.webp`.
+- Requirements lead image, about 1024 px wide: a one-PC Hyper-V diagram or a Windows checklist. Suggested file: `public/images/showcase/cloud-dma-hyperv-checklist.webp`.
+- Prices still missing on the supplier pages: GREENWARD, Static Server, AWS, and the full setup total.
 
 Definition A is not met while any row is Blocked. Do not push.
