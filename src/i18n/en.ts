@@ -376,7 +376,7 @@ export const en: Translations = {
     ticketTitle: 'Include in tickets',
     ticketItems: [
       { title: 'Order email', desc: 'The address used at checkout and any receipt ID you received.' },
-      { title: '[Ticket title]', desc: '[Ticket paragraph]' },
+      { title: 'Product name', desc: 'Siege access, Cloud DMA, or the HWID spoofer, matching the receipt.' },
       { title: 'Windows build', desc: 'OS version, client install path, and a short description of the error text.' },
     ],
   },
@@ -387,24 +387,24 @@ export const en: Translations = {
     items: [
       {
         num: '01',
-        q: '[FAQ question]',
-        a: '[FAQ answer]',
+        q: 'What are the Siege access prices?',
+        a: 'The Siege product lists 31 days at $35 and lifetime access at $150. Those figures do not include Cloud DMA or the HWID spoofer.',
       },
       {
         num: '02',
-        q: '[FAQ question two]',
-        a: '[FAQ answer two]',
+        q: 'What does Cloud DMA cost?',
+        a: 'Cloud DMA is a separate lifetime listing at $50. GREENWARD, Static Server, and AWS are named as further purchases, and their prices were not on the page reviewed here.',
       },
       {
         num: '03',
-        q: '[FAQ question three]',
-        a: '[FAQ answer three]',
+        q: 'Which Windows notes are listed?',
+        a: 'The listings name Windows 10 and Windows 11, with HVCI, Core Isolation, TPM, and Secure Boot shown as on. Cloud DMA also asks for Hyper-V on one PC.',
       },
     ],
   },
   footer: {
     explore: 'Explore',
-    tagline: `[Footer tagline] ${SITE_DOMAIN}`,
+    tagline: "Feature and price listings for Zadeyo's Rainbow Six Siege products.",
     exploreLinks: [
       { href: '/r6-esp/', label: 'ESP', ariaLabel: 'ESP' },
       { href: '/r6-aimbot/', label: 'Aimbot', ariaLabel: 'Aimbot' },

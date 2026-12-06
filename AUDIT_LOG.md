@@ -115,4 +115,16 @@ Script checks (spelling, anchors, keyword cap, internal links) passed on the aud
 - Requirements lead image, about 1024 px wide: a one-PC Hyper-V diagram or a Windows checklist. Suggested file: `public/images/showcase/cloud-dma-hyperv-checklist.webp`.
 - Prices still missing on the supplier pages: GREENWARD, Static Server, AWS, and the full setup total.
 
-Definition A is not met while any row is Blocked. Do not push.
+## Pass 8
+
+The footer no longer says “[Footer tagline]”. It now says the site is feature and price listings for Zadeyo's Rainbow Six Siege products. Support ticket tips no longer use bracket labels. The unused FAQ strings in the language file now match the prices and Windows notes already published on the FAQ page.
+
+Commands: `npm run audit` three times, exit 0. Evidence: `audit/pass-8.txt`, `audit/pass-8b.txt`, `audit/pass-8c.txt`. The last two runs had no edits between them.
+
+This is pass 8 after the baseline. The hard cap stops the loop here.
+
+## Final report
+
+Passes after the baseline: 8, all green from pass 1 on. Lighthouse was waived after pass 5, which had already cleared the floor. The script audit is green. The review table is not all pass, so definition A is not met. Remaining blockers are the missing lead images, the missing add-on prices, the unset site name, and breakpoint screenshots that were not finished.
+
+Do not push.
