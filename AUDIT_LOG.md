@@ -2,7 +2,7 @@
 
 Site: `https://example.com`. Stack: Astro static build, Tailwind 4, `public/_redirects`, `astro.config.mjs` redirects, Cloudflare `functions/_middleware.js`.
 
-Keyword source: the seven-page map already on the live pages (one primary each). `keywords.json` is still the old placeholder map and is not trusted until pass 1 replaces it.
+Keyword source: `keywords.json`, one primary per money page. Pass 1 replaced the old placeholder map.
 
 ## Decisions
 
@@ -38,3 +38,11 @@ Added the anchor-inventory rules and a primary-keyword cap to `scripts/seo-audit
 Command: `npm run audit`. Exit 0. Evidence: `audit/pass-2.txt` ends with `seo-audit: OK — all checks passed`.
 
 Lighthouse and two unchanged re-runs are still required.
+
+## Pass 3
+
+Pointed the Lighthouse template list at the live routes (`/`, `/r6-esp/`, `/r6-cheat-pricing/`, `/cloud-dma/`, `/r6-cheat-requirements/`, `/faq/`, `/404.html`). Added cross-page checks for a unique title, Open Graph and Twitter tags, image width and height, and `rel="sponsored noopener"` on Zadeyo links. The dist post-process now adds that rel to markdown affiliate links that the compiler emits without it. Script checks freeze here except for bugfixes.
+
+Commands: `npm run audit` three times in a row, no file edits between them. All exit 0. Evidence: `audit/pass-3.txt`, `audit/pass-3b.txt`, and `audit/pass-3c.txt` each end with `seo-audit: OK — all checks passed`.
+
+`npm run audit:perf` (median of 3, mobile and desktop, floor 95) is still running. Do not treat the goal as done until those scores are logged.

@@ -437,6 +437,49 @@ function auditAnchorRules() {
   }
 }
 
+function auditCrossPage(files) {
+  const titles = new Map();
+  for (const file of files) {
+    const route = routeFromFile(file);
+    if (!route || !AUDIT_HTML_ROUTES.has(route)) continue;
+    const html = fs.readFileSync(file, 'utf8');
+    if (/http-equiv="refresh"/i.test(html)) continue;
+    const title = html.match(/<title>([^<]*)<\/title>/i)?.[1] ?? '';
+    if (title && titles.has(title)) {
+      fail('technical', `duplicate title "${title}" on ${titles.get(title)} and ${route}`);
+    } else if (title) titles.set(title, route);
+
+    for (const tag of ['property="og:title"', 'property="og:description"', 'property="og:image"', 'name="twitter:card"']) {
+      if (!html.includes(tag)) fail('technical', `${route}: missing ${tag}`);
+    }
+
+    const main = html.match(/<main[\s\S]*?<\/main>/i)?.[0] ?? '';
+    const imgRe = /<img\b[^>]*>/gi;
+    let img;
+    while ((img = imgRe.exec(main)) !== null) {
+      const tag = img[0];
+      if (!/\balt\s*=/.test(tag)) fail('technical', `${route}: image missing alt`);
+      if (!/\bwidth\s*=/.test(tag) || !/\bheight\s*=/.test(tag)) {
+        fail('technical', `${route}: image missing width or height`);
+      }
+    }
+
+    const hrefRe = /<a\b[^>]*href\s*=\s*["'](https?:\/\/[^"']+)["'][^>]*>/gi;
+    let link;
+    while ((link = hrefRe.exec(html)) !== null) {
+      const href = link[1];
+      const tag = link[0];
+      if (href.includes('example.com')) continue;
+      if (!/rel\s*=\s*["'][^"']*noopener/i.test(tag)) {
+        fail('links', `${route}: external link missing noopener ${href.slice(0, 80)}`);
+      }
+      if (href.includes('zadeyo.com') && !/rel\s*=\s*["'][^"']*sponsored/i.test(tag)) {
+        fail('links', `${route}: Zadeyo link missing sponsored ${href.slice(0, 80)}`);
+      }
+    }
+  }
+}
+
 function auditKeywordLimits() {
   const file = path.join(projectRoot, 'keywords.json');
   if (!fs.existsSync(file)) return;
@@ -497,6 +540,7 @@ function main() {
     fail('links', 'dist/404.html missing');
   }
 
+  auditCrossPage(files);
   auditSitemap();
   auditKeywords();
   auditKeywordLimits();

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:10:22.688Z",
+  "generatedAt": "2026-12-06T14:13:13.839Z",
   "count": 457,
   "anchors": [
     {
@@ -424,7 +424,7 @@
       "text": "view the Zadeyo listing",
       "normalized": "view the zadeyo listing",
       "href": "https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma",
-      "rel": ""
+      "rel": "sponsored noopener"
     },
     {
       "page": "/cloud-dma/",
@@ -1032,7 +1032,7 @@
       "text": "view the supplier listing",
       "normalized": "view the supplier listing",
       "href": "https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer",
-      "rel": ""
+      "rel": "sponsored noopener"
     },
     {
       "page": "/hwid-spoofer/",
