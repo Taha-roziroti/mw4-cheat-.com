@@ -35,7 +35,7 @@ Titles and H1s are different on every page.
 | From | Anchor | To |
 |---|---|---|
 | `/` | player and gadget ESP options | `/r6-esp/` |
-| `/` | the aimbot settings page | `/r6-aimbot/` |
+| `/` | aimbot settings page | `/r6-aimbot/` |
 | `/` | published access prices | `/r6-cheat-pricing/` |
 | `/r6-esp/` | main Siege product details | `/` |
 | `/r6-esp/` | Cloud DMA product listing | `/cloud-dma/` |
@@ -44,7 +44,7 @@ Titles and H1s are different on every page.
 | `/r6-aimbot/` | the Siege product listing | `/` |
 | `/r6-aimbot/` | the current pricing page | `/r6-cheat-pricing/` |
 | `/r6-cheat-pricing/` | Siege feature details | `/` |
-| `/r6-cheat-pricing/` | the HWID spoofer listing | `/hwid-spoofer/` |
+| `/r6-cheat-pricing/` | HWID spoofer listing | `/hwid-spoofer/` |
 | `/r6-cheat-pricing/` | Cloud DMA's separate price and setup | `/cloud-dma/` |
 | `/hwid-spoofer/` | main Rainbow Six Siege page | `/` |
 | `/hwid-spoofer/` | Cloud DMA listing | `/cloud-dma/` |

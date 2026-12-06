@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:42:36.786Z",
+  "generatedAt": "2026-12-06T14:52:20.852Z",
   "count": 457,
   "anchors": [
     {
@@ -1325,8 +1325,8 @@
     {
       "page": "/",
       "region": "body",
-      "text": "the aimbot settings page",
-      "normalized": "the aimbot settings page",
+      "text": "aimbot settings page",
+      "normalized": "aimbot settings page",
       "href": "/r6-aimbot/",
       "rel": ""
     },
@@ -2237,8 +2237,8 @@
     {
       "page": "/r6-cheat-pricing/",
       "region": "body",
-      "text": "the HWID spoofer listing",
-      "normalized": "the hwid spoofer listing",
+      "text": "HWID spoofer listing",
+      "normalized": "hwid spoofer listing",
       "href": "/hwid-spoofer/",
       "rel": ""
     },

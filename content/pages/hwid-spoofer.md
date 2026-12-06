@@ -34,7 +34,4 @@ The R6 hardware ID spoofer information is part of the supplier's general HWID sp
 
 The [main Rainbow Six Siege page](/) covers the game's ESP and aimbot product details. The [Cloud DMA listing](/cloud-dma/) explains the separate product and its published price. The [system requirements guide](/r6-cheat-requirements/) brings together the listed Windows and setup requirements.
 
-Image alt text suggestion:
-"HWID spoofer product page with BattlEye support section"
-
 For the published HWID spoofer details and plans, [view the supplier listing](AFFILIATE_LINK_PLACEHOLDER).

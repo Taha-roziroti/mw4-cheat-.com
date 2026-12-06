@@ -20,15 +20,14 @@ The supplier listing marks Cloud DMA as required for full functionality. Its pro
 
 The ESP section names player information and visual settings, while the gadget section identifies attacker and defender equipment. You can read the individual options on the [player and gadget ESP options](/r6-esp/) page.
 
-The aimbot section lists adjustable FOV, smoothness and hitbox controls. The [the aimbot settings page](/r6-aimbot/) covers those options separately.
+The aimbot section lists adjustable FOV, smoothness and hitbox controls. The [aimbot settings page](/r6-aimbot/) covers those options separately.
 
 ## Access periods for Rainbow Six Siege
 
 The supplier lists two durations for its Siege product.
 
-**31-day access:** $35
-
-**Lifetime access:** $150
+- 31-day access: $35
+- Lifetime access: $150
 
 These are the prices displayed on the product listing. The separate [published access prices](/r6-cheat-pricing/) page covers the Siege product and the related products listed by Zadeyo.
 
@@ -37,8 +36,5 @@ The product requirements include Windows 10 and Windows 11 support. The listing 
 ## Product details
 
 The feature descriptions on this site follow the options named on Zadeyo's Rainbow Six Siege product page. The ESP, aimbot and access-plan sections each have their own page so you can read the relevant details without searching through one long product description.
-
-Image alt text suggestion:
-"Rainbow Six Siege product listing showing ESP and aimbot preview"
 
 For the listed product features and access options, [view the Siege product on Zadeyo](AFFILIATE_LINK_PLACEHOLDER).

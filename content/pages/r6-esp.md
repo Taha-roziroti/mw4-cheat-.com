@@ -49,7 +49,4 @@ The [main Siege product details](/) contain the overall product description and 
 
 For the published PC setup details, see [the PC requirements page](/r6-cheat-requirements/).
 
-Image alt text suggestion:
-"Rainbow Six Siege ESP feature preview"
-
 For the published ESP options, [open the listed ESP product on Zadeyo](AFFILIATE_LINK_PLACEHOLDER).

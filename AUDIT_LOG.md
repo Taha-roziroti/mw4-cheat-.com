@@ -14,6 +14,7 @@ Keyword source: `keywords.json`, one primary per money page. Pass 1 replaced the
 - The logo link is the brand name, not a nav label, so it does not have to match the breadcrumb "Home".
 - Share buttons are exempt from the 2–7 word anchor cap. Their names include the page title so each destination stays unique.
 - The primary-keyword count inside `<main>` allows 3 hits (H1, opening, and one H2). More than that fails.
+- Further Lighthouse runs are waived for the rest of this goal. Pass 4 and pass 5 already cleared the floor. Do not chase score noise.
 
 ## Pass 0 (baseline)
 
@@ -66,6 +67,14 @@ Commands: `npm run audit` three times, exit 0. Evidence: `audit/pass-4.txt`, `au
 | 404 | 100 / 100 / 100 / 69 | 100 / 100 / 100 / 69 |
 
 404 SEO stays under the floor on purpose. The perf script skips that one score.
+
+## Pass 5
+
+Removed the hero background that printed “Image placeholder”. The marquee now uses listing terms only: Gadget ESP, Corner box, Skeleton, Recoil layers, and 31 days. The editor lines “Image alt text suggestion” are gone from the seven product pages. The doubled “the” is gone from the aimbot and HWID anchors. The aimbot breadcrumb is “Aimbot”, matching the header, so the exact phrase “R6 aimbot” stays at three hits inside main.
+
+Commands: `npm run audit` three times, exit 0. Evidence: `audit/pass-5.txt`, `audit/pass-5b.txt`, `audit/pass-5c.txt`. The last two runs had no edits between them.
+
+`audit/perf-3.txt` also exited 0, with 100s on the indexable templates. Further Lighthouse runs are waived for the rest of this goal. The 404 SEO score of 69 stays ignored.
 
 ## Review table
 

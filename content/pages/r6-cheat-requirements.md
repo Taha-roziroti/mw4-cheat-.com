@@ -32,6 +32,3 @@ Memory requirements are listed as a minimum of 8 GB system RAM, with 16 GB recom
 The published setup information identifies the Windows security settings, CPU virtualization and Hyper-V requirements as separate parts of the system configuration.
 
 For the complete product-specific descriptions, see [the Siege product page](/), [the Cloud DMA setup information](/cloud-dma/) and [the spoofer support page](/hwid-spoofer/).
-
-Image alt text suggestion:
-"Windows and Hyper-V setup requirements listed for Cloud DMA"

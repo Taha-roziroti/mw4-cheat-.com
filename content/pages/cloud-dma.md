@@ -45,7 +45,4 @@ AWS: [NEEDS INFO]
 
 The [Rainbow Six Siege product features](/) explain where Cloud DMA appears in the main product listing. The [BattlEye support listing](/hwid-spoofer/) contains the supplier's HWID spoofer support details. The [Windows and Hyper-V checklist](/r6-cheat-requirements/) brings the setup information together.
 
-Image alt text suggestion:
-"Cloud DMA product page showing the Hyper-V setup description"
-
 For the published Cloud DMA product and lifetime plan, [view the Zadeyo listing](AFFILIATE_LINK_PLACEHOLDER).

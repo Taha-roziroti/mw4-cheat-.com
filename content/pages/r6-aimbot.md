@@ -39,7 +39,4 @@ These aimbot settings are part of the main Rainbow Six Siege product. The suppli
 
 The [player and gadget ESP settings](/r6-esp/) have a separate feature page. You can also read [the Siege product listing](/) for the overall feature description and see [the current pricing page](/r6-cheat-pricing/) for the published access durations.
 
-Image alt text suggestion:
-"Rainbow Six Siege aimbot feature preview"
-
 For the listed aimbot features, [open the listed aimbot product on Zadeyo](AFFILIATE_LINK_PLACEHOLDER).

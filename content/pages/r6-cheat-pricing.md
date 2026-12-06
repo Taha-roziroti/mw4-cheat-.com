@@ -42,9 +42,6 @@ Static Server and AWS are listed as two different products. The supplier's page 
 
 Full setup total: [NEEDS INFO]
 
-The [Siege feature details](/) cover the main product. The [the HWID spoofer listing](/hwid-spoofer/) has its own plan information, while [Cloud DMA's separate price and setup](/cloud-dma/) covers its lifetime listing and setup details.
-
-Image alt text suggestion:
-"Rainbow Six Siege product access options and displayed prices"
+The [Siege feature details](/) cover the main product. The [HWID spoofer listing](/hwid-spoofer/) has its own plan information, while [Cloud DMA's separate price and setup](/cloud-dma/) covers its lifetime listing and setup details.
 
 For the published access plans, [view the Zadeyo product listings](AFFILIATE_LINK_PLACEHOLDER).
