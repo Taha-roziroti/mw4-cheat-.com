@@ -83,6 +83,9 @@ if (!fs.existsSync(redirectsFile)) {
   for (const raw of text.split('\n')) {
     const line = raw.trim();
     if (!line || line.startsWith('#')) continue;
+    if (/https?:\/\//i.test(line)) {
+      errors.push(`_redirects absolute URL is rejected by Cloudflare static assets: ${line}`);
+    }
     const from = line.split(/\s+/)[0];
     seen.set(from, (seen.get(from) ?? 0) + 1);
   }

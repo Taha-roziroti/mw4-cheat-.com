@@ -74,10 +74,11 @@ export function resolveCheckoutPathRedirect(pathname, search = '') {
   return null;
 }
 
-/** Lines for `public/_redirects` checkout bridges (verify-redirects.mjs). */
+/** Relative lines only. Cloudflare static `_redirects` rejects absolute URLs. */
 export function checkoutRedirectLines() {
   const lines = [];
   for (const [from, to] of CHECKOUT_PATH_REDIRECTS) {
+    if (to.startsWith('http://') || to.startsWith('https://')) continue;
     lines.push(`${from} ${to} 302`);
   }
   return lines;

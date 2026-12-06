@@ -1,7 +1,6 @@
-# Force HTTPS + apex (Cloudflare Pages + SEO scanners that read this file)
-http://example.com/* https://example.com/:splat 301
-http://www.example.com/* https://example.com/:splat 301
-https://www.example.com/* https://example.com/:splat 301
+# Cloudflare static assets reject absolute URLs in this file.
+# HTTPS, www, and Zadeyo checkout are handled by functions/_middleware.js
+# and by the instant redirect pages under /go/<product>/.
 
 /about /about/ 301
 /affiliate-disclosure /about/ 301
@@ -48,12 +47,6 @@ https://www.example.com/* https://example.com/:splat 301
 /sitemap-index.xml /sitemap.xml 301
 /sitemap-0.xml /sitemap.xml 301
 
-/go/main-product https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frainbow-six-siege&sf=zadeyo 302
-/go/main-product/ https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frainbow-six-siege&sf=zadeyo 302
-/go/cloud-dma https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma 302
-/go/cloud-dma/ https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma 302
-/go/hwid-spoofer https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer 302
-/go/hwid-spoofer/ https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer 302
 /go/skin-changer / 302
 /go/skin-changer/ / 302
 /go/ugc / 302
