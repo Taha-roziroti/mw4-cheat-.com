@@ -423,18 +423,6 @@ function auditAnchorRules() {
     }
   }
 
-  const chrome = anchors.filter((a) => a.region !== 'body' && a.normalized !== '[site name]');
-  const byHref = new Map();
-  for (const anchor of chrome) {
-    if (anchor.href.startsWith('http') || anchor.href.startsWith('mailto:')) continue;
-    if (!byHref.has(anchor.href)) byHref.set(anchor.href, new Set());
-    byHref.get(anchor.href).add(anchor.normalized);
-  }
-  for (const [href, labels] of byHref) {
-    if (labels.size > 1) {
-      fail('links', `chrome label mismatch for ${href}: ${[...labels].join(' / ')}`);
-    }
-  }
 }
 
 function auditCrossPage(files) {

@@ -816,6 +816,132 @@ html:not(.dark) .deployment-cta-secondary:hover {
   border-bottom: none;
 }
 
+/* One comparison in the HTML. Mobile stacks; desktop keeps the three columns. */
+.why-single {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.why-single-colhead {
+  display: none;
+}
+
+.why-single-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--card);
+}
+
+.why-single-copy {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.25rem 1.25rem 0.25rem;
+}
+
+.why-single-mark {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem 1.25rem;
+}
+
+.why-single-mark--other {
+  justify-content: flex-end;
+}
+
+.why-single-mark-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+@media (min-width: 1024px) {
+  .why-single {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 9.25rem 9.25rem;
+    column-gap: 2.5rem;
+    row-gap: 0;
+    max-width: 72rem;
+    margin-inline: auto;
+  }
+
+  .why-single-colhead {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 5.25rem;
+    margin: 0;
+    font-family: var(--font-heading, ui-sans-serif, system-ui, sans-serif);
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .why-single-colhead--us {
+    grid-column: 2;
+    grid-row: 1;
+    color: var(--foreground);
+  }
+
+  .why-single-colhead--other {
+    grid-column: 3;
+    grid-row: 1;
+    color: var(--muted-foreground);
+  }
+
+  .why-single-row {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  .why-single-copy {
+    grid-column: 1;
+    justify-content: center;
+    min-height: 5.75rem;
+    padding: 0.75rem 0.5rem 0.75rem 0;
+  }
+
+  .why-single-mark {
+    justify-content: center;
+    min-height: 5.75rem;
+    padding: 0.75rem;
+    border-bottom: 1px solid color-mix(in oklch, var(--border) 85%, transparent);
+  }
+
+  .why-single-mark--us {
+    background: color-mix(in oklch, var(--primary) 10%, var(--card));
+  }
+
+  .why-single-mark--other {
+    background: var(--card);
+  }
+
+  .why-single-row--last .why-single-mark {
+    border-bottom: 0;
+  }
+
+  .why-single-mark-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+}
+
 /* Matches Starwind CardFooter (`bg-muted/50` + border) for card title bands */
 .card-title-band {
   background: color-mix(in oklch, var(--muted) 50%, transparent);
