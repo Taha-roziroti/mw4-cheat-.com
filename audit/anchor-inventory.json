@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:52:20.852Z",
+  "generatedAt": "2026-12-06T15:12:19.564Z",
   "count": 457,
   "anchors": [
     {
@@ -1653,41 +1653,41 @@
     {
       "page": "/privacy/",
       "region": "body",
-      "text": "Tweet “[Privacy page title] for this website” on X",
-      "normalized": "tweet “[privacy page title] for this website” on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;text=%5BPrivacy%20page%20title%5D%20for%20this%20website",
+      "text": "Tweet “Privacy policy for this Rainbow Six Siege site” on X",
+      "normalized": "tweet “privacy policy for this rainbow six siege site” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;text=Privacy%20policy%20for%20this%20Rainbow%20Six%20Siege%20site",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/privacy/",
       "region": "body",
-      "text": "Post “[Privacy page title] for this website” on Facebook",
-      "normalized": "post “[privacy page title] for this website” on facebook",
+      "text": "Post “Privacy policy for this Rainbow Six Siege site” on Facebook",
+      "normalized": "post “privacy policy for this rainbow six siege site” on facebook",
       "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fprivacy%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/privacy/",
       "region": "body",
-      "text": "Send “[Privacy page title] for this website” on Telegram",
-      "normalized": "send “[privacy page title] for this website” on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;text=%5BPrivacy%20page%20title%5D%20for%20this%20website",
+      "text": "Send “Privacy policy for this Rainbow Six Siege site” on Telegram",
+      "normalized": "send “privacy policy for this rainbow six siege site” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;text=Privacy%20policy%20for%20this%20Rainbow%20Six%20Siege%20site",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/privacy/",
       "region": "body",
-      "text": "Submit “[Privacy page title] for this website” on Reddit",
-      "normalized": "submit “[privacy page title] for this website” on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;title=%5BPrivacy%20page%20title%5D%20for%20this%20website",
+      "text": "Submit “Privacy policy for this Rainbow Six Siege site” on Reddit",
+      "normalized": "submit “privacy policy for this rainbow six siege site” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;title=Privacy%20policy%20for%20this%20Rainbow%20Six%20Siege%20site",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/privacy/",
       "region": "body",
-      "text": "Forward “[Privacy page title] for this website” on WhatsApp",
-      "normalized": "forward “[privacy page title] for this website” on whatsapp",
-      "href": "https://wa.me/?text=%5BPrivacy%20page%20title%5D%20for%20this%20website%20https%3A%2F%2Fexample.com%2Fprivacy%2F",
+      "text": "Forward “Privacy policy for this Rainbow Six Siege site” on WhatsApp",
+      "normalized": "forward “privacy policy for this rainbow six siege site” on whatsapp",
+      "href": "https://wa.me/?text=Privacy%20policy%20for%20this%20Rainbow%20Six%20Siege%20site%20https%3A%2F%2Fexample.com%2Fprivacy%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -3189,89 +3189,89 @@
     {
       "page": "/support/",
       "region": "body",
-      "text": "Siege price notes",
-      "normalized": "siege price notes",
+      "text": "listed Siege prices",
+      "normalized": "listed siege prices",
       "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "body",
-      "text": "[Setup support link]",
-      "normalized": "[setup support link]",
+      "text": "Cloud DMA setup notes",
+      "normalized": "cloud dma setup notes",
       "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "body",
-      "text": "support checkout link",
-      "normalized": "support checkout link",
+      "text": "the product chooser",
+      "normalized": "the product chooser",
       "href": "/go/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "body",
-      "text": "ESP feature notes",
-      "normalized": "esp feature notes",
+      "text": "ESP options page",
+      "normalized": "esp options page",
       "href": "/r6-esp/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "body",
-      "text": "Aimbot feature notes",
-      "normalized": "aimbot feature notes",
+      "text": "aimbot options page",
+      "normalized": "aimbot options page",
       "href": "/r6-aimbot/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "body",
-      "text": "requirements notes",
-      "normalized": "requirements notes",
+      "text": "PC requirements notes",
+      "normalized": "pc requirements notes",
       "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "body",
-      "text": "Tweet “[Support page title] for visitor help” on X",
-      "normalized": "tweet “[support page title] for visitor help” on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;text=%5BSupport%20page%20title%5D%20for%20visitor%20help",
+      "text": "Tweet “Support for Rainbow Six Siege listing questions” on X",
+      "normalized": "tweet “support for rainbow six siege listing questions” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;text=Support%20for%20Rainbow%20Six%20Siege%20listing%20questions",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/support/",
       "region": "body",
-      "text": "Post “[Support page title] for visitor help” on Facebook",
-      "normalized": "post “[support page title] for visitor help” on facebook",
+      "text": "Post “Support for Rainbow Six Siege listing questions” on Facebook",
+      "normalized": "post “support for rainbow six siege listing questions” on facebook",
       "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fsupport%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/support/",
       "region": "body",
-      "text": "Send “[Support page title] for visitor help” on Telegram",
-      "normalized": "send “[support page title] for visitor help” on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;text=%5BSupport%20page%20title%5D%20for%20visitor%20help",
+      "text": "Send “Support for Rainbow Six Siege listing questions” on Telegram",
+      "normalized": "send “support for rainbow six siege listing questions” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;text=Support%20for%20Rainbow%20Six%20Siege%20listing%20questions",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/support/",
       "region": "body",
-      "text": "Submit “[Support page title] for visitor help” on Reddit",
-      "normalized": "submit “[support page title] for visitor help” on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;title=%5BSupport%20page%20title%5D%20for%20visitor%20help",
+      "text": "Submit “Support for Rainbow Six Siege listing questions” on Reddit",
+      "normalized": "submit “support for rainbow six siege listing questions” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;title=Support%20for%20Rainbow%20Six%20Siege%20listing%20questions",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/support/",
       "region": "body",
-      "text": "Forward “[Support page title] for visitor help” on WhatsApp",
-      "normalized": "forward “[support page title] for visitor help” on whatsapp",
-      "href": "https://wa.me/?text=%5BSupport%20page%20title%5D%20for%20visitor%20help%20https%3A%2F%2Fexample.com%2Fsupport%2F",
+      "text": "Forward “Support for Rainbow Six Siege listing questions” on WhatsApp",
+      "normalized": "forward “support for rainbow six siege listing questions” on whatsapp",
+      "href": "https://wa.me/?text=Support%20for%20Rainbow%20Six%20Siege%20listing%20questions%20https%3A%2F%2Fexample.com%2Fsupport%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -3517,41 +3517,41 @@
     {
       "page": "/terms/",
       "region": "body",
-      "text": "Tweet “[Terms page title] for this website” on X",
-      "normalized": "tweet “[terms page title] for this website” on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;text=%5BTerms%20page%20title%5D%20for%20this%20website",
+      "text": "Tweet “Terms for purchases from this Siege listing” on X",
+      "normalized": "tweet “terms for purchases from this siege listing” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;text=Terms%20for%20purchases%20from%20this%20Siege%20listing",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "body",
-      "text": "Post “[Terms page title] for this website” on Facebook",
-      "normalized": "post “[terms page title] for this website” on facebook",
+      "text": "Post “Terms for purchases from this Siege listing” on Facebook",
+      "normalized": "post “terms for purchases from this siege listing” on facebook",
       "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fterms%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "body",
-      "text": "Send “[Terms page title] for this website” on Telegram",
-      "normalized": "send “[terms page title] for this website” on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;text=%5BTerms%20page%20title%5D%20for%20this%20website",
+      "text": "Send “Terms for purchases from this Siege listing” on Telegram",
+      "normalized": "send “terms for purchases from this siege listing” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;text=Terms%20for%20purchases%20from%20this%20Siege%20listing",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "body",
-      "text": "Submit “[Terms page title] for this website” on Reddit",
-      "normalized": "submit “[terms page title] for this website” on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;title=%5BTerms%20page%20title%5D%20for%20this%20website",
+      "text": "Submit “Terms for purchases from this Siege listing” on Reddit",
+      "normalized": "submit “terms for purchases from this siege listing” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;title=Terms%20for%20purchases%20from%20this%20Siege%20listing",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "body",
-      "text": "Forward “[Terms page title] for this website” on WhatsApp",
-      "normalized": "forward “[terms page title] for this website” on whatsapp",
-      "href": "https://wa.me/?text=%5BTerms%20page%20title%5D%20for%20this%20website%20https%3A%2F%2Fexample.com%2Fterms%2F",
+      "text": "Forward “Terms for purchases from this Siege listing” on WhatsApp",
+      "normalized": "forward “terms for purchases from this siege listing” on whatsapp",
+      "href": "https://wa.me/?text=Terms%20for%20purchases%20from%20this%20Siege%20listing%20https%3A%2F%2Fexample.com%2Fterms%2F",
       "rel": "noopener noreferrer"
     },
     {

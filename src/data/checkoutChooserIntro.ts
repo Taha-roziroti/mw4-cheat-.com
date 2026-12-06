@@ -1,6 +1,7 @@
 /** Short chooser copy keyed by page slug. */
 
-export const GO_CHECKOUT_INTRO = '[Checkout intro]';
+export const GO_CHECKOUT_INTRO =
+  'The vendor page asks for 31 days or lifetime. This page only asks which product.';
 
 export const CHECKOUT_CHOOSER_INTRO: Record<string, string> = {
   '/r6-cheat-pricing/': 'Choose Siege access, Cloud DMA, or the HWID spoofer. Duration is chosen on the vendor page.',

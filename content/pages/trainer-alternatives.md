@@ -1,26 +1,14 @@
 ---
-title: "[Alternatives page title] placeholder"
-seo_title: "[Alternatives page title] placeholder"
-description: "[Alternatives meta description] Placeholder summary for the Alternatives page. Replace this sentence with the real page summary before launch."
+title: "Paid and free tools | Siege listings only"
+seo_title: "Paid and free tools | Siege listings only"
+description: "This site does not compare free trainers. It lists Zadeyo's Rainbow Six Siege access prices, ESP, aimbot, Cloud DMA, and the HWID spoofer."
 slug: "/trainer-alternatives/"
 ---
 
-# [Alternatives page title]
+# Paid and free tools
 
-[Section paragraph] This Alternatives page placeholder introduces the opening section and keeps the first paragraph in place. Replace this paragraph with the new Alternatives page summary before launch. The page layout, buttons, and image slot stay ready for that copy.
+This site does not publish a list of free trainers or a comparison of other paid tools. The pages here cover Zadeyo's Rainbow Six Siege products only.
 
-## [Section heading 1]
+The paid listings are the Siege access plans, Cloud DMA, and the HWID spoofer. Their prices stay on the product pages. Nothing on this site adds a free alternative.
 
-[Section paragraph] Alternatives page section 1 is a placeholder paragraph that keeps this heading from sitting above an empty gap. Replace this sentence with the new Alternatives page notes before launch day.
-
-## [Section heading 2]
-
-[Section paragraph] Alternatives page section 2 is a placeholder paragraph that keeps this heading from sitting above an empty gap. Replace this sentence with the new Alternatives page notes before launch day.
-
-## [Section heading 3]
-
-[Section paragraph] Alternatives page section 3 is a placeholder paragraph that keeps this heading from sitting above an empty gap. Replace this sentence with the new Alternatives page notes before launch day.
-
-See the [Alternatives to the ESP notes](/r6-esp/).
-
-[Alternatives page buy button](AFFILIATE_LINK_PLACEHOLDER).
+Read [the two Siege price lines](/r6-cheat-pricing/), the [player and gadget marker page](/r6-esp/), and the [FOV and hitbox page](/r6-aimbot/).

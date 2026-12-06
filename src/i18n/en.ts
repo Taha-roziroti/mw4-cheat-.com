@@ -347,7 +347,7 @@ export const en: Translations = {
       {
         icon: 'users',
         title: 'Checkout hub',
-        desc: 'Pick core, Cloud DMA, or HWID before checkout.',
+        desc: 'Pick the main plan, Cloud DMA, or the HWID spoofer before checkout.',
         linkLabel: 'Open checkout hub',
         href: PRIMARY_CHECKOUT_PATH,
       },

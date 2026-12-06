@@ -45,39 +45,39 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
       'Check the R6 cheat setup requirements, including listed Windows, security, virtualization, and memory needs for Siege and Cloud DMA.',
   },
   '/faq/': {
-    title: '[FAQ page title] for common questions',
+    title: 'FAQ for Rainbow Six Siege access',
     description:
-      '[FAQ meta description] Placeholder summary for the FAQ page. Replace this sentence with the real page summary before launch.',
+      'Answers about the listed Siege access prices, the separate Cloud DMA purchase, and the Windows notes published for this PC setup.',
   },
   '/support/': {
-    title: '[Support page title] for visitor help',
+    title: 'Support for Rainbow Six Siege listing questions',
     description:
-      '[Support meta description] Placeholder summary for the Support page. Replace this sentence with the real summary before launch.',
+      'Send questions about the listed Siege prices, Cloud DMA, the HWID spoofer, and the published Windows notes. This site does not run the vendor checkout.',
   },
   '/about/': {
-    title: '[About page title] for this website',
+    title: 'About this Rainbow Six Siege listing',
     description:
-      '[About meta description] Placeholder summary for the About page. Replace this sentence with the real page summary before launch.',
+      "This site lists Zadeyo's Rainbow Six Siege features, access prices, Cloud DMA, and the HWID spoofer. It is not the game publisher.",
   },
   '/privacy/': {
-    title: '[Privacy page title] for this website',
+    title: 'Privacy policy for this Rainbow Six Siege site',
     description:
-      '[Privacy meta description] Placeholder summary for the Privacy page. Replace this sentence with the real summary before launch.',
+      'How this site handles analytics, support email, and referrals when a shopper opens Zadeyo checkout for Siege, Cloud DMA, or the HWID spoofer.',
   },
   '/terms/': {
-    title: '[Terms page title] for this website',
+    title: 'Terms for purchases from this Siege listing',
     description:
-      '[Terms meta description] Placeholder summary for the Terms page. Replace this sentence with the real summary before launch.',
+      'Rules for using this Rainbow Six Siege listing, including Zadeyo purchases, refunds, and the split between this site and the vendor.',
   },
   '/forum/': {
-    title: '[Forum page title] for discussions',
+    title: 'No forum on this Rainbow Six Siege site',
     description:
-      '[Forum meta description] Placeholder summary for the Forum page. Replace this sentence with the real page summary before launch.',
+      'This site has no discussion forum. Questions about the listed Siege prices, Cloud DMA, and the HWID spoofer go to the support page.',
   },
   '/trainer-alternatives/': {
-    title: '[Alternatives page title] placeholder',
+    title: 'Paid and free tools | Siege listings only',
     description:
-      '[Alternatives meta description] Placeholder summary for the Alternatives page. Replace this sentence with the real page summary before launch.',
+      "This site does not compare free trainers. It lists Zadeyo's Rainbow Six Siege access prices, ESP, aimbot, Cloud DMA, and the HWID spoofer.",
   },
 };
 

@@ -76,6 +76,14 @@ Commands: `npm run audit` three times, exit 0. Evidence: `audit/pass-5.txt`, `au
 
 `audit/perf-3.txt` also exited 0, with 100s on the indexable templates. Further Lighthouse runs are waived for the rest of this goal. The 404 SEO score of 69 stays ignored.
 
+## Pass 6
+
+The footer page “Paid and free tools” and the forum URL no longer show editor placeholder copy. They now say this site does not compare free trainers and does not host a forum. Support no longer shows bracket labels for add-ons or setup links. Privacy, terms, support, and the checkout hub titles and descriptions no longer say “placeholder”. The checkout intro names the 31-day and lifetime choice on the vendor page.
+
+Commands: `npm run audit` three times, exit 0. Evidence: `audit/pass-6.txt`, `audit/pass-6b.txt`, `audit/pass-6c.txt`. The last two runs had no edits between them.
+
+Lighthouse was not re-run. That requirement is waived.
+
 ## Review table
 
 Script checks (spelling, anchors, keyword cap, internal links) passed on the audited routes. Spacing at 375, 768, 1024, and 1440 was not re-shot this pass, so those rows stay Blocked. Pricing, the HWID spoofer, and requirements still lead with the gray frame.
