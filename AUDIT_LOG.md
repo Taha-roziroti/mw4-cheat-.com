@@ -45,4 +45,41 @@ Pointed the Lighthouse template list at the live routes (`/`, `/r6-esp/`, `/r6-c
 
 Commands: `npm run audit` three times in a row, no file edits between them. All exit 0. Evidence: `audit/pass-3.txt`, `audit/pass-3b.txt`, and `audit/pass-3c.txt` each end with `seo-audit: OK — all checks passed`.
 
-`npm run audit:perf` (median of 3, mobile and desktop, floor 95) is still running. Do not treat the goal as done until those scores are logged.
+## Pass 4
+
+The first Lighthouse run (`audit/perf-1.txt`, exit 1) cleared performance, best practices, and SEO on the money templates, and failed accessibility. Homepage desktop and the spoke, pricing, and requirements templates scored 93. FAQ scored 96 on accessibility and 69 on SEO because the page sent `noindex`. The failures were body links at `#7505e0` on `#0d0a14` (contrast 2.67:1), `aria-label` on generic comparison rows, radio options with no accessible name, and a footer name that did not match its visible text.
+
+Dark-mode article links now use `--cod-accent-hover` (`#b47fff`, about 6.9:1 on the page background). Comparison icons use `role="img"`. Each product radio is named. The footer label matches “Paid and free tools”. FAQ is indexable. Buttons stay on the original purple.
+
+Commands: `npm run audit` three times, exit 0. Evidence: `audit/pass-4.txt`, `audit/pass-4b.txt`, `audit/pass-4c.txt`. The last two runs had no edits between them.
+
+`npm run audit:perf` then exited 0. Evidence: `audit/perf-2.txt` ends with `audit-perf: OK — all templates at or above floor 95`. Median of 3:
+
+| Template | Mobile perf / a11y / bp / seo | Desktop perf / a11y / bp / seo |
+| --- | --- | --- |
+| home | 99 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| spoke (`/r6-esp/`) | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| pricing | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| cloud-dma | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| requirements | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| faq | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| 404 | 100 / 100 / 100 / 69 | 100 / 100 / 100 / 69 |
+
+404 SEO stays under the floor on purpose. The perf script skips that one score.
+
+## Review table
+
+Script checks (spelling, anchors, keyword cap, internal links) passed on the audited routes. Spacing at 375, 768, 1024, and 1440 was not re-shot this pass, so those rows stay Blocked. Pricing, the HWID spoofer, and requirements still lead with the gray frame.
+
+| Page | Spelling | Spacing | Images and alt | Relevancy | Keywords and anchors | Headings and visual balance | Status | Last changed |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| / | pass | Blocked: no breakpoint shots this pass | pass: dining-hall shot describes the skeletons | pass: commercial Siege listing | pass | Blocked until spacing is reviewed | Blocked | pass 4 |
+| /r6-esp/ | pass | Blocked: no breakpoint shots this pass | pass: scope shot matches the caption | pass | pass | Blocked until spacing is reviewed | Blocked | pass 4 |
+| /r6-aimbot/ | pass | Blocked: no breakpoint shots this pass | pass: settings menu matches the caption | pass | pass | Blocked until spacing is reviewed | Blocked | pass 4 |
+| /r6-cheat-pricing/ | pass | Blocked: no breakpoint shots this pass | Blocked: gray frame, need a panel showing 31 days at $35 and lifetime at $150 | pass | pass | Blocked: gray frame | Blocked | pass 4 |
+| /cloud-dma/ | pass | Blocked: no breakpoint shots this pass | pass: status panel, not a Hyper-V diagram | pass | pass | Blocked until spacing is reviewed | Blocked | pass 4 |
+| /hwid-spoofer/ | pass | Blocked: no breakpoint shots this pass | Blocked: gray frame, need the BattlEye list or the $50 and $150 rows | pass | pass | Blocked: gray frame | Blocked | pass 4 |
+| /r6-cheat-requirements/ | pass | Blocked: no breakpoint shots this pass | Blocked: gray frame, need a one-PC Hyper-V diagram or Windows checklist | pass | pass | Blocked: gray frame | Blocked | pass 4 |
+| /faq/ | pass | Blocked: no breakpoint shots this pass | no lead product shot | pass: prices match the supplier pages | pass | Blocked until spacing is reviewed | Blocked | pass 4 |
+
+Definition A is not met while any row is Blocked. Do not push.

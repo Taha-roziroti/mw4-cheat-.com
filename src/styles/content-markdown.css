@@ -77,6 +77,11 @@
   text-underline-offset: 3px;
 }
 
+/* #7505e0 on the dark page background is 2.67:1. Accent hover stays in the same palette and clears 4.5:1. */
+.dark .content-markdown :where(a:not([data-slot='button'])) {
+  color: var(--cod-accent-hover);
+}
+
 .content-markdown :where(hr) {
   margin: 2rem 0;
   border: 0;

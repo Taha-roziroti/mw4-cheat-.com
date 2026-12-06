@@ -77,7 +77,7 @@ const initial = products.find((p) => p.id === defaultProduct) ?? products[0]!;
           products.map((product) => (
             <label class="flex cursor-pointer items-center justify-between gap-3 rounded-xl border border-border bg-background p-3.5 transition-colors has-data-checked:border-primary has-data-checked:bg-primary/10">
               <span class="flex min-w-0 items-start gap-3">
-                <RadioGroupItem value={product.id} variant="primary" class="mt-0.5" />
+                <RadioGroupItem value={product.id} variant="primary" class="mt-0.5" aria-label={product.label} />
                 <span class="min-w-0">
                   <span class="block text-sm font-medium text-foreground">{product.label}</span>
                   <span class="block text-xs text-muted-foreground">{product.detail}</span>

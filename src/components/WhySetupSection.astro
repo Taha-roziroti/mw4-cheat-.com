@@ -25,6 +25,7 @@ const lastRowIndex = why.rows.length - 1;
     {/* Desktop comparison — centered, reference-style columns */}
     <div
       class="mt-14 hidden justify-center lg:flex"
+      role="group"
       aria-label={`${why.usLabel} compared with ${why.otherLabel}`}
     >
       <div
@@ -65,9 +66,12 @@ const lastRowIndex = why.rows.length - 1;
                     "why-compare-card-row",
                     i === lastRowIndex && "why-compare-card-row--last",
                   ]}
-                  aria-label={`${why.usLabel}: included — ${row.title}`}
                 >
-                  <span class="flex size-11 shrink-0 items-center justify-center rounded-full bg-primary/15 ring-1 ring-primary/40">
+                  <span
+                    class="flex size-11 shrink-0 items-center justify-center rounded-full bg-primary/15 ring-1 ring-primary/40"
+                    role="img"
+                    aria-label={`${why.usLabel}: included — ${row.title}`}
+                  >
                     <Icon name="circleCheck" size={20} />
                   </span>
                 </div>
@@ -94,9 +98,12 @@ const lastRowIndex = why.rows.length - 1;
                     "why-compare-card-row",
                     i === lastRowIndex && "why-compare-card-row--last",
                   ]}
-                  aria-label={`${why.otherLabel}: not included — ${row.title}`}
                 >
-                  <span class="flex size-11 shrink-0 items-center justify-center rounded-full bg-muted/80 ring-1 ring-border">
+                  <span
+                    class="flex size-11 shrink-0 items-center justify-center rounded-full bg-muted/80 ring-1 ring-border"
+                    role="img"
+                    aria-label={`${why.otherLabel}: not included — ${row.title}`}
+                  >
                     <Icon name="x" size={18} class="text-muted-foreground" />
                   </span>
                 </div>
@@ -145,6 +152,7 @@ const lastRowIndex = why.rows.length - 1;
 
     <div
       class="mt-16 grid max-w-5xl gap-10 border-t border-border pt-12 text-left sm:grid-cols-3 sm:gap-8 lg:mx-auto lg:text-center"
+      role="group"
       aria-label="Platform metrics"
     >
       {
