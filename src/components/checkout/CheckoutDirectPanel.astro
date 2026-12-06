@@ -8,9 +8,10 @@ import { formatPlanPrice, fromPriceUsd, priceSummary } from '../../data/productP
 interface Props {
   product: CheckoutProductId;
   class?: string;
+  continueLabel?: string;
 }
 
-const { product, class: className } = Astro.props;
+const { product, class: className, continueLabel = 'Continue to checkout' } = Astro.props;
 
 const catalog: Record<CheckoutProductId, { label: string; detail: string }> = {
   'main-product': {
@@ -52,7 +53,7 @@ const href = checkoutPathForProductId(product);
     <div class="space-y-4 px-5 py-5">
       <p class="text-sm font-semibold tabular-nums text-foreground">{price}</p>
       <Button as="a" href={href} variant="primary" size="lg" class="w-full rounded-xl" rel="sponsored noopener">
-        Continue to checkout
+        {continueLabel}
         <Icon name="arrowRight" size={17} />
       </Button>
     </div>

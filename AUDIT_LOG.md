@@ -10,6 +10,10 @@ Keyword source: the seven-page map already on the live pages (one primary each).
 - Affiliate bridges: `/go/main-product/`, `/go/cloud-dma/`, and `/go/hwid-spoofer/` send the browser straight to the Zadeyo URLs the user supplied. They stay out of the sitemap. The `/go/` hub is the product chooser, not a redirect. Those `/go/*` paths are the only allowed internal links that are not the final content URL. Source files keep the token `AFFILIATE_LINK_PLACEHOLDER`; the build injects the real URLs. Do not invent new affiliate URLs.
 - Real page copy the user supplied stays factual. Keyword fixes may add the missing primary phrase to a description or heading only when the audit requires it, without new claims.
 - Do not push or deploy.
+- A chrome label may appear twice in the header when both copies point at the same URL (desktop and mobile menus).
+- The logo link is the brand name, not a nav label, so it does not have to match the breadcrumb "Home".
+- Share buttons are exempt from the 2–7 word anchor cap. Their names include the page title so each destination stays unique.
+- The primary-keyword count inside `<main>` allows 3 hits (H1, opening, and one H2). More than that fails.
 
 ## Pass 0 (baseline)
 
@@ -26,3 +30,11 @@ Fixed the keyword map, put each primary phrase in its meta description, removed 
 Command: `npm run audit`. Exit 0. Evidence: `audit/pass-1.txt` ends with `seo-audit: OK — all checks passed`.
 
 Final verification (two more clean audits, then Lighthouse) is still ahead. Do not treat this pass as done.
+
+## Pass 2
+
+Added the anchor-inventory rules and a primary-keyword cap to `scripts/seo-audit.mjs`. Footer labels now match the header. Checkout buttons and the legal-page links use unique wording. Share buttons and mail links are exempt from the 2–7 word cap, as recorded in Decisions. The primary phrase may appear 3 times in the main text (H1, opening, and one H2).
+
+Command: `npm run audit`. Exit 0. Evidence: `audit/pass-2.txt` ends with `seo-audit: OK — all checks passed`.
+
+Lighthouse and two unchanged re-runs are still required.

@@ -41,4 +41,4 @@ The feature descriptions on this site follow the options named on Zadeyo's Rainb
 Image alt text suggestion:
 "Rainbow Six Siege product listing showing ESP and aimbot preview"
 
-For the listed product features and access options, [view the Rainbow Six Siege product on Zadeyo](AFFILIATE_LINK_PLACEHOLDER).
+For the listed product features and access options, [view the Siege product on Zadeyo](AFFILIATE_LINK_PLACEHOLDER).

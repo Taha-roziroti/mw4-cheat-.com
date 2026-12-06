@@ -8,7 +8,7 @@ slug: "/cloud-dma/"
 
 Cloud DMA software is listed by Zadeyo as the infrastructure layer for its cheat stack on one gaming PC. The product page describes an installer that provisions a Hyper-V-based virtual environment on that machine and completes activation through an encrypted service link.
 
-## Cloud DMA software details
+## Software details
 
 The supplier describes this as a single-PC setup. The installer provisions the Hyper-V environment on the same machine, with activation completed through the service link.
 

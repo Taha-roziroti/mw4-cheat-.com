@@ -69,6 +69,20 @@ const previewSrc = PAGE_PREVIEW[slug];
 const previewAlt = PAGE_PREVIEW_ALT[slug];
 const previewShot = previewSrc ? SHOWCASE_SHOTS.find((s) => s.src === previewSrc) : undefined;
 const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(slug) : undefined;
+const continueLabel =
+  slug === '/r6-esp/'
+    ? 'Continue from the ESP page'
+    : slug === '/r6-aimbot/'
+      ? 'Continue from the aimbot page'
+      : slug === '/r6-cheat-pricing/'
+        ? 'Continue from the price page'
+        : slug === '/r6-cheat-requirements/'
+          ? 'Continue from the requirements page'
+          : slug === '/cloud-dma/'
+            ? 'Continue with Cloud DMA'
+            : slug === '/hwid-spoofer/'
+              ? 'Continue with the spoofer'
+              : 'Continue to checkout';
 ---
 
 <BaseLayout
@@ -110,9 +124,10 @@ const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(sl
                 <CheckoutProductChooser
                   defaultProduct="main-product"
                   intro={checkoutChooserIntro}
+                  continueLabel={continueLabel}
                 />
               ) : (
-                <CheckoutDirectPanel product={checkoutProduct} />
+                <CheckoutDirectPanel product={checkoutProduct} continueLabel={continueLabel} />
               )}
             </div>
           </article>
@@ -121,9 +136,10 @@ const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(sl
               <CheckoutProductChooser
                 defaultProduct="main-product"
                 intro={checkoutChooserIntro}
+                continueLabel={continueLabel}
               />
             ) : (
-              <CheckoutDirectPanel product={checkoutProduct} />
+              <CheckoutDirectPanel product={checkoutProduct} continueLabel={continueLabel} />
             )}
           </div>
         </div>

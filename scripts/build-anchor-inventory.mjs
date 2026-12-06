@@ -45,39 +45,76 @@ function normalizeText(text) {
   return text.toLowerCase().replace(/\s+/g, ' ').trim();
 }
 
-function anchorText(inner, tag) {
-  const imgAlt = inner.match(/<img[^>]*alt\s*=\s*["']([^"']*)["']/i)?.[1];
-  const stripped = inner.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+function anchorText(inner) {
+  const visible = inner.replace(/<[^>]*class="[^"]*\bsr-only\b[^"]*"[^>]*>[\s\S]*?<\/[a-z0-9]+>/gi, ' ');
+  const imgAlt = visible.match(/<img[^>]*alt\s*=\s*["']([^"']*)["']/i)?.[1];
+  const stripped = visible.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
   if (!stripped && imgAlt) return imgAlt.trim();
   return stripped;
 }
 
-function regionForMatch(html, index) {
+function stillOpen(html, index, tag) {
   const before = html.slice(0, index);
-  const footerIdx = before.lastIndexOf('<footer');
-  const headerIdx = before.lastIndexOf('<header');
-  const mainIdx = before.lastIndexOf('<main');
-  const crumb = before.match(/<nav[^>]*aria-label=["'][^"']*breadcrumb/i);
-  if (crumb && footerIdx < index) return 'breadcrumb';
-  if (headerIdx >= 0 && headerIdx > mainIdx && index > headerIdx) return 'header';
-  if (footerIdx >= 0 && index > footerIdx) return 'footer';
-  if (mainIdx >= 0 && index > mainIdx) return 'body';
+  const open = before.lastIndexOf(`<${tag}`);
+  if (open < 0) return false;
+  const close = before.lastIndexOf(`</${tag}`);
+  return open > close;
+}
+
+function regionForMatch(html, index) {
+  if (stillOpen(html, index, 'header')) return 'header';
+  if (stillOpen(html, index, 'footer')) return 'footer';
+  const before = html.slice(0, index);
+  const navOpen = before.lastIndexOf('<nav');
+  const navClose = before.lastIndexOf('</nav');
+  if (navOpen > navClose) {
+    const navTag = html.slice(navOpen, html.indexOf('>', navOpen) + 1);
+    if (/breadcrumb/i.test(navTag)) return 'breadcrumb';
+    if (/\btoc\b|table of contents/i.test(navTag)) return 'toc';
+  }
   return 'body';
+}
+
+function tagEnd(html, start) {
+  let quote = '';
+  for (let i = start; i < html.length; i += 1) {
+    const char = html[i];
+    if (quote) {
+      if (char === quote) quote = '';
+      continue;
+    }
+    if (char === '"' || char === "'") quote = char;
+    else if (char === '>') return i;
+  }
+  return -1;
 }
 
 function collect(html, route) {
   const items = [];
-  const re = /<a\b[^>]*href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
-  let m;
-  while ((m = re.exec(html)) !== null) {
-    const href = m[1];
+  let cursor = 0;
+  while (cursor < html.length) {
+    const start = html.toLowerCase().indexOf('<a', cursor);
+    if (start < 0) break;
+    const next = html[start + 2] ?? '';
+    if (!/[\s>/]/.test(next)) {
+      cursor = start + 2;
+      continue;
+    }
+    const openEnd = tagEnd(html, start);
+    if (openEnd < 0) break;
+    const close = html.toLowerCase().indexOf('</a>', openEnd);
+    if (close < 0) break;
+    const open = html.slice(start, openEnd + 1);
+    const inner = html.slice(openEnd + 1, close);
+    const href = open.match(/href\s*=\s*["']([^"']+)["']/i)?.[1] ?? '';
+    cursor = close + 4;
     if (!href || href === '#' || href.startsWith('javascript:')) continue;
-    const text = anchorText(m[2]);
+    const text = anchorText(inner);
     if (!text) continue;
-  const rel = m[0].match(/rel\s*=\s*["']([^"']+)["']/i)?.[1] ?? '';
+    const rel = open.match(/rel\s*=\s*["']([^"']+)["']/i)?.[1] ?? '';
     items.push({
       page: route,
-      region: regionForMatch(html, m.index),
+      region: regionForMatch(html, start),
       text,
       normalized: normalizeText(text),
       href,

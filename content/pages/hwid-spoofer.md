@@ -8,7 +8,7 @@ slug: "/hwid-spoofer/"
 
 The R6 HWID spoofer information comes from Zadeyo's HWID spoofer product page. Rainbow Six Siege appears by name in the product's BattlEye support section.
 
-## R6 HWID spoofer support listing
+## BattlEye support listing
 
 The supplier's feature section identifies a Hardware Spoofer with a cleaner included.
 

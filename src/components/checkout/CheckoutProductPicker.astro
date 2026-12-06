@@ -10,9 +10,10 @@ export type CheckoutProductId = 'main-product' | 'cloud-dma' | 'hwid-spoofer';
 interface Props {
   defaultProduct?: CheckoutProductId;
   class?: string;
+  continueLabel?: string;
 }
 
-const { defaultProduct = 'main-product', class: className } = Astro.props;
+const { defaultProduct = 'main-product', class: className, continueLabel = 'Continue to checkout' } = Astro.props;
 
 const products: {
   id: CheckoutProductId;
@@ -97,7 +98,7 @@ const initial = products.find((p) => p.id === defaultProduct) ?? products[0]!;
         rel="sponsored noopener"
         data-checkout-product-continue
       >
-        Continue to checkout
+        {continueLabel}
         <Icon name="arrowRight" size={17} />
       </Button>
     </div>

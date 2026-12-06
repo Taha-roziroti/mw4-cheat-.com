@@ -10,9 +10,18 @@ interface Props {
   description: string;
   breadcrumbLabel: string;
   sections: { heading: string; paragraphs: string[] }[];
+  supportLabel?: string;
+  homeLabel?: string;
 }
 
-const { title, description, breadcrumbLabel, sections } = Astro.props;
+const {
+  title,
+  description,
+  breadcrumbLabel,
+  sections,
+  supportLabel = 'Contact support',
+  homeLabel = 'Back to home',
+} = Astro.props;
 ---
 
 <article class="legal-page-shell content-markdown border-b border-border bg-muted/20 py-10 md:py-14">
@@ -43,10 +52,10 @@ const { title, description, breadcrumbLabel, sections } = Astro.props;
 
     <div class="mt-12 flex flex-wrap justify-center gap-3 border-t border-border pt-8">
       <Button as="a" href={ROUTES.support} variant="primary" size="sm">
-        Contact support
+        {supportLabel}
         <Icon name="mail" size={16} />
       </Button>
-      <Button as="a" href={ROUTES.home} variant="outline" size="sm">Back to home</Button>
+      <Button as="a" href={ROUTES.home} variant="outline" size="sm">{homeLabel}</Button>
     </div>
   </div>
 </article>

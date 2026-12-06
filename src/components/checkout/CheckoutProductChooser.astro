@@ -4,9 +4,10 @@ import CheckoutProductPicker, { type CheckoutProductId } from './CheckoutProduct
 interface Props {
   defaultProduct?: CheckoutProductId;
   intro?: string;
+  continueLabel?: string;
 }
 
-const { defaultProduct, intro } = Astro.props;
+const { defaultProduct, intro, continueLabel } = Astro.props;
 ---
 
 <div class="mx-auto max-w-lg">
@@ -17,5 +18,5 @@ const { defaultProduct, intro } = Astro.props;
       </p>
     ) : null
   }
-  <CheckoutProductPicker defaultProduct={defaultProduct} class="lg:static lg:top-auto" />
+  <CheckoutProductPicker defaultProduct={defaultProduct} continueLabel={continueLabel} class="lg:static lg:top-auto" />
 </div>

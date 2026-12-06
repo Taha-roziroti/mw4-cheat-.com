@@ -386,6 +386,80 @@ function auditBodyDestinations() {
   }
 }
 
+const SHARE_HOSTS = ['twitter.com', 'facebook.com', 't.me', 'reddit.com', 'wa.me', 'api.whatsapp.com', 'x.com'];
+
+function isShareHref(href) {
+  return SHARE_HOSTS.some((host) => href.includes(host));
+}
+
+function wordCount(text) {
+  return text.split(/\s+/).filter(Boolean).length;
+}
+
+function auditAnchorRules() {
+  const file = path.join(projectRoot, 'audit', 'anchor-inventory.json');
+  if (!fs.existsSync(file)) {
+    fail('links', 'anchor inventory missing');
+    return;
+  }
+  const anchors = JSON.parse(fs.readFileSync(file, 'utf8')).anchors ?? [];
+  const generic = new Set([
+    'click here', 'here', 'read more', 'learn more', 'more', 'view', 'see more',
+    'details', 'continue', 'this page', 'link',
+  ]);
+  const bodySeen = new Map();
+  for (const anchor of anchors) {
+    if (anchor.region !== 'body' || isShareHref(anchor.href)) continue;
+    if (anchor.href.startsWith('mailto:') || anchor.href.startsWith('tel:')) continue;
+    const words = wordCount(anchor.normalized);
+    if (words < 2 || words > 7 || generic.has(anchor.normalized)) {
+      fail('links', `${anchor.page}: body anchor length/generic "${anchor.text}"`);
+    }
+    const prior = bodySeen.get(anchor.normalized);
+    if (prior && !(prior.page === anchor.page && prior.href === anchor.href)) {
+      fail('links', `duplicate body anchor "${anchor.text}" on ${prior.page} and ${anchor.page}`);
+    } else if (!prior) {
+      bodySeen.set(anchor.normalized, { page: anchor.page, href: anchor.href });
+    }
+  }
+
+  const chrome = anchors.filter((a) => a.region !== 'body' && a.normalized !== '[site name]');
+  const byHref = new Map();
+  for (const anchor of chrome) {
+    if (anchor.href.startsWith('http') || anchor.href.startsWith('mailto:')) continue;
+    if (!byHref.has(anchor.href)) byHref.set(anchor.href, new Set());
+    byHref.get(anchor.href).add(anchor.normalized);
+  }
+  for (const [href, labels] of byHref) {
+    if (labels.size > 1) {
+      fail('links', `chrome label mismatch for ${href}: ${[...labels].join(' / ')}`);
+    }
+  }
+}
+
+function auditKeywordLimits() {
+  const file = path.join(projectRoot, 'keywords.json');
+  if (!fs.existsSync(file)) return;
+  const pages = JSON.parse(fs.readFileSync(file, 'utf8')).pages ?? [];
+  for (const page of pages) {
+    const htmlFile =
+      page.path === '/'
+        ? path.join(dist, 'index.html')
+        : path.join(dist, page.path.slice(1), 'index.html');
+    if (!fs.existsSync(htmlFile)) continue;
+    const html = fs.readFileSync(htmlFile, 'utf8');
+    const main = (html.match(/<main[\s\S]*?<\/main>/i)?.[0] ?? html).replace(/<[^>]+>/g, ' ');
+    const words = wordCount(main);
+    const text = main.toLowerCase();
+    const primary = String(page.primary_keyword).toLowerCase();
+    const hits = text.split(primary).length - 1;
+    const cap = Math.max(3, Math.floor(words / 150));
+    if (hits > cap) {
+      fail('keywords', `${page.path}: primary "${page.primary_keyword}" appears ${hits} times (cap ${cap})`);
+    }
+  }
+}
+
 function main() {
   if (!process.env.SKIP_BUILD) {
     console.log('seo-audit: running npm run build…');
@@ -425,7 +499,9 @@ function main() {
 
   auditSitemap();
   auditKeywords();
+  auditKeywordLimits();
   auditBodyDestinations();
+  auditAnchorRules();
   runCspell();
 
   const total = Object.values(BY_CATEGORY).reduce((n, arr) => n + arr.length, 0);

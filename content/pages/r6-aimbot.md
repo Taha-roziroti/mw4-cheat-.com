@@ -33,13 +33,13 @@ The hitbox selection menu names:
 
 These are the four selections published in the supplier's feature list. The product description also identifies separate recoil layers as part of the Siege product.
 
-## R6 aimbot settings and the product listing
+## Aimbot settings and the product listing
 
-The R6 aimbot settings are part of the main Rainbow Six Siege product. The supplier lists the aimbot alongside player ESP and the other product options.
+These aimbot settings are part of the main Rainbow Six Siege product. The supplier lists the aimbot alongside player ESP and the other product options.
 
 The [player and gadget ESP settings](/r6-esp/) have a separate feature page. You can also read [the Siege product listing](/) for the overall feature description and see [the current pricing page](/r6-cheat-pricing/) for the published access durations.
 
 Image alt text suggestion:
 "Rainbow Six Siege aimbot feature preview"
 
-For the listed aimbot features, [view the Rainbow Six Siege product on Zadeyo](AFFILIATE_LINK_PLACEHOLDER).
+For the listed aimbot features, [open the listed aimbot product on Zadeyo](AFFILIATE_LINK_PLACEHOLDER).

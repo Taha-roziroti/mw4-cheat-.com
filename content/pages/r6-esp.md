@@ -52,4 +52,4 @@ For the published PC setup details, see [the PC requirements page](/r6-cheat-req
 Image alt text suggestion:
 "Rainbow Six Siege ESP feature preview"
 
-For the published ESP options, [view the Rainbow Six Siege product on Zadeyo](AFFILIATE_LINK_PLACEHOLDER).
+For the published ESP options, [open the listed ESP product on Zadeyo](AFFILIATE_LINK_PLACEHOLDER).
