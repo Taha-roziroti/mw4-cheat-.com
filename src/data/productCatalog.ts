@@ -9,16 +9,16 @@ export const FEATURE_TOOL_DISCLAIMER =
 
 export const CLOUD_DMA_ADDITIONAL_SERVICES = [
   {
-    name: 'GREENWARD',
-    summary: 'Separately purchased component named in the Cloud DMA listing.',
+    name: '[Add-on name]',
+    summary: '[Add-on paragraph]',
   },
   {
-    name: 'Static Server',
-    summary: 'Separately purchased component. Not the same product as AWS.',
+    name: '[Add-on name two]',
+    summary: '[Add-on paragraph two]',
   },
   {
-    name: 'AWS',
-    summary: 'Separately purchased component. Not the same product as Static Server.',
+    name: '[Add-on name three]',
+    summary: '[Add-on paragraph three]',
   },
 ] as const;
 
@@ -27,21 +27,21 @@ export const CLOUD_DMA_CHECKOUT = checkoutPath('cloudDma');
 export const HWID_SPOOFER_CHECKOUT = checkoutPath('hwidSpoofer');
 
 export const mainProductOffers = [
-  { name: '30 days', priceUsd: 35, url: MAIN_PRODUCT_CHECKOUT },
+  { name: '31 days', priceUsd: 35, url: MAIN_PRODUCT_CHECKOUT },
   { name: 'Lifetime', priceUsd: 150, url: MAIN_PRODUCT_CHECKOUT },
 ] as const;
 
 export const mainProductOfferSet = mainProductOffers;
 
 export const cloudDmaOffer = {
-  name: 'Cloud DMA',
+  name: 'Lifetime',
   priceUsd: 50,
   url: CLOUD_DMA_CHECKOUT,
 } as const;
 
 export const hwidSpooferOffer = {
-  name: 'HWID Spoofer',
-  priceUsd: 150,
+  name: '31 days',
+  priceUsd: 50,
   url: HWID_SPOOFER_CHECKOUT,
 } as const;
 

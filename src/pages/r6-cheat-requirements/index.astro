@@ -1,0 +1,26 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description =
+  'Check the R6 cheat setup requirements, including listed Windows, security, virtualization, and memory needs for Siege and Cloud DMA.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'R6 Cheat Setup Requirements',
+    description,
+    url: '/r6-cheat-requirements/',
+    datePublished: '2026-12-06',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/r6-cheat-requirements/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Requirements', path: '/r6-cheat-requirements/' },
+  ]}
+  extraJsonLd={extraJsonLd}
+/>

@@ -1,100 +1,123 @@
-/** Product stills for the hero carousel, feature cards, and money-page previews. */
+/** Product stills for the hero carousel, feature cards, and page previews. */
 
 export const SHOWCASE_BASE = '/images';
 
 export interface ShowcaseShot {
   src: string;
   alt: string;
+  width: number;
+  height: number;
   caption?: string;
   captionDesc?: string;
 }
 
-function shot(file: string, alt: string, caption: string): ShowcaseShot {
-  return {
-    src: `/images/showcase/${file}`,
-    alt,
-    caption,
-    captionDesc: alt,
-  };
+const PLACEHOLDER_SRC = '/images/showcase/placeholder-16x9.webp';
+
+function shot(
+  src: string,
+  alt: string,
+  caption: string,
+  captionDesc: string,
+  width: number,
+  height: number,
+): ShowcaseShot {
+  return { src, alt, width, height, caption, captionDesc };
 }
 
-/**
- * Placement follows the Step 1 inventory (each still used for its role):
- * hero overview → ESP/aimbot/Cloud DMA; money pages get the matching UI/gameplay still.
- */
 export const SHOWCASE_SHOTS: ShowcaseShot[] = [
-  // 0–2: homepage hero carousel
   shot(
-    'esp-fov-stone-base.webp',
-    'Rust ESP over a stone base with blue player boxes, white skeletons, and a circular FOV indicator.',
-    'Player ESP',
+    '/images/showcase/dining-hall-player-skeletons.webp',
+    'Rainbow Six Siege cheat interface showing red player skeleton boxes on 1F Dining Hall',
+    '1F Dining Hall',
+    'Red skeleton boxes on operators',
+    1024,
+    576,
   ),
   shot(
-    'aimbot-menu-sunset.webp',
-    'Rust aimbot settings menu at sunset showing FOV, smoothing, aim bone, and key options.',
-    'Aimbot',
+    '/images/showcase/aiming-lane-player-skeletons.webp',
+    'Rainbow Six Siege cheat interface showing green player skeleton boxes on the Aiming Lane',
+    'Aiming Lane',
+    'Green skeleton boxes on two operators',
+    1024,
+    576,
   ),
   shot(
-    'cloud-dma-dashboard.webp',
-    'Cloud DMA for Rust dashboard with ESP, Aimbot, and Misc feature cards over a forest base.',
-    'Cloud DMA',
-  ),
-  // 3: homepage feature / aim overlay
-  shot(
-    'watery-aim-overlay.webp',
-    'First-person Rust view through water with distance and target overlay markers.',
-    'Aim overlay',
-  ),
-  // 4–6: ESP page stills
-  shot(
-    'esp-courtyard.webp',
-    'Rust player ESP in a courtyard with red silhouettes and distance labels on nearby players.',
-    'Player ESP',
+    '/images/showcase/gallery-corridor-player-skeletons.webp',
+    'Rainbow Six Siege cheat interface showing green player skeletons in a gallery corridor',
+    'Gallery corridor',
+    'Green skeletons, names, and distances',
+    1024,
+    576,
   ),
   shot(
-    'esp-loot-bushland.webp',
-    'Rust loot and world ESP labels on wood, rock, and spear through bushland under a purple sky.',
-    'World ESP',
+    '/images/showcase/player-esp-menu.webp',
+    'Rainbow Six Siege cheat interface showing Player ESP, box, skeleton, gadget, and radar controls',
+    'Visuals menu',
+    'Player ESP and gadget toggles',
+    1024,
+    646,
   ),
   shot(
-    'esp-pier-skeletons.webp',
-    'Rust player ESP on a pier with blue boxes and skeleton overlays, including a labeled player.',
-    'Player ESP',
+    '/images/showcase/scope-side-entrance-box.webp',
+    'R6 ESP screenshot showing a purple box and red skeleton on an operator seen through a scope',
+    'Side entrance',
+    'Purple box and red skeleton through a scope',
+    1024,
+    576,
   ),
-  // 7: aimbot FOV / sight
   shot(
-    'aim-sight-circle.webp',
-    'Rust view through a holographic sight with a green skeleton ESP and red aim circle.',
-    'Aimbot FOV',
+    '/images/showcase/front-yard-player-boxes.webp',
+    'R6 ESP screenshot showing several red skeleton boxes on operators beyond a dark wall',
+    'Front yard',
+    'Red skeleton boxes beyond a wall',
+    1024,
+    576,
   ),
-  // 8: weapon / no-recoil page (closest weapon UI provided)
   shot(
-    'skin-changer-weapons.webp',
-    'Rust Skin Changer weapons tab showing AK skin options and a weapon preview panel.',
-    'Weapons',
+    '/images/showcase/operator-lineup-skeletons.webp',
+    'R6 ESP screenshot showing green skeletons and head circles on five operators in a lineup',
+    'Operator lineup',
+    'Green skeletons on Fuze, Thermite, Ash, Solid Snake, and Finka',
+    1024,
+    576,
   ),
-  // 9: HWID
   shot(
-    'hwid-spoofer-overlay.webp',
-    'Rust HWID Spoofer window overlaid on sunset gameplay with hardware spoof controls visible.',
-    'HWID Spoofer',
+    '/images/showcase/aimbot-settings-menu.webp',
+    'Rainbow Six Siege aimbot settings showing Enable Aimbot, smoothness 54, FOV 8 degrees, and Head selected',
+    'Aimbot menu',
+    'FOV, smoothness, and Head hitbox',
+    1024,
+    646,
   ),
-  // 10: review
   shot(
-    'esp-night-labels.webp',
-    'Nighttime Rust ESP with a yellow skeleton box and item labels over a dark compound.',
-    'ESP review',
+    '/images/showcase/media-center-player-skeletons.webp',
+    'R6 ESP screenshot showing green skeleton boxes and distance labels in a media-center round',
+    'Media center',
+    'Green skeleton boxes and distances',
+    811,
+    565,
+  ),
+  shot(PLACEHOLDER_SRC, 'Gray frame', 'Gray frame', 'Gray frame', 1920, 1080),
+  shot(
+    '/images/showcase/cloud-dma-status-panel.webp',
+    'Cloud DMA status panel showing Cloud DMA and AWS marked connected beside misc key and toggle rows',
+    'Cloud status',
+    'Cloud DMA and AWS marked connected',
+    1024,
+    646,
   ),
 ];
 
 export const HERO_SHOWCASE_SLIDES = SHOWCASE_SHOTS.slice(0, 3).map((s) => ({
   src: s.src,
   alt: s.alt,
-  caption: s.caption ?? 'Product',
+  caption: s.caption ?? 'Image',
   captionDesc: s.captionDesc ?? s.alt,
+  width: s.width,
+  height: s.height,
 }));
 
 export const PRIMARY_SHOWCASE_IMAGE = SHOWCASE_SHOTS[0]!.src;
 
-export const HERO_SECTION_BACKGROUND = '/images/hero/rust-campfire-night.webp';
-export const HERO_SECTION_LCP_PRELOAD = '/images/hero/rust-campfire-night-1920.webp';
+export const HERO_SECTION_BACKGROUND = '/images/hero/placeholder-16x9.webp';
+export const HERO_SECTION_LCP_PRELOAD = '/images/hero/placeholder-16x9-1920.webp';

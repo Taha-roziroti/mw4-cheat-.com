@@ -2,19 +2,18 @@
  * Canonical site host — imported by Astro, src/data/site.ts, and Node build scripts.
  */
 
-export const SITE_HOST = 'rust-cheats.org';
+export const SITE_HOST = 'example.com';
 export const SITE_URL = `https://${SITE_HOST}`;
 
 /** Indexable commercial and feature URLs (verify-seo audits these). */
 export const INDEXABLE_MONEY_ROUTES = [
   '/',
-  '/rust-esp-cheats/',
-  '/rust-aimbot/',
-  '/rust-no-recoil/',
-  '/rust-cheat-price/',
-  '/cloud-dma-for-rust/',
-  '/rust-hwid-spoofer/',
-  '/rust-cheats-review/',
+  '/r6-esp/',
+  '/r6-aimbot/',
+  '/r6-cheat-pricing/',
+  '/cloud-dma/',
+  '/hwid-spoofer/',
+  '/r6-cheat-requirements/',
 ];
 
 /** Google sitemap image namespace entries. */
@@ -23,55 +22,30 @@ export function buildSitemapImages(siteUrl = SITE_URL) {
   return {
     '/': [
       image(
-        '/images/hero/rust-campfire-night.webp',
-        'Shirtless Rust character in burlap pants standing beside a campfire in a dark forest at night, with the Rust logo in the corner.',
-      ),
-      image(
-        '/images/showcase/esp-fov-stone-base.webp',
-        'Rust ESP over a stone base with blue player boxes, white skeletons, and a circular FOV indicator.',
+        '/images/showcase/dining-hall-player-skeletons.webp',
+        'Rainbow Six Siege cheat interface showing red player skeleton boxes on 1F Dining Hall',
       ),
     ],
-    '/rust-esp-cheats/': [
+    '/r6-esp/': [
       image(
-        '/images/showcase/esp-courtyard.webp',
-        'Rust player ESP in a courtyard with red silhouettes and distance labels on nearby players.',
+        '/images/showcase/scope-side-entrance-box.webp',
+        'R6 ESP screenshot showing a purple box and red skeleton on an operator seen through a scope',
       ),
     ],
-    '/rust-aimbot/': [
+    '/r6-aimbot/': [
       image(
-        '/images/showcase/aim-sight-circle.webp',
-        'Rust view through a holographic sight with a green skeleton ESP and red aim circle.',
+        '/images/showcase/aimbot-settings-menu.webp',
+        'Rainbow Six Siege aimbot settings showing Enable Aimbot, smoothness 54, FOV 8 degrees, and Head selected',
       ),
     ],
-    '/rust-no-recoil/': [
+    '/r6-cheat-pricing/': [image('/images/showcase/placeholder-16x9.webp', 'Image placeholder')],
+    '/cloud-dma/': [
       image(
-        '/images/showcase/skin-changer-weapons.webp',
-        'Rust Skin Changer weapons tab showing AK skin options and a weapon preview panel.',
+        '/images/showcase/cloud-dma-status-panel.webp',
+        'Cloud DMA status panel showing Cloud DMA and AWS marked connected beside misc key and toggle rows',
       ),
     ],
-    '/rust-cheat-price/': [
-      image(
-        '/images/hero/rust-campfire-night.webp',
-        'Shirtless Rust character in burlap pants standing beside a campfire in a dark forest at night, with the Rust logo in the corner.',
-      ),
-    ],
-    '/cloud-dma-for-rust/': [
-      image(
-        '/images/showcase/cloud-dma-dashboard.webp',
-        'Cloud DMA for Rust dashboard with ESP, Aimbot, and Misc feature cards over a forest base.',
-      ),
-    ],
-    '/rust-hwid-spoofer/': [
-      image(
-        '/images/showcase/hwid-spoofer-overlay.webp',
-        'Rust HWID Spoofer window overlaid on sunset gameplay with hardware spoof controls visible.',
-      ),
-    ],
-    '/rust-cheats-review/': [
-      image(
-        '/images/showcase/esp-night-labels.webp',
-        'Nighttime Rust ESP with a yellow skeleton box and item labels over a dark compound.',
-      ),
-    ],
+    '/hwid-spoofer/': [image('/images/showcase/placeholder-16x9.webp', 'Image placeholder')],
+    '/r6-cheat-requirements/': [image('/images/showcase/placeholder-16x9.webp', 'Image placeholder')],
   };
 }

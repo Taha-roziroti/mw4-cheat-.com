@@ -10,13 +10,12 @@ function affiliateHrefForContentSlug(slug) {
 
 const FILE_SLUG = [
   ['index.md', '/'],
-  ['rust-aimbot.md', '/rust-aimbot/'],
-  ['rust-esp-cheats.md', '/rust-esp-cheats/'],
-  ['rust-no-recoil.md', '/rust-no-recoil/'],
-  ['rust-cheat-price.md', '/rust-cheat-price/'],
-  ['cloud-dma-for-rust.md', '/cloud-dma-for-rust/'],
-  ['rust-hwid-spoofer.md', '/rust-hwid-spoofer/'],
-  ['rust-cheats-review.md', '/rust-cheats-review/'],
+  ['r6-aimbot.md', '/r6-aimbot/'],
+  ['r6-esp.md', '/r6-esp/'],
+  ['r6-cheat-pricing.md', '/r6-cheat-pricing/'],
+  ['r6-cheat-requirements.md', '/r6-cheat-requirements/'],
+  ['cloud-dma.md', '/cloud-dma/'],
+  ['hwid-spoofer.md', '/hwid-spoofer/'],
 ];
 
 function slugFromFile(file) {

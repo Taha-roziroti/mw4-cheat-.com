@@ -1,64 +1,57 @@
 {
-  "website": "rust-cheats.org",
+  "website": "example.com",
   "language": "en-US",
   "market": "United States",
-  "seo_strategy": "One primary phrase per indexable page, taken from the supplied page copy.",
+  "seo_strategy": "One primary keyword per page. Secondaries are phrases already used on that page.",
   "pages": [
     {
       "path": "/",
       "page_type": "Homepage",
-      "primary_keyword": "rust cheats",
-      "secondary_keywords": ["buy rust cheats", "rust cheat software"],
-      "intent": "transactional"
-    },
-    {
-      "path": "/rust-esp-cheats/",
-      "page_type": "Feature spoke",
-      "primary_keyword": "rust esp cheats",
-      "secondary_keywords": ["rust player esp", "rust wallhack"],
+      "primary_keyword": "Rainbow Six Siege cheats",
+      "secondary_keywords": ["player ESP", "aimbot", "Cloud DMA"],
       "intent": "commercial"
     },
     {
-      "path": "/rust-aimbot/",
+      "path": "/r6-esp/",
       "page_type": "Feature spoke",
-      "primary_keyword": "rust aimbot",
-      "secondary_keywords": ["rust aimbot cheat", "rust aimbot FOV"],
+      "primary_keyword": "R6 ESP cheat",
+      "secondary_keywords": ["player ESP", "gadget ESP"],
       "intent": "commercial"
     },
     {
-      "path": "/rust-no-recoil/",
+      "path": "/r6-aimbot/",
       "page_type": "Feature spoke",
-      "primary_keyword": "rust no recoil cheat",
-      "secondary_keywords": ["rust recoil control", "rust no recoil"],
+      "primary_keyword": "R6 aimbot",
+      "secondary_keywords": ["hitbox", "FOV"],
       "intent": "commercial"
     },
     {
-      "path": "/rust-cheat-price/",
+      "path": "/r6-cheat-pricing/",
       "page_type": "Pricing",
-      "primary_keyword": "rust cheat price",
-      "secondary_keywords": ["rust cheats price", "how much do rust cheats cost"],
+      "primary_keyword": "Rainbow Six Siege cheat price",
+      "secondary_keywords": ["HWID spoofer", "Cloud DMA"],
       "intent": "transactional"
     },
     {
-      "path": "/cloud-dma-for-rust/",
+      "path": "/cloud-dma/",
       "page_type": "Setup",
-      "primary_keyword": "cloud dma for rust",
-      "secondary_keywords": ["rust cloud dma", "cloud dma requirements for rust", "rust cheat system requirements", "rust cheats windows 11"],
+      "primary_keyword": "Cloud DMA software",
+      "secondary_keywords": ["Hyper-V", "single-PC"],
       "intent": "commercial"
     },
     {
-      "path": "/rust-hwid-spoofer/",
+      "path": "/hwid-spoofer/",
       "page_type": "Utility",
-      "primary_keyword": "rust hwid spoofer",
-      "secondary_keywords": ["rust EAC spoofer", "rust hardware spoofer"],
+      "primary_keyword": "R6 HWID spoofer",
+      "secondary_keywords": ["BattlEye", "Hardware Spoofer"],
       "intent": "commercial"
     },
     {
-      "path": "/rust-cheats-review/",
-      "page_type": "Review",
-      "primary_keyword": "rust cheats review",
-      "secondary_keywords": ["best rust cheats", "rust cheat comparison", "rust cheat providers"],
-      "intent": "commercial"
+      "path": "/r6-cheat-requirements/",
+      "page_type": "Guide",
+      "primary_keyword": "R6 cheat setup requirements",
+      "secondary_keywords": ["Windows 11", "Hyper-V"],
+      "intent": "informational"
     }
   ]
 }

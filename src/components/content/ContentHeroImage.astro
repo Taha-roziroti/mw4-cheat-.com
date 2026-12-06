@@ -9,14 +9,19 @@ import {
 interface Props {
   src: string;
   alt: string;
+  width?: number;
+  height?: number;
   priority?: boolean;
   class?: string;
 }
 
-const { src, alt, priority = false, class: className = '' } = Astro.props;
+const { src, alt, width, height, priority = false, class: className = '' } = Astro.props;
 const isRaster = /\.(png|jpe?g|webp)$/i.test(src);
-const srcSet = isRaster ? responsiveSrcSet(src, HERO_IMAGE_WIDTHS) : undefined;
-const imgSrc = isRaster ? defaultWebpSrc(src, HERO_IMAGE_WIDTHS) : src;
+const useMaster = isRaster && !src.includes('placeholder');
+const srcSet = isRaster && !useMaster ? responsiveSrcSet(src, HERO_IMAGE_WIDTHS) : undefined;
+const imgSrc = useMaster || !isRaster ? src : defaultWebpSrc(src, HERO_IMAGE_WIDTHS);
+const imgWidth = width ?? (useMaster ? 1024 : 960);
+const imgHeight = height ?? (useMaster ? 576 : 540);
 ---
 
 <figure class={`overflow-hidden rounded-2xl border border-border bg-muted/20 ${className}`}>
@@ -25,8 +30,8 @@ const imgSrc = isRaster ? defaultWebpSrc(src, HERO_IMAGE_WIDTHS) : src;
     srcset={srcSet}
     sizes={isRaster ? HERO_IMAGE_SIZES : undefined}
     alt={alt}
-    width={960}
-    height={540}
+    width={imgWidth}
+    height={imgHeight}
     loading={priority ? 'eager' : 'lazy'}
     decoding={priority ? 'sync' : 'async'}
     fetchpriority={priority ? 'high' : 'auto'}

@@ -1,67 +1,44 @@
 ---
-title: "Rust Cheats for PC | ESP, Aimbot & Features"
-seo_title: "Rust Cheats for PC | ESP, Aimbot & Features"
-description: "Explore rust cheats for PC with ESP, aimbot, weapon options, configuration controls, and available access plans."
+title: "Rainbow Six Siege Cheats for PC | R6 Features"
+description: "Review Zadeyo's Rainbow Six Siege cheats for PC, including listed player ESP, gadget ESP, aimbot, and access plans."
 slug: "/"
 ---
 
-# Rust Cheats for PC: Features and Pricing
+# Rainbow Six Siege Cheats for PC
 
-Rust cheats from Zadeyo are grouped into visual ESP, weapon options, aimbot, miscellaneous features and configuration controls. This page covers the main product categories, with separate pages for the individual feature sets.
+Rainbow Six Siege cheats from Zadeyo are listed with player ESP and aimbot features. The Siege product page shows two access periods: 31 days for $35 or lifetime access for $150. This page covers the features and plans published on the supplier's product listing.
 
-## What the Rust product includes
+## Rainbow Six Siege cheats: listed features
 
-The Rust product listing has several feature sections. Visual ESP covers the information and world elements listed in the product's visual settings. Weapon Options contains its weapon-related controls. Aimbot has a separate group of settings, while Misc Options and Config Options hold the remaining listed functions.
+The product listing separates its features into aimbot options, ESP options, gadget ESP and miscellaneous controls. Its short product description also identifies player ESP, aimbot and separate recoil layers.
 
-The product is presented as a Rust-specific feature set. Its product page also includes gameplay images and a video showcase featuring the listed ESP and aimbot functionality.
+The player and gadget ESP options have their own settings. The aimbot section has a separate set of controls for FOV, smoothness and hitbox selection. The dedicated feature pages on this site cover those menus individually.
 
-## Visual ESP is a separate feature category
+The supplier listing marks Cloud DMA as required for full functionality. Its product description and requirements are covered on the Cloud DMA page.
 
-The visual ESP section has its own set of controls for players and other elements in Rust. It includes different ESP styles, color settings and distance controls.
+## R6 cheats and the listed product options
 
-The dedicated [Rust ESP feature list](/rust-esp-cheats/) breaks down the player, animal, resource, collectable, trap and vehicle settings. It also covers the individual options for stashes, tool cupboards and dropped items.
+The ESP section names player information and visual settings, while the gadget section identifies attacker and defender equipment. You can read the individual options on the [player and gadget ESP options](/r6-esp/) page.
 
-## Aimbot and weapon settings
+The aimbot section lists adjustable FOV, smoothness and hitbox controls. The [the aimbot settings page](/r6-aimbot/) covers those options separately.
 
-The product has separate Aimbot Options and Weapon Options sections. Keeping those categories separate makes it easier to find the particular setting you're looking for in the product listing.
+## Access periods for Rainbow Six Siege
 
-The aimbot has its own dedicated page covering the listed FOV, smoothing, aim-bone and activation-key settings. See [available Rust aimbot controls](/rust-aimbot/) for that breakdown.
+The supplier lists two durations for its Siege product.
 
-Weapon Options is another distinct part of the Rust feature list. Its settings are covered on the dedicated weapon page, including the entries for recoil, sway, spread, melee and other weapon functions.
+**31-day access:** $35
 
-## Miscellaneous options
+**Lifetime access:** $150
 
-The product listing also groups several additional controls under Misc Options.
+These are the prices displayed on the product listing. The separate [published access prices](/r6-cheat-pricing/) page covers the Siege product and the related products listed by Zadeyo.
 
-That section includes:
+The product requirements include Windows 10 and Windows 11 support. The listing also specifies HVCI, Core Isolation, TPM and Secure Boot settings.
 
-- AdminFlag and Stash Exploit.
-- Bright Night and Fullbright.
-- Spiderman and Infinite Jump.
-- Low Gravity and Climb Assist.
-- Climb Assist #2 and No Fall Damage.
-- Zoom and FOV Changer.
-- Flyhack and Self Kill.
+## Product details
 
-Some of these entries have their own key settings, including Climb Assist, Zoom and Flyhack. The listing also includes an FOV Value Slider.
+The feature descriptions on this site follow the options named on Zadeyo's Rainbow Six Siege product page. The ESP, aimbot and access-plan sections each have their own page so you can read the relevant details without searching through one long product description.
 
-These are listed as part of the Rust product's miscellaneous feature category.
+Image alt text suggestion:
+"Rainbow Six Siege product listing showing ESP and aimbot preview"
 
-## Rust product access
-
-The Rust product has Monthly and Lifetime access options. The current pricing information is covered on the dedicated pricing page, along with the listed Cloud DMA and HWID spoofer plans.
-
-The Rust plan page also identifies a monthly access price and a lifetime access price. The monthly duration is marked for confirmation because the product listing uses two different day counts.
-
-See [monthly and lifetime Rust access](/rust-cheat-price/) for the pricing details.
-
-## Product information and related pages
-
-The Rust product is divided into feature categories rather than one long list of unrelated settings. You can read the individual pages for the visual ESP controls, aimbot options and weapon settings.
-
-The supporting pages cover the Rust-compatible HWID spoofer and the Cloud DMA setup. The review page covers the product's configuration options, update information and support details.
-
-Explore the Rust product and its listed features here:
-
-[View the Rust product and access options](AFFILIATE_LINK_PLACEHOLDER).
-
+For the listed product features and access options, [view the Rainbow Six Siege product on Zadeyo](AFFILIATE_LINK_PLACEHOLDER).

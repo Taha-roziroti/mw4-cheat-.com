@@ -1,0 +1,26 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description =
+  "Compare the Rainbow Six Siege cheat price with Zadeyo's listed HWID spoofer and Cloud DMA prices, including separate purchases.";
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'Rainbow Six Siege Cheat Price and Plans',
+    description,
+    url: '/r6-cheat-pricing/',
+    datePublished: '2026-12-06',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/r6-cheat-pricing/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Pricing', path: '/r6-cheat-pricing/' },
+  ]}
+  extraJsonLd={extraJsonLd}
+/>

@@ -157,7 +157,20 @@ function startMotion() {
   });
 
   setupAnchorNavigation();
-  window.addEventListener('load', () => ScrollTrigger.refresh(), { once: true });
+  window.addEventListener(
+    'load',
+    () => {
+      ScrollTrigger.refresh();
+      ScrollTrigger.getAll().forEach((trigger) => {
+        const target = trigger.trigger;
+        if (!(target instanceof Element) || !isInitiallyVisible(target)) return;
+        if (target.hasAttribute('data-parallax') || target.querySelector('[data-parallax]')) return;
+        trigger.animation?.progress(1);
+        trigger.kill();
+      });
+    },
+    { once: true },
+  );
 }
 
 export function initMotion() {

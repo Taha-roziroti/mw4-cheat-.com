@@ -14,6 +14,8 @@ interface Slide {
   alt: string;
   caption: string;
   captionDesc: string;
+  width?: number;
+  height?: number;
 }
 
 interface Props {
@@ -56,9 +58,10 @@ const imageWidths = isHero ? HERO_IMAGE_WIDTHS : undefined;
             <ResponsiveImage
               src={img.src}
               alt={img.alt}
-              width={960}
-              height={540}
+              width={img.width ?? 1024}
+              height={img.height ?? 576}
               widths={imageWidths}
+              direct={isHero}
               loading={i === 0 ? 'eager' : 'lazy'}
               fetchPriority={isHero && i === 0 ? 'high' : undefined}
               sizes={imageSizes}

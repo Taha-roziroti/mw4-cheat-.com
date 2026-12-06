@@ -5,23 +5,18 @@ import { productSchema } from './schema';
 
 const LISTED_PRODUCT_PAGES: Record<string, { name: string; sku: string; offerUrl: string }> = {
   '/': {
-    name: 'Rust cheats for PC',
-    sku: 'rust-cheats',
+    name: 'Rainbow Six Siege cheat',
+    sku: 'main-product',
     offerUrl: MAIN_PRODUCT_CHECKOUT,
   },
-  '/rust-cheat-price/': {
-    name: 'Rust cheats',
-    sku: 'rust-cheats-license',
-    offerUrl: MAIN_PRODUCT_CHECKOUT,
-  },
-  '/cloud-dma-for-rust/': {
-    name: 'Cloud DMA',
-    sku: 'rust-cloud-dma',
+  '/cloud-dma/': {
+    name: 'Cloud DMA software',
+    sku: 'cloud-dma',
     offerUrl: CLOUD_DMA_CHECKOUT,
   },
 };
 
-/** Product node with the published Zadeyo prices only. */
+/** Product node for pages that publish a price. */
 export function productJsonLdForRoute(
   route: string,
   _name: string,
@@ -32,7 +27,7 @@ export function productJsonLdForRoute(
   if (!spec) return null;
 
   const offers =
-    route === '/cloud-dma-for-rust/'
+    route === '/cloud-dma/'
       ? [{ name: cloudDmaOffer.name, priceUsd: cloudDmaOffer.priceUsd, url: cloudDmaOffer.url }]
       : mainProductOffers.map((offer) => ({
           name: offer.name,

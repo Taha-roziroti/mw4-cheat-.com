@@ -11,46 +11,46 @@ import {
 
 export function breadcrumbsForRoute(route: string): BreadcrumbItem[] {
   if (route === '/') return [{ name: 'Home', path: '/' }];
-  if (route === '/rust-cheat-price/') {
+  if (route === '/pricing/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Pricing', path: '/rust-cheat-price/' },
+      { name: '[Pricing label]', path: '/pricing/' },
     ];
   }
-  if (route === '/cloud-dma-for-rust/') {
+  if (route === '/cloud-dma/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Cloud DMA', path: '/cloud-dma-for-rust/' },
+      { name: '[Setup label]', path: '/cloud-dma/' },
     ];
   }
-  if (route === '/rust-hwid-spoofer/') {
+  if (route === '/hwid-spoofer/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'HWID Spoofer', path: '/rust-hwid-spoofer/' },
+      { name: '[Spoofer label]', path: '/hwid-spoofer/' },
     ];
   }
-  if (route === '/rust-esp-cheats/') {
+  if (route === '/esp/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Rust ESP', path: '/rust-esp-cheats/' },
+      { name: '[ESP label]', path: '/esp/' },
     ];
   }
-  if (route === '/rust-aimbot/') {
+  if (route === '/aimbot/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Rust Aimbot', path: '/rust-aimbot/' },
+      { name: '[Aim label]', path: '/aimbot/' },
     ];
   }
-  if (route === '/rust-no-recoil/') {
+  if (route === '/weapon-control/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'No Recoil', path: '/rust-no-recoil/' },
+      { name: '[Weapon label]', path: '/weapon-control/' },
     ];
   }
-  if (route === '/rust-cheats-review/') {
+  if (route === '/review/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Review', path: '/rust-cheats-review/' },
+      { name: '[Review label]', path: '/review/' },
     ];
   }
   return [{ name: 'Home', path: '/' }];
@@ -70,36 +70,36 @@ export function jsonLdForContentPage(input: {
     if (input.route === '/') {
       blocks.push(
         productSchema({
-          name: 'Rust cheats for PC',
+          name: '[Product name]',
           description: input.metaDescription,
           url: '/',
           offerUrl: MAIN_PRODUCT_CHECKOUT,
-          sku: 'rust-cheats',
+          sku: 'main-product',
           productId: PRODUCT_ID,
           omitOffers: true,
         }),
       );
-    } else if (input.route === '/rust-cheat-price/') {
+    } else if (input.route === '/pricing/') {
       blocks.push(
         productSchema({
-          name: 'Rust cheats',
+          name: '[Product name]',
           description: input.metaDescription,
-          url: '/rust-cheat-price/',
+          url: '/pricing/',
           offerUrl: MAIN_PRODUCT_CHECKOUT,
-          sku: 'rust-cheats-license',
-          productId: `${SITE_URL}/rust-cheat-price/#product`,
+          sku: 'main-license',
+          productId: `${SITE_URL}/pricing/#product`,
           omitOffers: true,
         }),
       );
-    } else if (input.route === '/cloud-dma-for-rust/') {
+    } else if (input.route === '/cloud-dma/') {
       blocks.push(
         productSchema({
-          name: 'Cloud DMA',
+          name: '[Setup product name]',
           description: input.metaDescription,
-          url: '/cloud-dma-for-rust/',
+          url: '/cloud-dma/',
           offerUrl: CLOUD_DMA_CHECKOUT,
-          sku: 'rust-cloud-dma',
-          productId: `${SITE_URL}/cloud-dma-for-rust/#product`,
+          sku: 'cloud-dma',
+          productId: `${SITE_URL}/cloud-dma/#product`,
           omitOffers: true,
         }),
       );
@@ -141,7 +141,7 @@ export function defaultEndCtaHref(
   if (checkout === 'cloud-dma') return checkoutPath('cloudDma');
   if (checkout === 'hwid-spoofer') return checkoutPath('hwidSpoofer');
   if (checkout === 'main-product') return checkoutPath('mainProduct');
-  if (route === '/rust-cheat-price/') return PRIMARY_CHECKOUT_PATH;
+  if (route === '/pricing/') return PRIMARY_CHECKOUT_PATH;
   if (route.includes('cloud-dma')) return checkoutPath('cloudDma');
   if (route.includes('hwid-spoofer')) return checkoutPath('hwidSpoofer');
   return PRIMARY_CHECKOUT_PATH;

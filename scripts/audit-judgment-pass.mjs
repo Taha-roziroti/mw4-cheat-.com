@@ -2,13 +2,13 @@ import fs from 'node:fs';
 
 const routes = [
   '/',
-  '/rust-esp-cheats/',
-  '/rust-aimbot/',
-  '/rust-no-recoil/',
-  '/rust-cheat-price/',
-  '/cloud-dma-for-rust/',
-  '/rust-hwid-spoofer/',
-  '/rust-cheats-review/',
+  '/esp/',
+  '/aimbot/',
+  '/weapon-control/',
+  '/pricing/',
+  '/cloud-dma/',
+  '/hwid-spoofer/',
+  '/review/',
   '/faq/',
   '/forum/',
 ];

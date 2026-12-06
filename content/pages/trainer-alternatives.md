@@ -1,27 +1,26 @@
 ---
-title: "Rust Trainer Alternatives | Paid vs Free"
-description: "Compare the paid Rust cheat package with a free trainer once the free trainer details are confirmed."
+title: "[Alternatives page title] placeholder"
+seo_title: "[Alternatives page title] placeholder"
+description: "[Alternatives meta description] Placeholder summary for the Alternatives page. Replace this sentence with the real page summary before launch."
 slug: "/trainer-alternatives/"
 ---
 
-# Rust Trainer Alternatives
+# [Alternatives page title]
 
-This page is reserved for comparing the paid Rust package with a specific free trainer. Free trainer details are not confirmed yet, so comparison rows stay marked as needs info.
+[Section paragraph] This Alternatives page placeholder introduces the opening section and keeps the first paragraph in place. Replace this paragraph with the new Alternatives page summary before launch. The page layout, buttons, and image slot stay ready for that copy.
 
-## Paid Product Covered Here
+## [Section heading 1]
 
-The paid product is the Rust listing linked from this website, with published prices on [Rust cheat price](/rust-cheat-price/) and Cloud DMA notes on [Cloud DMA for Rust](/cloud-dma-for-rust/).
+[Section paragraph] Alternatives page section 1 is a placeholder paragraph that keeps this heading from sitting above an empty gap. Replace this sentence with the new Alternatives page notes before launch day.
 
-## Free Trainer Comparison Inputs
+## [Section heading 2]
 
-Free trainer name and URL: [NEEDS INFO]
+[Section paragraph] Alternatives page section 2 is a placeholder paragraph that keeps this heading from sitting above an empty gap. Replace this sentence with the new Alternatives page notes before launch day.
 
-Published feature and access details for the free trainer: [NEEDS INFO]
+## [Section heading 3]
 
-## How to Use This Page
+[Section paragraph] Alternatives page section 3 is a placeholder paragraph that keeps this heading from sitting above an empty gap. Replace this sentence with the new Alternatives page notes before launch day.
 
-Once the free trainer details are verified, list them next to the paid product’s published ESP, aimbot, weapon, and pricing information from the [Rust cheats homepage](/).
+See the [Alternatives to the ESP notes](/r6-esp/).
 
-Affiliate disclosure: product links can earn a commission.
-
-[View the paid Rust product listing](AFFILIATE_LINK_PLACEHOLDER)
+[Alternatives page buy button](AFFILIATE_LINK_PLACEHOLDER).

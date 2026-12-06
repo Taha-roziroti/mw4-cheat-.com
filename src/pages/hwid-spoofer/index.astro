@@ -1,0 +1,27 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description =
+  'Review the R6 HWID spoofer listing, including BattlEye support names, the cleaner-included hardware spoofer, and access plans from Zadeyo.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'R6 HWID Spoofer: Compatibility and Details',
+    description,
+    url: '/hwid-spoofer/',
+    datePublished: '2026-12-06',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/hwid-spoofer/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'HWID spoofer', path: '/hwid-spoofer/' },
+  ]}
+  checkoutProduct="hwid-spoofer"
+  extraJsonLd={extraJsonLd}
+/>

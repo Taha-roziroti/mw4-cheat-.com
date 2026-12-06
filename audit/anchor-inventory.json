@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T19:43:13.092Z",
-  "count": 464,
+  "generatedAt": "2026-12-06T13:46:08.257Z",
+  "count": 433,
   "anchors": [
     {
       "page": "/about/",
       "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
+      "text": "[Site name]",
+      "normalized": "[site name]",
       "href": "/",
       "rel": ""
     },
@@ -15,7 +15,7 @@
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
@@ -23,7 +23,7 @@
       "region": "header",
       "text": "Aimbot primary nav",
       "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
@@ -31,7 +31,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
@@ -39,15 +39,15 @@
       "region": "header",
       "text": "Cloud DMA primary nav",
       "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
@@ -63,7 +63,7 @@
       "region": "header",
       "text": "ESP mobile menu",
       "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
@@ -71,7 +71,7 @@
       "region": "header",
       "text": "Aimbot mobile menu",
       "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
@@ -79,7 +79,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
@@ -87,15 +87,23 @@
       "region": "header",
       "text": "Cloud DMA mobile menu",
       "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/about/",
+      "region": "header",
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "/go/",
       "rel": ""
     },
     {
@@ -109,121 +117,97 @@
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "ESP page",
-      "normalized": "esp page",
-      "href": "/rust-esp-cheats/",
+      "text": "order questions on support",
+      "normalized": "order questions on support",
+      "href": "/support/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "pricing page",
-      "normalized": "pricing page",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/about/",
-      "region": "breadcrumb",
-      "text": "review page",
-      "normalized": "review page",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/about/",
-      "region": "breadcrumb",
-      "text": "forum page",
-      "normalized": "forum page",
-      "href": "/forum/",
-      "rel": ""
-    },
-    {
-      "page": "/about/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Fabout%2F&amp;text=About%20rust-cheats.org%20%7C%20Product%20Information",
+      "text": "Tweet “About this Rainbow Six Siege listing” on X",
+      "normalized": "tweet “about this rainbow six siege listing” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fabout%2F&amp;text=About%20this%20Rainbow%20Six%20Siege%20listing",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Fabout%2F",
+      "text": "Post “About this Rainbow Six Siege listing” on Facebook",
+      "normalized": "post “about this rainbow six siege listing” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fabout%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Fabout%2F&amp;text=About%20rust-cheats.org%20%7C%20Product%20Information",
+      "text": "Send “About this Rainbow Six Siege listing” on Telegram",
+      "normalized": "send “about this rainbow six siege listing” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fabout%2F&amp;text=About%20this%20Rainbow%20Six%20Siege%20listing",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Fabout%2F&amp;title=About%20rust-cheats.org%20%7C%20Product%20Information",
+      "text": "Submit “About this Rainbow Six Siege listing” on Reddit",
+      "normalized": "submit “about this rainbow six siege listing” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fabout%2F&amp;title=About%20this%20Rainbow%20Six%20Siege%20listing",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=About%20rust-cheats.org%20%7C%20Product%20Information%20https%3A%2F%2Frust-cheats.org%2Fabout%2F",
+      "text": "Forward “About this Rainbow Six Siege listing” on WhatsApp",
+      "normalized": "forward “about this rainbow six siege listing” on whatsapp",
+      "href": "https://wa.me/?text=About%20this%20Rainbow%20Six%20Siege%20listing%20https%3A%2F%2Fexample.com%2Fabout%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
       "rel": ""
     },
     {
@@ -245,9 +229,9 @@
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
@@ -291,55 +275,55 @@
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
+      "text": "[Site name]",
+      "normalized": "[site name]",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "Aimbot primary nav",
       "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "Cloud DMA primary nav",
       "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "Home mobile menu",
       "normalized": "home mobile menu",
@@ -347,47 +331,55 @@
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "ESP mobile menu",
       "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "Aimbot mobile menu",
       "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "Cloud DMA mobile menu",
       "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
+      "region": "header",
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma",
+      "rel": "sponsored noopener"
+    },
+    {
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Home",
       "normalized": "home",
@@ -395,135 +387,127 @@
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Cloud DMA pricing breakdown",
-      "normalized": "cloud dma pricing breakdown",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/cloud-dma-for-rust/",
-      "region": "breadcrumb",
-      "text": "Rust cheat feature page",
-      "normalized": "rust cheat feature page",
+      "text": "Rainbow Six Siege product features",
+      "normalized": "rainbow six siege product features",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "the listed HWID spoofer",
-      "normalized": "the listed hwid spoofer",
-      "href": "/rust-hwid-spoofer/",
+      "text": "BattlEye support listing",
+      "normalized": "battleye support listing",
+      "href": "/hwid-spoofer/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Open Cloud DMA product information",
-      "normalized": "open cloud dma product information",
+      "text": "Windows and Hyper-V checklist",
+      "normalized": "windows and hyper-v checklist",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
+      "region": "breadcrumb",
+      "text": "view the Zadeyo listing",
+      "normalized": "view the zadeyo listing",
       "href": "https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Read the separate-billing note",
-      "normalized": "read the separate-billing note",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/cloud-dma-for-rust/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Fcloud-dma-for-rust%2F&amp;text=Cloud%20DMA%20for%20Rust%20%7C%20Setup%20%26%20PC%20Requirements",
+      "text": "Tweet “Cloud DMA Software | Single-PC Setup &amp; Price” on X",
+      "normalized": "tweet “cloud dma software | single-pc setup &amp; price” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fcloud-dma%2F&amp;text=Cloud%20DMA%20Software%20%7C%20Single-PC%20Setup%20%26%20Price",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Fcloud-dma-for-rust%2F",
+      "text": "Post “Cloud DMA Software | Single-PC Setup &amp; Price” on Facebook",
+      "normalized": "post “cloud dma software | single-pc setup &amp; price” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fcloud-dma%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Fcloud-dma-for-rust%2F&amp;text=Cloud%20DMA%20for%20Rust%20%7C%20Setup%20%26%20PC%20Requirements",
+      "text": "Send “Cloud DMA Software | Single-PC Setup &amp; Price” on Telegram",
+      "normalized": "send “cloud dma software | single-pc setup &amp; price” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fcloud-dma%2F&amp;text=Cloud%20DMA%20Software%20%7C%20Single-PC%20Setup%20%26%20Price",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Fcloud-dma-for-rust%2F&amp;title=Cloud%20DMA%20for%20Rust%20%7C%20Setup%20%26%20PC%20Requirements",
+      "text": "Submit “Cloud DMA Software | Single-PC Setup &amp; Price” on Reddit",
+      "normalized": "submit “cloud dma software | single-pc setup &amp; price” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fcloud-dma%2F&amp;title=Cloud%20DMA%20Software%20%7C%20Single-PC%20Setup%20%26%20Price",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Cloud%20DMA%20for%20Rust%20%7C%20Setup%20%26%20PC%20Requirements%20https%3A%2F%2Frust-cheats.org%2Fcloud-dma-for-rust%2F",
+      "text": "Forward “Cloud DMA Software | Single-PC Setup &amp; Price” on WhatsApp",
+      "normalized": "forward “cloud dma software | single-pc setup &amp; price” on whatsapp",
+      "href": "https://wa.me/?text=Cloud%20DMA%20Software%20%7C%20Single-PC%20Setup%20%26%20Price%20https%3A%2F%2Fexample.com%2Fcloud-dma%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Plan cards on this page",
       "normalized": "plan cards on this page",
@@ -531,7 +515,7 @@
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Choose a checkout",
       "normalized": "choose a checkout",
@@ -539,15 +523,15 @@
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Paid and free tools",
       "normalized": "paid and free tools",
@@ -555,7 +539,7 @@
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Support",
       "normalized": "support",
@@ -563,7 +547,7 @@
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Who publishes this site",
       "normalized": "who publishes this site",
@@ -571,7 +555,7 @@
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Analytics and cookie notice",
       "normalized": "analytics and cookie notice",
@@ -579,7 +563,7 @@
       "rel": ""
     },
     {
-      "page": "/cloud-dma-for-rust/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Purchase and refund rules",
       "normalized": "purchase and refund rules",
@@ -597,8 +581,8 @@
     {
       "page": "/faq/",
       "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
+      "text": "[Site name]",
+      "normalized": "[site name]",
       "href": "/",
       "rel": ""
     },
@@ -607,7 +591,7 @@
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
@@ -615,7 +599,7 @@
       "region": "header",
       "text": "Aimbot primary nav",
       "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
@@ -623,7 +607,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
@@ -631,15 +615,15 @@
       "region": "header",
       "text": "Cloud DMA primary nav",
       "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
@@ -655,7 +639,7 @@
       "region": "header",
       "text": "ESP mobile menu",
       "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
@@ -663,7 +647,7 @@
       "region": "header",
       "text": "Aimbot mobile menu",
       "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
@@ -671,7 +655,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
@@ -679,15 +663,23 @@
       "region": "header",
       "text": "Cloud DMA mobile menu",
       "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "header",
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "/go/",
       "rel": ""
     },
     {
@@ -701,113 +693,97 @@
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "main Rust feature catalogue",
-      "normalized": "main rust feature catalogue",
+      "text": "setup questions on support",
+      "normalized": "setup questions on support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Tweet “FAQ for Rainbow Six Siege access” on X",
+      "normalized": "tweet “faq for rainbow six siege access” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Ffaq%2F&amp;text=FAQ%20for%20Rainbow%20Six%20Siege%20access",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Post “FAQ for Rainbow Six Siege access” on Facebook",
+      "normalized": "post “faq for rainbow six siege access” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Ffaq%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Send “FAQ for Rainbow Six Siege access” on Telegram",
+      "normalized": "send “faq for rainbow six siege access” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Ffaq%2F&amp;text=FAQ%20for%20Rainbow%20Six%20Siege%20access",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Submit “FAQ for Rainbow Six Siege access” on Reddit",
+      "normalized": "submit “faq for rainbow six siege access” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Ffaq%2F&amp;title=FAQ%20for%20Rainbow%20Six%20Siege%20access",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "Forward “FAQ for Rainbow Six Siege access” on WhatsApp",
+      "normalized": "forward “faq for rainbow six siege access” on whatsapp",
+      "href": "https://wa.me/?text=FAQ%20for%20Rainbow%20Six%20Siege%20access%20https%3A%2F%2Fexample.com%2Ffaq%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/faq/",
+      "region": "breadcrumb",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "Cloud DMA details for Rust",
-      "normalized": "cloud dma details for rust",
-      "href": "/cloud-dma-for-rust/",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "available Rust pricing",
-      "normalized": "available rust pricing",
-      "href": "/rust-cheat-price/",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Ffaq%2F&amp;text=Rust%20Product%20FAQ%20%7C%20Features%20%26%20Setup",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Ffaq%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Ffaq%2F&amp;text=Rust%20Product%20FAQ%20%7C%20Features%20%26%20Setup",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Ffaq%2F&amp;title=Rust%20Product%20FAQ%20%7C%20Features%20%26%20Setup",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Rust%20Product%20FAQ%20%7C%20Features%20%26%20Setup%20https%3A%2F%2Frust-cheats.org%2Ffaq%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
-      "href": "/",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
       "rel": ""
     },
     {
@@ -829,9 +805,9 @@
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
@@ -877,69 +853,69 @@
     {
       "page": "/guides/cloud-dma-setup/",
       "region": "body",
-      "text": "Redirecting from /guides/cloud-dma-setup/ to /cloud-dma-for-rust/",
-      "normalized": "redirecting from /guides/cloud-dma-setup/ to /cloud-dma-for-rust/",
-      "href": "/cloud-dma-for-rust/",
+      "text": "Redirecting from /guides/cloud-dma-setup/ to /cloud-dma/",
+      "normalized": "redirecting from /guides/cloud-dma-setup/ to /cloud-dma/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/guides/system-requirements/",
       "region": "body",
-      "text": "Redirecting from /guides/system-requirements/ to /cloud-dma-for-rust/",
-      "normalized": "redirecting from /guides/system-requirements/ to /cloud-dma-for-rust/",
-      "href": "/cloud-dma-for-rust/",
+      "text": "Redirecting from /guides/system-requirements/ to /r6-cheat-requirements/",
+      "normalized": "redirecting from /guides/system-requirements/ to /r6-cheat-requirements/",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
+      "text": "[Site name]",
+      "normalized": "[site name]",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
       "text": "Aimbot primary nav",
       "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
       "text": "Cloud DMA primary nav",
       "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
       "text": "Home mobile menu",
       "normalized": "home mobile menu",
@@ -947,327 +923,55 @@
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
       "text": "ESP mobile menu",
       "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
       "text": "Aimbot mobile menu",
       "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
       "text": "Cloud DMA mobile menu",
       "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
-      "page": "/",
-      "region": "body",
-      "text": "Rust ESP feature list",
-      "normalized": "rust esp feature list",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "body",
-      "text": "available Rust aimbot controls",
-      "normalized": "available rust aimbot controls",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "body",
-      "text": "monthly and lifetime Rust access",
-      "normalized": "monthly and lifetime rust access",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "body",
-      "text": "View the Rust product and access options",
-      "normalized": "view the rust product and access options",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/",
+      "page": "/hwid-spoofer/",
       "region": "header",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2F&amp;text=Rust%20Cheats%20for%20PC%20%7C%20ESP%2C%20Aimbot%20%26%20Features",
-      "rel": "noopener noreferrer"
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer",
+      "rel": "sponsored noopener"
     },
     {
-      "page": "/",
-      "region": "header",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2F&amp;text=Rust%20Cheats%20for%20PC%20%7C%20ESP%2C%20Aimbot%20%26%20Features",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2F&amp;title=Rust%20Cheats%20for%20PC%20%7C%20ESP%2C%20Aimbot%20%26%20Features",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Rust%20Cheats%20for%20PC%20%7C%20ESP%2C%20Aimbot%20%26%20Features%20https%3A%2F%2Frust-cheats.org%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Plan cards on this page",
-      "normalized": "plan cards on this page",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Choose a checkout",
-      "normalized": "choose a checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Paid and free tools",
-      "normalized": "paid and free tools",
-      "href": "/trainer-alternatives/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Home mobile menu",
-      "normalized": "home mobile menu",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
       "text": "Home",
       "normalized": "home",
@@ -1275,1535 +979,127 @@
       "rel": ""
     },
     {
-      "page": "/privacy/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Fprivacy%2F&amp;text=Privacy%20policy%20%7C%20Site%20data%20use%20rules",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Fprivacy%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Fprivacy%2F&amp;text=Privacy%20policy%20%7C%20Site%20data%20use%20rules",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Fprivacy%2F&amp;title=Privacy%20policy%20%7C%20Site%20data%20use%20rules",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Privacy%20policy%20%7C%20Site%20data%20use%20rules%20https%3A%2F%2Frust-cheats.org%2Fprivacy%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
+      "text": "main Rainbow Six Siege page",
+      "normalized": "main rainbow six siege page",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/privacy/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
+      "text": "Cloud DMA listing",
+      "normalized": "cloud dma listing",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/privacy/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
+      "text": "system requirements guide",
+      "normalized": "system requirements guide",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
-      "page": "/privacy/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Plan cards on this page",
-      "normalized": "plan cards on this page",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Choose a checkout",
-      "normalized": "choose a checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Paid and free tools",
-      "normalized": "paid and free tools",
-      "href": "/trainer-alternatives/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "Home mobile menu",
-      "normalized": "home mobile menu",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Rust player and world ESP",
-      "normalized": "rust player and world esp",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "recoil-related weapon settings",
-      "normalized": "recoil-related weapon settings",
-      "href": "/rust-no-recoil/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "current Rust access prices",
-      "normalized": "current rust access prices",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "View Rust aimbot details",
-      "normalized": "view rust aimbot details",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Frust-aimbot%2F&amp;text=Rust%20Aimbot%20%7C%20FOV%2C%20Smoothing%20%26%20Aim%20Options",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Frust-aimbot%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Frust-aimbot%2F&amp;text=Rust%20Aimbot%20%7C%20FOV%2C%20Smoothing%20%26%20Aim%20Options",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Frust-aimbot%2F&amp;title=Rust%20Aimbot%20%7C%20FOV%2C%20Smoothing%20%26%20Aim%20Options",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Rust%20Aimbot%20%7C%20FOV%2C%20Smoothing%20%26%20Aim%20Options%20https%3A%2F%2Frust-cheats.org%2Frust-aimbot%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Plan cards on this page",
-      "normalized": "plan cards on this page",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Choose a checkout",
-      "normalized": "choose a checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Paid and free tools",
-      "normalized": "paid and free tools",
-      "href": "/trainer-alternatives/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-aimbot/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "Home mobile menu",
-      "normalized": "home mobile menu",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA’s setup details",
-      "normalized": "cloud dma’s setup details",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Rust EAC spoofer information",
-      "normalized": "rust eac spoofer information",
-      "href": "/rust-hwid-spoofer/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Rust’s feature catalog",
-      "normalized": "rust’s feature catalog",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "See Rust pricing and access options",
-      "normalized": "see rust pricing and access options",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Frust-cheat-price%2F&amp;text=Rust%20Cheat%20Price%20%7C%20Monthly%20%26%20Lifetime%20Plans",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Frust-cheat-price%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Frust-cheat-price%2F&amp;text=Rust%20Cheat%20Price%20%7C%20Monthly%20%26%20Lifetime%20Plans",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Frust-cheat-price%2F&amp;title=Rust%20Cheat%20Price%20%7C%20Monthly%20%26%20Lifetime%20Plans",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Rust%20Cheat%20Price%20%7C%20Monthly%20%26%20Lifetime%20Plans%20https%3A%2F%2Frust-cheats.org%2Frust-cheat-price%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Plan cards on this page",
-      "normalized": "plan cards on this page",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Choose a checkout",
-      "normalized": "choose a checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Paid and free tools",
-      "normalized": "paid and free tools",
-      "href": "/trainer-alternatives/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheat-price/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "Home mobile menu",
-      "normalized": "home mobile menu",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "complete ESP options",
-      "normalized": "complete esp options",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "listed aimbot settings",
-      "normalized": "listed aimbot settings",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Rust subscription prices page",
-      "normalized": "rust subscription prices page",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "See the current Rust product details",
-      "normalized": "see the current rust product details",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Frust-cheats-review%2F&amp;text=Rust%20Cheats%20Review%20%7C%20Features%20%26%20Pricing",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Frust-cheats-review%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Frust-cheats-review%2F&amp;text=Rust%20Cheats%20Review%20%7C%20Features%20%26%20Pricing",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Frust-cheats-review%2F&amp;title=Rust%20Cheats%20Review%20%7C%20Features%20%26%20Pricing",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Rust%20Cheats%20Review%20%7C%20Features%20%26%20Pricing%20https%3A%2F%2Frust-cheats.org%2Frust-cheats-review%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Plan cards on this page",
-      "normalized": "plan cards on this page",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Choose a checkout",
-      "normalized": "choose a checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Paid and free tools",
-      "normalized": "paid and free tools",
-      "href": "/trainer-alternatives/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-cheats-review/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "Home mobile menu",
-      "normalized": "home mobile menu",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "full Rust product page",
-      "normalized": "full rust product page",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "aiming options in the product",
-      "normalized": "aiming options in the product",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "weapon-control settings",
-      "normalized": "weapon-control settings",
-      "href": "/rust-no-recoil/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "View Rust ESP details",
-      "normalized": "view rust esp details",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Frust-esp-cheats%2F&amp;text=Rust%20ESP%20Cheats%20%7C%20Player%2C%20Loot%20%26%20World%20ESP",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Frust-esp-cheats%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Frust-esp-cheats%2F&amp;text=Rust%20ESP%20Cheats%20%7C%20Player%2C%20Loot%20%26%20World%20ESP",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Frust-esp-cheats%2F&amp;title=Rust%20ESP%20Cheats%20%7C%20Player%2C%20Loot%20%26%20World%20ESP",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Rust%20ESP%20Cheats%20%7C%20Player%2C%20Loot%20%26%20World%20ESP%20https%3A%2F%2Frust-cheats.org%2Frust-esp-cheats%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Plan cards on this page",
-      "normalized": "plan cards on this page",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Choose a checkout",
-      "normalized": "choose a checkout",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Paid and free tools",
-      "normalized": "paid and free tools",
-      "href": "/trainer-alternatives/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-esp-cheats/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "Home mobile menu",
-      "normalized": "home mobile menu",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "breadcrumb",
-      "text": "Rust product pricing page",
-      "normalized": "rust product pricing page",
-      "href": "/rust-cheat-price/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "breadcrumb",
-      "text": "Rust feature breakdown",
-      "normalized": "rust feature breakdown",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA setup requirements",
-      "normalized": "cloud dma setup requirements",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-hwid-spoofer/",
-      "region": "breadcrumb",
-      "text": "See HWID spoofer product details",
-      "normalized": "see hwid spoofer product details",
+      "text": "view the supplier listing",
+      "normalized": "view the supplier listing",
       "href": "https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer",
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Frust-hwid-spoofer%2F&amp;text=Rust%20HWID%20Spoofer%20%7C%20EAC%20Compatibility%20Details",
+      "text": "Tweet “R6 HWID Spoofer | BattlEye Support Listing” on X",
+      "normalized": "tweet “r6 hwid spoofer | battleye support listing” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fhwid-spoofer%2F&amp;text=R6%20HWID%20Spoofer%20%7C%20BattlEye%20Support%20Listing",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Frust-hwid-spoofer%2F",
+      "text": "Post “R6 HWID Spoofer | BattlEye Support Listing” on Facebook",
+      "normalized": "post “r6 hwid spoofer | battleye support listing” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fhwid-spoofer%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Frust-hwid-spoofer%2F&amp;text=Rust%20HWID%20Spoofer%20%7C%20EAC%20Compatibility%20Details",
+      "text": "Send “R6 HWID Spoofer | BattlEye Support Listing” on Telegram",
+      "normalized": "send “r6 hwid spoofer | battleye support listing” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fhwid-spoofer%2F&amp;text=R6%20HWID%20Spoofer%20%7C%20BattlEye%20Support%20Listing",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Frust-hwid-spoofer%2F&amp;title=Rust%20HWID%20Spoofer%20%7C%20EAC%20Compatibility%20Details",
+      "text": "Submit “R6 HWID Spoofer | BattlEye Support Listing” on Reddit",
+      "normalized": "submit “r6 hwid spoofer | battleye support listing” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fhwid-spoofer%2F&amp;title=R6%20HWID%20Spoofer%20%7C%20BattlEye%20Support%20Listing",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Rust%20HWID%20Spoofer%20%7C%20EAC%20Compatibility%20Details%20https%3A%2F%2Frust-cheats.org%2Frust-hwid-spoofer%2F",
+      "text": "Forward “R6 HWID Spoofer | BattlEye Support Listing” on WhatsApp",
+      "normalized": "forward “r6 hwid spoofer | battleye support listing” on whatsapp",
+      "href": "https://wa.me/?text=R6%20HWID%20Spoofer%20%7C%20BattlEye%20Support%20Listing%20https%3A%2F%2Fexample.com%2Fhwid-spoofer%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
       "text": "Plan cards on this page",
       "normalized": "plan cards on this page",
@@ -2811,7 +1107,7 @@
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
       "text": "Choose a checkout",
       "normalized": "choose a checkout",
@@ -2819,15 +1115,15 @@
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
       "text": "Paid and free tools",
       "normalized": "paid and free tools",
@@ -2835,7 +1131,7 @@
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
       "text": "Support",
       "normalized": "support",
@@ -2843,7 +1139,7 @@
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
       "text": "Who publishes this site",
       "normalized": "who publishes this site",
@@ -2851,7 +1147,7 @@
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
       "text": "Analytics and cookie notice",
       "normalized": "analytics and cookie notice",
@@ -2859,7 +1155,7 @@
       "rel": ""
     },
     {
-      "page": "/rust-hwid-spoofer/",
+      "page": "/hwid-spoofer/",
       "region": "breadcrumb",
       "text": "Purchase and refund rules",
       "normalized": "purchase and refund rules",
@@ -2867,55 +1163,55 @@
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
+      "text": "[Site name]",
+      "normalized": "[site name]",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
       "text": "Aimbot primary nav",
       "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
       "text": "Cloud DMA primary nav",
       "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
       "text": "Home mobile menu",
       "normalized": "home mobile menu",
@@ -2923,47 +1219,343 @@
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
       "text": "ESP mobile menu",
       "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
       "text": "Aimbot mobile menu",
       "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
       "text": "Cloud DMA mobile menu",
       "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
       "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/",
+      "region": "header",
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "body",
+      "text": "player and gadget ESP options",
+      "normalized": "player and gadget esp options",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "body",
+      "text": "the aimbot settings page",
+      "normalized": "the aimbot settings page",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "body",
+      "text": "published access prices",
+      "normalized": "published access prices",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "body",
+      "text": "view the Rainbow Six Siege product on Zadeyo",
+      "normalized": "view the rainbow six siege product on zadeyo",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Tweet “Rainbow Six Siege Cheats for PC | R6 Features” on X",
+      "normalized": "tweet “rainbow six siege cheats for pc | r6 features” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2F&amp;text=Rainbow%20Six%20Siege%20Cheats%20for%20PC%20%7C%20R6%20Features",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Post “Rainbow Six Siege Cheats for PC | R6 Features” on Facebook",
+      "normalized": "post “rainbow six siege cheats for pc | r6 features” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Send “Rainbow Six Siege Cheats for PC | R6 Features” on Telegram",
+      "normalized": "send “rainbow six siege cheats for pc | r6 features” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2F&amp;text=Rainbow%20Six%20Siege%20Cheats%20for%20PC%20%7C%20R6%20Features",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Submit “Rainbow Six Siege Cheats for PC | R6 Features” on Reddit",
+      "normalized": "submit “rainbow six siege cheats for pc | r6 features” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2F&amp;title=Rainbow%20Six%20Siege%20Cheats%20for%20PC%20%7C%20R6%20Features",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Forward “Rainbow Six Siege Cheats for PC | R6 Features” on WhatsApp",
+      "normalized": "forward “rainbow six siege cheats for pc | r6 features” on whatsapp",
+      "href": "https://wa.me/?text=Rainbow%20Six%20Siege%20Cheats%20for%20PC%20%7C%20R6%20Features%20https%3A%2F%2Fexample.com%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "[Site name]",
+      "normalized": "[site name]",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Home mobile menu",
+      "normalized": "home mobile menu",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
       "region": "breadcrumb",
       "text": "Home",
       "normalized": "home",
@@ -2971,127 +1563,95 @@
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "Rust aimbot configuration",
-      "normalized": "rust aimbot configuration",
-      "href": "/rust-aimbot/",
-      "rel": ""
+      "text": "Tweet “[Privacy page title] for this website” on X",
+      "normalized": "tweet “[privacy page title] for this website” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;text=%5BPrivacy%20page%20title%5D%20for%20this%20website",
+      "rel": "noopener noreferrer"
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "ESP display controls",
-      "normalized": "esp display controls",
-      "href": "/rust-esp-cheats/",
-      "rel": ""
+      "text": "Post “[Privacy page title] for this website” on Facebook",
+      "normalized": "post “[privacy page title] for this website” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fprivacy%2F",
+      "rel": "noopener noreferrer"
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "all listed Rust features",
-      "normalized": "all listed rust features",
+      "text": "Send “[Privacy page title] for this website” on Telegram",
+      "normalized": "send “[privacy page title] for this website” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;text=%5BPrivacy%20page%20title%5D%20for%20this%20website",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Submit “[Privacy page title] for this website” on Reddit",
+      "normalized": "submit “[privacy page title] for this website” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fprivacy%2F&amp;title=%5BPrivacy%20page%20title%5D%20for%20this%20website",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Forward “[Privacy page title] for this website” on WhatsApp",
+      "normalized": "forward “[privacy page title] for this website” on whatsapp",
+      "href": "https://wa.me/?text=%5BPrivacy%20page%20title%5D%20for%20this%20website%20https%3A%2F%2Fexample.com%2Fprivacy%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "View Rust weapon settings",
-      "normalized": "view rust weapon settings",
-      "href": "/go/",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Frust-no-recoil%2F&amp;text=Rust%20No%20Recoil%20Cheat%20%7C%20Weapon%20Control%20Options",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-no-recoil/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Frust-no-recoil%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-no-recoil/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Frust-no-recoil%2F&amp;text=Rust%20No%20Recoil%20Cheat%20%7C%20Weapon%20Control%20Options",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-no-recoil/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Frust-no-recoil%2F&amp;title=Rust%20No%20Recoil%20Cheat%20%7C%20Weapon%20Control%20Options",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-no-recoil/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Rust%20No%20Recoil%20Cheat%20%7C%20Weapon%20Control%20Options%20https%3A%2F%2Frust-cheats.org%2Frust-no-recoil%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/rust-no-recoil/",
-      "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
-      "href": "/",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-no-recoil/",
-      "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
-      "rel": ""
-    },
-    {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
       "text": "Plan cards on this page",
       "normalized": "plan cards on this page",
@@ -3099,7 +1659,7 @@
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
       "text": "Choose a checkout",
       "normalized": "choose a checkout",
@@ -3107,15 +1667,15 @@
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
       "text": "Paid and free tools",
       "normalized": "paid and free tools",
@@ -3123,7 +1683,7 @@
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
       "text": "Support",
       "normalized": "support",
@@ -3131,7 +1691,7 @@
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
       "text": "Who publishes this site",
       "normalized": "who publishes this site",
@@ -3139,7 +1699,7 @@
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
       "region": "breadcrumb",
       "text": "Analytics and cookie notice",
       "normalized": "analytics and cookie notice",
@@ -3147,7 +1707,1183 @@
       "rel": ""
     },
     {
-      "page": "/rust-no-recoil/",
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "[Site name]",
+      "normalized": "[site name]",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "Home mobile menu",
+      "normalized": "home mobile menu",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "header",
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "player and gadget ESP settings",
+      "normalized": "player and gadget esp settings",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "the Siege product listing",
+      "normalized": "the siege product listing",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "the current pricing page",
+      "normalized": "the current pricing page",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "view the Rainbow Six Siege product on Zadeyo",
+      "normalized": "view the rainbow six siege product on zadeyo",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Tweet “R6 Aimbot | FOV, Smoothness &amp; Hitbox Settings” on X",
+      "normalized": "tweet “r6 aimbot | fov, smoothness &amp; hitbox settings” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fr6-aimbot%2F&amp;text=R6%20Aimbot%20%7C%20FOV%2C%20Smoothness%20%26%20Hitbox%20Settings",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Post “R6 Aimbot | FOV, Smoothness &amp; Hitbox Settings” on Facebook",
+      "normalized": "post “r6 aimbot | fov, smoothness &amp; hitbox settings” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fr6-aimbot%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Send “R6 Aimbot | FOV, Smoothness &amp; Hitbox Settings” on Telegram",
+      "normalized": "send “r6 aimbot | fov, smoothness &amp; hitbox settings” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fr6-aimbot%2F&amp;text=R6%20Aimbot%20%7C%20FOV%2C%20Smoothness%20%26%20Hitbox%20Settings",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Submit “R6 Aimbot | FOV, Smoothness &amp; Hitbox Settings” on Reddit",
+      "normalized": "submit “r6 aimbot | fov, smoothness &amp; hitbox settings” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fr6-aimbot%2F&amp;title=R6%20Aimbot%20%7C%20FOV%2C%20Smoothness%20%26%20Hitbox%20Settings",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Forward “R6 Aimbot | FOV, Smoothness &amp; Hitbox Settings” on WhatsApp",
+      "normalized": "forward “r6 aimbot | fov, smoothness &amp; hitbox settings” on whatsapp",
+      "href": "https://wa.me/?text=R6%20Aimbot%20%7C%20FOV%2C%20Smoothness%20%26%20Hitbox%20Settings%20https%3A%2F%2Fexample.com%2Fr6-aimbot%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-aimbot/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "[Site name]",
+      "normalized": "[site name]",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "Home mobile menu",
+      "normalized": "home mobile menu",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "header",
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Siege feature details",
+      "normalized": "siege feature details",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "the HWID spoofer listing",
+      "normalized": "the hwid spoofer listing",
+      "href": "/hwid-spoofer/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA’s separate price and setup",
+      "normalized": "cloud dma’s separate price and setup",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "view the Zadeyo product listings",
+      "normalized": "view the zadeyo product listings",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Tweet “Rainbow Six Siege Cheat Price | Plans &amp; Add-ons” on X",
+      "normalized": "tweet “rainbow six siege cheat price | plans &amp; add-ons” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fr6-cheat-pricing%2F&amp;text=Rainbow%20Six%20Siege%20Cheat%20Price%20%7C%20Plans%20%26%20Add-ons",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Post “Rainbow Six Siege Cheat Price | Plans &amp; Add-ons” on Facebook",
+      "normalized": "post “rainbow six siege cheat price | plans &amp; add-ons” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fr6-cheat-pricing%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Send “Rainbow Six Siege Cheat Price | Plans &amp; Add-ons” on Telegram",
+      "normalized": "send “rainbow six siege cheat price | plans &amp; add-ons” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fr6-cheat-pricing%2F&amp;text=Rainbow%20Six%20Siege%20Cheat%20Price%20%7C%20Plans%20%26%20Add-ons",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Submit “Rainbow Six Siege Cheat Price | Plans &amp; Add-ons” on Reddit",
+      "normalized": "submit “rainbow six siege cheat price | plans &amp; add-ons” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fr6-cheat-pricing%2F&amp;title=Rainbow%20Six%20Siege%20Cheat%20Price%20%7C%20Plans%20%26%20Add-ons",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Forward “Rainbow Six Siege Cheat Price | Plans &amp; Add-ons” on WhatsApp",
+      "normalized": "forward “rainbow six siege cheat price | plans &amp; add-ons” on whatsapp",
+      "href": "https://wa.me/?text=Rainbow%20Six%20Siege%20Cheat%20Price%20%7C%20Plans%20%26%20Add-ons%20https%3A%2F%2Fexample.com%2Fr6-cheat-pricing%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-pricing/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "[Site name]",
+      "normalized": "[site name]",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "Home mobile menu",
+      "normalized": "home mobile menu",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "header",
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "the Siege product page",
+      "normalized": "the siege product page",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "the Cloud DMA setup information",
+      "normalized": "the cloud dma setup information",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "the spoofer support page",
+      "normalized": "the spoofer support page",
+      "href": "/hwid-spoofer/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Tweet “R6 Cheat Setup Requirements | Windows &amp; Hyper-V” on X",
+      "normalized": "tweet “r6 cheat setup requirements | windows &amp; hyper-v” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fr6-cheat-requirements%2F&amp;text=R6%20Cheat%20Setup%20Requirements%20%7C%20Windows%20%26%20Hyper-V",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Post “R6 Cheat Setup Requirements | Windows &amp; Hyper-V” on Facebook",
+      "normalized": "post “r6 cheat setup requirements | windows &amp; hyper-v” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fr6-cheat-requirements%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Send “R6 Cheat Setup Requirements | Windows &amp; Hyper-V” on Telegram",
+      "normalized": "send “r6 cheat setup requirements | windows &amp; hyper-v” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fr6-cheat-requirements%2F&amp;text=R6%20Cheat%20Setup%20Requirements%20%7C%20Windows%20%26%20Hyper-V",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Submit “R6 Cheat Setup Requirements | Windows &amp; Hyper-V” on Reddit",
+      "normalized": "submit “r6 cheat setup requirements | windows &amp; hyper-v” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fr6-cheat-requirements%2F&amp;title=R6%20Cheat%20Setup%20Requirements%20%7C%20Windows%20%26%20Hyper-V",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Forward “R6 Cheat Setup Requirements | Windows &amp; Hyper-V” on WhatsApp",
+      "normalized": "forward “r6 cheat setup requirements | windows &amp; hyper-v” on whatsapp",
+      "href": "https://wa.me/?text=R6%20Cheat%20Setup%20Requirements%20%7C%20Windows%20%26%20Hyper-V%20https%3A%2F%2Fexample.com%2Fr6-cheat-requirements%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-cheat-requirements/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "[Site name]",
+      "normalized": "[site name]",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "Home mobile menu",
+      "normalized": "home mobile menu",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "header",
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "main Siege product details",
+      "normalized": "main siege product details",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA product listing",
+      "normalized": "cloud dma product listing",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "the PC requirements page",
+      "normalized": "the pc requirements page",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "view the Rainbow Six Siege product on Zadeyo",
+      "normalized": "view the rainbow six siege product on zadeyo",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Tweet “R6 ESP Cheat | Player &amp; Gadget ESP Options” on X",
+      "normalized": "tweet “r6 esp cheat | player &amp; gadget esp options” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fr6-esp%2F&amp;text=R6%20ESP%20Cheat%20%7C%20Player%20%26%20Gadget%20ESP%20Options",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Post “R6 ESP Cheat | Player &amp; Gadget ESP Options” on Facebook",
+      "normalized": "post “r6 esp cheat | player &amp; gadget esp options” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fr6-esp%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Send “R6 ESP Cheat | Player &amp; Gadget ESP Options” on Telegram",
+      "normalized": "send “r6 esp cheat | player &amp; gadget esp options” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fr6-esp%2F&amp;text=R6%20ESP%20Cheat%20%7C%20Player%20%26%20Gadget%20ESP%20Options",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Submit “R6 ESP Cheat | Player &amp; Gadget ESP Options” on Reddit",
+      "normalized": "submit “r6 esp cheat | player &amp; gadget esp options” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fr6-esp%2F&amp;title=R6%20ESP%20Cheat%20%7C%20Player%20%26%20Gadget%20ESP%20Options",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Forward “R6 ESP Cheat | Player &amp; Gadget ESP Options” on WhatsApp",
+      "normalized": "forward “r6 esp cheat | player &amp; gadget esp options” on whatsapp",
+      "href": "https://wa.me/?text=R6%20ESP%20Cheat%20%7C%20Player%20%26%20Gadget%20ESP%20Options%20https%3A%2F%2Fexample.com%2Fr6-esp%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Paid and free tools",
+      "normalized": "paid and free tools",
+      "href": "/trainer-alternatives/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/r6-esp/",
       "region": "breadcrumb",
       "text": "Purchase and refund rules",
       "normalized": "purchase and refund rules",
@@ -3157,8 +2893,8 @@
     {
       "page": "/support/",
       "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
+      "text": "[Site name]",
+      "normalized": "[site name]",
       "href": "/",
       "rel": ""
     },
@@ -3167,7 +2903,7 @@
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
@@ -3175,7 +2911,7 @@
       "region": "header",
       "text": "Aimbot primary nav",
       "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
@@ -3183,7 +2919,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
@@ -3191,15 +2927,15 @@
       "region": "header",
       "text": "Cloud DMA primary nav",
       "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
@@ -3215,7 +2951,7 @@
       "region": "header",
       "text": "ESP mobile menu",
       "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
@@ -3223,7 +2959,7 @@
       "region": "header",
       "text": "Aimbot mobile menu",
       "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
@@ -3231,7 +2967,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
@@ -3239,15 +2975,23 @@
       "region": "header",
       "text": "Cloud DMA mobile menu",
       "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "/go/",
       "rel": ""
     },
     {
@@ -3261,17 +3005,17 @@
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "support price notes",
-      "normalized": "support price notes",
-      "href": "/rust-cheat-price/",
+      "text": "Siege price notes",
+      "normalized": "siege price notes",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "support Cloud DMA notes",
-      "normalized": "support cloud dma notes",
-      "href": "/cloud-dma-for-rust/",
+      "text": "[Setup support link]",
+      "normalized": "[setup support link]",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
@@ -3279,119 +3023,119 @@
       "region": "breadcrumb",
       "text": "support checkout link",
       "normalized": "support checkout link",
-      "href": "/go/main-product/",
+      "href": "/go/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "support ESP notes",
-      "normalized": "support esp notes",
-      "href": "/rust-esp-cheats/",
+      "text": "ESP feature notes",
+      "normalized": "esp feature notes",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "support aimbot notes",
-      "normalized": "support aimbot notes",
-      "href": "/rust-aimbot/",
+      "text": "Aimbot feature notes",
+      "normalized": "aimbot feature notes",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "support review notes",
-      "normalized": "support review notes",
-      "href": "/rust-cheats-review/",
+      "text": "requirements notes",
+      "normalized": "requirements notes",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Fsupport%2F&amp;text=Support%20%7C%20Orders%20and%20product%20setup%20help",
+      "text": "Tweet “[Support page title] for visitor help” on X",
+      "normalized": "tweet “[support page title] for visitor help” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;text=%5BSupport%20page%20title%5D%20for%20visitor%20help",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Fsupport%2F",
+      "text": "Post “[Support page title] for visitor help” on Facebook",
+      "normalized": "post “[support page title] for visitor help” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fsupport%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Fsupport%2F&amp;text=Support%20%7C%20Orders%20and%20product%20setup%20help",
+      "text": "Send “[Support page title] for visitor help” on Telegram",
+      "normalized": "send “[support page title] for visitor help” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;text=%5BSupport%20page%20title%5D%20for%20visitor%20help",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Fsupport%2F&amp;title=Support%20%7C%20Orders%20and%20product%20setup%20help",
+      "text": "Submit “[Support page title] for visitor help” on Reddit",
+      "normalized": "submit “[support page title] for visitor help” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fsupport%2F&amp;title=%5BSupport%20page%20title%5D%20for%20visitor%20help",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Support%20%7C%20Orders%20and%20product%20setup%20help%20https%3A%2F%2Frust-cheats.org%2Fsupport%2F",
+      "text": "Forward “[Support page title] for visitor help” on WhatsApp",
+      "normalized": "forward “[support page title] for visitor help” on whatsapp",
+      "href": "https://wa.me/?text=%5BSupport%20page%20title%5D%20for%20visitor%20help%20https%3A%2F%2Fexample.com%2Fsupport%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
       "rel": ""
     },
     {
@@ -3413,9 +3157,9 @@
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
@@ -3461,8 +3205,8 @@
     {
       "page": "/terms/",
       "region": "header",
-      "text": "rust-cheats.org",
-      "normalized": "rust-cheats.org",
+      "text": "[Site name]",
+      "normalized": "[site name]",
       "href": "/",
       "rel": ""
     },
@@ -3471,7 +3215,7 @@
       "region": "header",
       "text": "ESP primary nav",
       "normalized": "esp primary nav",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
@@ -3479,7 +3223,7 @@
       "region": "header",
       "text": "Aimbot primary nav",
       "normalized": "aimbot primary nav",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
@@ -3487,7 +3231,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
@@ -3495,15 +3239,15 @@
       "region": "header",
       "text": "Cloud DMA primary nav",
       "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Review primary nav",
-      "normalized": "review primary nav",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/r6-cheat-requirements/",
       "rel": ""
     },
     {
@@ -3519,7 +3263,7 @@
       "region": "header",
       "text": "ESP mobile menu",
       "normalized": "esp mobile menu",
-      "href": "/rust-esp-cheats/",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
@@ -3527,7 +3271,7 @@
       "region": "header",
       "text": "Aimbot mobile menu",
       "normalized": "aimbot mobile menu",
-      "href": "/rust-aimbot/",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
@@ -3535,7 +3279,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/rust-cheat-price/",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
@@ -3543,15 +3287,23 @@
       "region": "header",
       "text": "Cloud DMA mobile menu",
       "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma-for-rust/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Review mobile menu",
-      "normalized": "review mobile menu",
-      "href": "/rust-cheats-review/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/r6-cheat-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/terms/",
+      "region": "header",
+      "text": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"Open checkout\"> Open checkout",
+      "normalized": "svg]:px-3 [&amp;_svg:not([class*='size-'])]:size-3.5 box-border w-full max-w-full justify-center rounded-lg\" aria-label=\"open checkout\"> open checkout",
+      "href": "/go/",
       "rel": ""
     },
     {
@@ -3565,89 +3317,89 @@
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Frust-cheats.org%2Fterms%2F&amp;text=Terms%20of%20service%20%7C%20Purchase%20and%20refund%20rules",
+      "text": "Tweet “[Terms page title] for this website” on X",
+      "normalized": "tweet “[terms page title] for this website” on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;text=%5BTerms%20page%20title%5D%20for%20this%20website",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frust-cheats.org%2Fterms%2F",
+      "text": "Post “[Terms page title] for this website” on Facebook",
+      "normalized": "post “[terms page title] for this website” on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.com%2Fterms%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Frust-cheats.org%2Fterms%2F&amp;text=Terms%20of%20service%20%7C%20Purchase%20and%20refund%20rules",
+      "text": "Send “[Terms page title] for this website” on Telegram",
+      "normalized": "send “[terms page title] for this website” on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;text=%5BTerms%20page%20title%5D%20for%20this%20website",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Frust-cheats.org%2Fterms%2F&amp;title=Terms%20of%20service%20%7C%20Purchase%20and%20refund%20rules",
+      "text": "Submit “[Terms page title] for this website” on Reddit",
+      "normalized": "submit “[terms page title] for this website” on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fexample.com%2Fterms%2F&amp;title=%5BTerms%20page%20title%5D%20for%20this%20website",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Terms%20of%20service%20%7C%20Purchase%20and%20refund%20rules%20https%3A%2F%2Frust-cheats.org%2Fterms%2F",
+      "text": "Forward “[Terms page title] for this website” on WhatsApp",
+      "normalized": "forward “[terms page title] for this website” on whatsapp",
+      "href": "https://wa.me/?text=%5BTerms%20page%20title%5D%20for%20this%20website%20https%3A%2F%2Fexample.com%2Fterms%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "rust-cheats.org site footer",
-      "normalized": "rust-cheats.org site footer",
+      "text": "[Site name] site footer",
+      "normalized": "[site name] site footer",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/rust-esp-cheats/",
+      "text": "Player ESP",
+      "normalized": "player esp",
+      "href": "/r6-esp/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/rust-aimbot/",
+      "text": "Aim settings",
+      "normalized": "aim settings",
+      "href": "/r6-aimbot/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/rust-cheat-price/",
+      "text": "Plan prices",
+      "normalized": "plan prices",
+      "href": "/r6-cheat-pricing/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma-for-rust/",
+      "text": "DMA layer",
+      "normalized": "dma layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Review",
-      "normalized": "review",
-      "href": "/rust-cheats-review/",
+      "text": "Spoofer listing",
+      "normalized": "spoofer listing",
+      "href": "/hwid-spoofer/",
       "rel": ""
     },
     {
@@ -3669,9 +3421,9 @@
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Cloud DMA guide",
-      "normalized": "cloud dma guide",
-      "href": "/cloud-dma-for-rust/",
+      "text": "Single-PC layer",
+      "normalized": "single-pc layer",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {

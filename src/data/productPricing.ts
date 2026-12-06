@@ -1,9 +1,8 @@
 /**
- * Listed prices mirrored from Zadeyo product pages (display only).
- * Plan / duration is chosen on Zadeyo — this site only chooses product.
+ * Placeholder prices. Plan length is chosen at checkout, not on this site.
  */
 
-export const MONTHLY_ACCESS_DAYS = 30;
+export const MONTHLY_ACCESS_DAYS = 31;
 
 export type ProductPlanId = 'monthly' | 'lifetime' | 'onetime';
 
@@ -14,11 +13,14 @@ export interface ListedPrice {
 
 export const LISTED_PRODUCT_PRICES: Record<string, ListedPrice[]> = {
   'main-product': [
-    { label: '30 days', priceUsd: 35 },
+    { label: '31 days', priceUsd: 35 },
     { label: 'Lifetime', priceUsd: 150 },
   ],
-  'cloud-dma': [{ label: 'Unlimited', priceUsd: 50 }],
-  'hwid-spoofer': [{ label: 'Unlimited', priceUsd: 150 }],
+  'cloud-dma': [{ label: 'Lifetime', priceUsd: 50 }],
+  'hwid-spoofer': [
+    { label: '31 days', priceUsd: 50 },
+    { label: 'Lifetime', priceUsd: 150 },
+  ],
 };
 
 export interface ProductPlan {
@@ -40,7 +42,7 @@ export function fromPriceUsd(productSlug: string): number {
 
 export function priceSummary(productSlug: string): string {
   return listedPrices(productSlug)
-    .map((row) => `${row.label} $${row.priceUsd}`)
+    .map((row) => (row.priceUsd <= 0 ? `${row.label} [Price]` : `${row.label} $${row.priceUsd}`))
     .join(' · ');
 }
 

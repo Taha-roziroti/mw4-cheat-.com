@@ -19,7 +19,7 @@ const AUDIT_ROUTES = new Set([
 
 const STATIC_IMAGE_MANIFESTS = [
   path.join(root, 'src/data/showcaseImages.ts'),
-  path.join(root, 'content/pages/cloud-dma-for-rust.md'),
+  path.join(root, 'content/pages/cloud-dma.md'),
 ];
 
 function readHtml(route) {

@@ -1,0 +1,26 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description =
+  'Review the listed R6 aimbot controls, including FOV, smoothness, hitbox selection, and target-line settings for Rainbow Six Siege.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'R6 Aimbot Features and Settings',
+    description,
+    url: '/r6-aimbot/',
+    datePublished: '2026-12-06',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/r6-aimbot/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'R6 aimbot', path: '/r6-aimbot/' },
+  ]}
+  extraJsonLd={extraJsonLd}
+/>

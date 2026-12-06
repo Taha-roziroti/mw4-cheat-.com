@@ -120,21 +120,27 @@ function checkPage(route) {
     errors.push(`${route}: missing WebSite JSON-LD`);
   }
 
-  const productRoutes = new Set(['/', '/rust-cheat-price/', '/cloud-dma-for-rust/']);
+  const productRoutes = new Set(['/', '/cloud-dma/']);
   const hasProduct = html.includes('"@type":"Product"') || html.includes('"@type": "Product"');
   if (hasProduct && !productRoutes.has(route)) {
-    errors.push(`${route}: Product JSON-LD is only used on the homepage, pricing, and Cloud DMA pages`);
+    errors.push(`${route}: Product JSON-LD is only used on the homepage and Cloud DMA page`);
   }
   if (!hasProduct && productRoutes.has(route)) {
     errors.push(`${route}: missing Product JSON-LD`);
   }
-  const offerRoutes = new Set(['/', '/rust-cheat-price/', '/cloud-dma-for-rust/']);
+  const offerRoutes = new Set(['/', '/cloud-dma/']);
   const hasOffer = html.includes('"@type":"Offer"') || html.includes('"@type": "Offer"');
   if (hasOffer && !offerRoutes.has(route)) {
-    errors.push(`${route}: Offer JSON-LD is only used where a published price exists`);
+    errors.push(`${route}: Offer JSON-LD is only used on the homepage and Cloud DMA page`);
   }
   if (html.includes('"@type":"Review"') || html.includes('"@type": "Review"')) {
     errors.push(`${route}: Review JSON-LD is not used without a genuine attributable review`);
+  }
+  if (html.includes('AggregateOffer')) {
+    errors.push(`${route}: AggregateOffer JSON-LD is not used`);
+  }
+  if (html.includes('"@type":"HowTo"') || html.includes('"@type": "HowTo"')) {
+    errors.push(`${route}: HowTo JSON-LD is not used`);
   }
 
   const productFaqRoutes = new Set();

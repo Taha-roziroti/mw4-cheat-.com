@@ -1,0 +1,28 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description =
+  "Review Zadeyo's Cloud DMA software, including the $50 lifetime listing, the single-PC Hyper-V setup, and stated Windows requirements.";
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'Cloud DMA Software: Single-PC Setup',
+    description,
+    url: '/cloud-dma/',
+    datePublished: '2026-12-06',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/cloud-dma/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Cloud DMA', path: '/cloud-dma/' },
+  ]}
+  checkoutProduct="cloud-dma"
+  showAdditionalCosts
+  extraJsonLd={extraJsonLd}
+/>

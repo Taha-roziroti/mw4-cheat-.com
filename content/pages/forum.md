@@ -1,35 +1,28 @@
 ---
-title: "Rust Community Forum | Discussions"
-seo_title: "Rust Community Forum | Discussions"
-description: "Rust discussion area for product-related topics and community conversations."
+title: "[Forum page title] for discussions"
+seo_title: "[Forum page title] for discussions"
+description: "[Forum meta description] Placeholder summary for the Forum page. Replace this sentence with the real page summary before launch."
 slug: "/forum/"
 ---
 
-# Rust Community Forum
+# [Forum page title]
 
-This is the forum area for rust-cheats.org.
+[Section paragraph] This Forum page placeholder introduces the opening section and keeps the first paragraph in place. Replace this paragraph with the new Forum page summary before launch. The page layout, buttons, and image slot stay ready for that copy.
 
-Connect the forum component or discussion platform here.
+## [Section heading 1]
 
-[NEEDS INFO: Specify the forum platform, embed or integration used by the website.]
+[Section paragraph] Forum page section 1 is a placeholder paragraph that keeps this heading from sitting above an empty gap. Replace this sentence with the new Forum page notes before launch day.
 
-## Forum access and posting
+## [Section heading 2]
 
-[NEEDS INFO: Confirm whether visitors can browse without an account, how registration works, and who can create discussions or replies.]
+[Section paragraph] Forum page section 2 is a placeholder paragraph that keeps this heading from sitting above an empty gap. Replace this sentence with the new Forum page notes before launch day.
 
-## Discussion categories
+## [Section heading 3]
 
-[NEEDS INFO: Confirm the forum categories and whether separate sections will be created for Rust ESP, aimbot, weapon settings, product setup and general discussion.]
+[Section paragraph] Forum page section 3 is a placeholder paragraph that keeps this heading from sitting above an empty gap. Replace this sentence with the new Forum page notes before launch day.
 
-## Community guidelines
+## [Section heading 4]
 
-[NEEDS INFO: Provide the posting rules, moderation process, reporting method and any account requirements.]
+[Section paragraph] Forum page section 4 is a placeholder paragraph that keeps this heading from sitting above an empty gap. Replace this sentence with the new Forum page notes before launch day.
 
-## Product information
-
-Visitors looking for product information can read the [Rust feature and product pages](/).
-
-For short answers about product settings and access, visit the [Rust product question page](/faq/).
-
-The [feature and configuration review](/rust-cheats-review/) covers the listed product settings, updates and support information.
-
+See the [Forum to FAQ link](/faq/).

@@ -15,8 +15,7 @@ export const TITLE_PREFIX = PLACEHOLDER_COPY.title;
 
 export const PRODUCT_ID = `${SITE_URL}/#product`;
 
-export const SITE_PURPOSE =
-  'Independent affiliate notes on Rust cheat software for Windows PC. Not affiliated with Facepunch Studios.';
+export const SITE_PURPOSE = '[Site description]';
 
 export const SITE_ABOUT = ['Product guides', 'Feature pages', 'Checkout paths', 'Support', 'Windows PC'] as const;
 
@@ -27,14 +26,13 @@ export const LISTED_PRICES = {
 } as const;
 
 export const SEO_ROUTE_INTENTS: Record<string, string> = {
-  '/': 'rust cheats',
-  '/rust-esp-cheats/': 'rust esp cheats',
-  '/rust-aimbot/': 'rust aimbot',
-  '/rust-no-recoil/': 'rust no recoil cheat',
-  '/rust-cheat-price/': 'rust cheat price',
-  '/cloud-dma-for-rust/': 'cloud dma for rust',
-  '/rust-hwid-spoofer/': 'rust hwid spoofer',
-  '/rust-cheats-review/': 'rust cheats review',
+  '/': 'Rainbow Six Siege cheats',
+  '/r6-esp/': 'R6 ESP cheat',
+  '/r6-aimbot/': 'R6 aimbot',
+  '/r6-cheat-pricing/': 'Rainbow Six Siege cheat price',
+  '/cloud-dma/': 'Cloud DMA software',
+  '/hwid-spoofer/': 'R6 HWID spoofer',
+  '/r6-cheat-requirements/': 'R6 cheat setup requirements',
 };
 
 export { INDEXABLE_MONEY_ROUTES } from '../../config/site.mjs';
@@ -43,14 +41,13 @@ const og = (file: string) => `/og/${file}`;
 
 export const OG_IMAGES: Record<string, string> = {
   '/': og('home.jpg'),
-  '/rust-cheat-price/': og('pricing.jpg'),
-  '/rust-esp-cheats/': og('default.jpg'),
-  '/rust-aimbot/': og('default.jpg'),
-  '/rust-no-recoil/': og('default.jpg'),
-  '/rust-cheats-review/': og('default.jpg'),
-  '/rust-hwid-spoofer/': og('default.jpg'),
+  '/r6-cheat-pricing/': og('pricing.jpg'),
+  '/r6-esp/': og('default.jpg'),
+  '/r6-aimbot/': og('default.jpg'),
+  '/r6-cheat-requirements/': og('requirements.jpg'),
+  '/hwid-spoofer/': og('default.jpg'),
   '/trainer-alternatives/': og('default.jpg'),
-  '/cloud-dma-for-rust/': og('cloud-dma.jpg'),
+  '/cloud-dma/': og('cloud-dma.jpg'),
   '/faq/': og('faq.jpg'),
   '/guides/system-requirements/': og('requirements.jpg'),
   '/guides/cloud-dma-setup/': og('cloud-dma-setup.jpg'),
@@ -70,20 +67,14 @@ export const SITEMAP_IMAGES = buildSitemapImages(SITE_URL) as Record<string, { l
 export const KEYWORD_REDIRECTS: [string, string][] = [
   ['/contact', '/support/'],
   ['/contact/', '/support/'],
-  ['/hwid-spoofer', '/rust-hwid-spoofer/'],
-  ['/hwid-spoofer/', '/rust-hwid-spoofer/'],
   ['/blog', '/'],
   ['/blog/', '/'],
-  ['/cloud-dma-setup', '/cloud-dma-for-rust/'],
-  ['/cloud-dma-setup/', '/cloud-dma-for-rust/'],
-  ['/guides/cloud-dma-setup', '/cloud-dma-for-rust/'],
-  ['/guides/cloud-dma-setup/', '/cloud-dma-for-rust/'],
-  ['/guides/system-requirements', '/cloud-dma-for-rust/'],
-  ['/guides/system-requirements/', '/cloud-dma-for-rust/'],
-  ['/enshrouded-esp', '/rust-esp-cheats/'],
-  ['/enshrouded-esp/', '/rust-esp-cheats/'],
-  ['/enshrouded-aimbot', '/rust-aimbot/'],
-  ['/enshrouded-aimbot/', '/rust-aimbot/'],
+  ['/cloud-dma-setup', '/cloud-dma/'],
+  ['/cloud-dma-setup/', '/cloud-dma/'],
+  ['/guides/cloud-dma-setup', '/cloud-dma/'],
+  ['/guides/cloud-dma-setup/', '/cloud-dma/'],
+  ['/guides/system-requirements', '/r6-cheat-requirements/'],
+  ['/guides/system-requirements/', '/r6-cheat-requirements/'],
   ['/sitemap-index.xml', '/sitemap.xml'],
   ['/sitemap-0.xml', '/sitemap.xml'],
 ];

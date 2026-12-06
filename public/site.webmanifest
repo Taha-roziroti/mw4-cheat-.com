@@ -1,7 +1,7 @@
 {
-  "name": "rust-cheats.org",
-  "short_name": "rust-cheats.org",
-  "description": "Independent affiliate notes on Rust cheat software for Windows PC.",
+  "name": "[Site name]",
+  "short_name": "[Site name]",
+  "description": "[Site description]",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f0f14",

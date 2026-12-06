@@ -15,11 +15,11 @@ const base = `http://127.0.0.1:${port}`;
 
 const TEMPLATES = [
   { name: 'home', path: '/' },
-  { name: 'pricing', path: '/rust-cheat-price/' },
-  { name: 'aim', path: '/rust-aimbot/' },
-  { name: 'features', path: '/rust-esp-cheats/' },
-  { name: 'cloud-dma', path: '/cloud-dma-for-rust/' },
-  { name: 'requirements', path: '/cloud-dma-for-rust/' },
+  { name: 'pricing', path: '/pricing/' },
+  { name: 'aim', path: '/aimbot/' },
+  { name: 'features', path: '/esp/' },
+  { name: 'cloud-dma', path: '/cloud-dma/' },
+  { name: 'requirements', path: '/cloud-dma/' },
   { name: '404', path: '/404.html' },
 ];
 

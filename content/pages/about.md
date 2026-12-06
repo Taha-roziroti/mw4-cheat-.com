@@ -1,21 +1,20 @@
 ---
-title: "About rust-cheats.org | Product Information"
-description: "Learn what rust-cheats.org covers: listed Rust cheat features, published prices, and Cloud DMA setup notes for PC."
+title: "About this Rainbow Six Siege listing"
+seo_title: "About this Rainbow Six Siege listing"
+description: "This site lists Zadeyo's Rainbow Six Siege features, access prices, Cloud DMA, and the HWID spoofer. It is not the game publisher."
 slug: "/about/"
 ---
 
-# About This Site
+# About this listing
 
-rust-cheats.org is a US-English affiliate website focused on the listed Rust cheat products for Windows PC.
+This site publishes the feature names, access prices, and PC notes taken from Zadeyo's Rainbow Six Siege, Cloud DMA, and HWID spoofer pages. It does not sell the game and it is not Ubisoft.
 
-The site organizes supplier information into dedicated pages so visitors can review features, prices, and Cloud DMA requirements before checkout.
+## What is listed
 
-## What You'll Find Here
+The public pages cover player and gadget ESP, aimbot controls, the two Siege access prices, the separate Cloud DMA price, and the spoofer's BattlEye list. Prices that were not printed on those pages stay marked as missing.
 
-The [ESP page](/rust-esp-cheats/) covers player and world visibility options. The [pricing page](/rust-cheat-price/) shows published access prices and separate Cloud DMA costs. The [review page](/rust-cheats-review/) summarizes the listing without star ratings.
+## Who to contact
 
-There is also a [forum page](/forum/) for community discussion destinations linked from this site.
+Order questions go to the support page. This site does not handle the vendor checkout itself.
 
-## Product Information
-
-Content on rust-cheats.org follows the supplied Rust product listing and related Zadeyo pages. Affiliate links can earn a commission. This site is not affiliated with Facepunch Studios.
+See the [order questions on support](/support/).

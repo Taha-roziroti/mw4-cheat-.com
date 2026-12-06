@@ -1,6 +1,6 @@
 import { CHECKOUT_URLS } from './checkout-redirects.mjs';
 
-/** Zadeyo product URLs. Duration is chosen on Zadeyo, not on this site. */
+/** Checkout targets. Duration is chosen on the partner page, not on this site. */
 export const CHECKOUT = CHECKOUT_URLS;
 
 export type CheckoutProduct = keyof typeof CHECKOUT;
@@ -18,7 +18,7 @@ export const CHECKOUT_SLUG_TO_PRODUCT = Object.fromEntries(
   Object.entries(CHECKOUT_SLUGS).map(([product, slug]) => [slug, product as CheckoutProduct]),
 ) as Record<string, CheckoutProduct>;
 
-/** Final Zadeyo URL for one product. Duration is chosen on that page, not here. */
+/** Final checkout URL for one product. Duration is chosen on that page, not here. */
 export function checkoutPath(product: CheckoutProduct = 'mainProduct'): string {
   return CHECKOUT[product] ?? CHECKOUT.mainProduct;
 }
@@ -75,10 +75,6 @@ export function resolveCheckoutHref(href: string): string {
     }
   }
 
-  // Legacy / encoded product paths → internal checkout
-  if (href.includes('%2Fproducts%2Frust') || href.includes('/products/rust')) {
-    return checkoutPath('mainProduct');
-  }
   if (href.includes('%2Fproducts%2Fcloud-dma') || href.includes('/products/cloud-dma')) {
     return checkoutPath('cloudDma');
   }

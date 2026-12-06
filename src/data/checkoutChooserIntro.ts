@@ -1,17 +1,15 @@
-/** Unique chooser copy per route — kept under 90 characters so it is not a duplicate-paragraph check. */
+/** Short chooser copy keyed by page slug. */
 
-const DEFAULT = 'Pick a licence below. The amount is confirmed at checkout.';
+export const GO_CHECKOUT_INTRO = '[Checkout intro]';
 
 export const CHECKOUT_CHOOSER_INTRO: Record<string, string> = {
-  '/rust-cheat-price/': 'Pricing page. Licence cost and Cloud DMA cost are separate.',
-  '/rust-esp-cheats/': 'ESP page. Pick a product, then finish checkout on the partner site.',
-  '/rust-aimbot/': 'Aimbot page. Pick a product, then finish checkout on the partner site.',
-  '/rust-no-recoil/': 'Weapon page. Pick a product, then finish checkout on the partner site.',
-  '/rust-cheats-review/': 'Review page. No star rating and no customer quotes are claimed.',
+  '/r6-cheat-pricing/': 'Choose Siege access, Cloud DMA, or the HWID spoofer. Duration is chosen on the vendor page.',
+  '/r6-esp/': 'The ESP listing is part of Siege access. Cloud DMA and the spoofer are separate products.',
+  '/r6-aimbot/': 'The aimbot rows are part of Siege access. Cloud DMA and the spoofer are separate products.',
+  '/r6-cheat-requirements/': 'These notes are requirements only. Pick a product here if you continue to checkout.',
 };
 
-export function checkoutChooserIntroForSlug(slug: string): string {
-  return CHECKOUT_CHOOSER_INTRO[slug] ?? DEFAULT;
+export function checkoutChooserIntroForSlug(slug: string): string | undefined {
+  const key = slug.endsWith('/') ? slug : `${slug}/`;
+  return CHECKOUT_CHOOSER_INTRO[key];
 }
-
-export const GO_CHECKOUT_INTRO = 'Checkout hand-off. The supplier total is the binding amount.';

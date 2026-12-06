@@ -14,7 +14,7 @@ const { product, class: className } = Astro.props;
 
 const catalog: Record<CheckoutProductId, { label: string; detail: string }> = {
   'main-product': {
-    label: 'Rust cheats',
+    label: 'Main plan',
     detail: priceSummary('main-product'),
   },
   'cloud-dma': {
@@ -29,7 +29,7 @@ const catalog: Record<CheckoutProductId, { label: string; detail: string }> = {
 
 const meta = catalog[product];
 const listed = fromPriceUsd(product);
-const multiPrice = product === 'main-product';
+const multiPrice = priceSummary(product).includes('·');
 const price =
   listed > 0
     ? multiPrice

@@ -59,19 +59,19 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
   }
 
   if (
-    path === '/rust-cheat-price/' ||
-    path === '/rust-esp-cheats/' ||
-    path === '/rust-aimbot/' ||
-    path === '/rust-no-recoil/' ||
-    path === '/cloud-dma-for-rust/' ||
-    path === '/rust-hwid-spoofer/'
+    path === '/r6-cheat-pricing/' ||
+    path === '/r6-esp/' ||
+    path === '/r6-aimbot/' ||
+    path === '/r6-cheat-requirements/' ||
+    path === '/cloud-dma/' ||
+    path === '/hwid-spoofer/'
   ) {
     item.priority = 0.9;
     item.changefreq = 'weekly';
     return item;
   }
 
-  if (path === '/rust-cheats-review/' || path === '/trainer-alternatives/') {
+  if (path === '/review/' || path === '/trainer-alternatives/') {
     item.priority = 0.8;
     item.changefreq = 'monthly';
     return item;

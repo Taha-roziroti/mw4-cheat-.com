@@ -27,20 +27,15 @@
     "chargeback",
     "reqs",
     "resends",
-    "Facepunch",
-    "GREENWARD",
-    "Zadeyo",
     "aimbot",
     "Aimbot",
-    "playtests",
-    "Eoka",
-    "Fullbright",
-    "Spiderman",
-    "Flyhack",
-    "AdminFlag",
-    "Samsite",
-    "Longneck",
-    "Shortneck"
+    "Zadeyo",
+    "Zadeyo's",
+    "GREENWARD",
+    "hitbox",
+    "Hitbox",
+    "Finka",
+    "BattlEye"
   ],
   "ignorePaths": ["dist/**", "node_modules/**", "audit/**", "public/**"]
 }

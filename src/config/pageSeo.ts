@@ -10,78 +10,74 @@ export interface PageSeoEntry {
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Rust Cheats for PC | ESP, Aimbot & Features',
+    title: 'Rainbow Six Siege Cheats for PC | R6 Features',
     description:
-      'Explore rust cheats for PC with ESP, aimbot, weapon options, configuration controls, and available access plans.',
+      "Review Zadeyo's Rainbow Six Siege cheats for PC, including listed player ESP, gadget ESP, aimbot, and access plans.",
   },
-  '/rust-esp-cheats/': {
-    title: 'Rust ESP Cheats | Player, Loot & World ESP',
+  '/r6-esp/': {
+    title: 'R6 ESP Cheat | Player & Gadget ESP Options',
     description:
-      'Explore Rust ESP cheats for players, animals, resources, collectables, traps, stashes, and vehicles listed in the product.',
+      'Explore the listed R6 ESP cheat options, including player details, skeleton styles, boxes, snaplines, and gadget indicators.',
   },
-  '/rust-aimbot/': {
-    title: 'Rust Aimbot | FOV, Smoothing & Aim Options',
+  '/r6-aimbot/': {
+    title: 'R6 Aimbot | FOV, Smoothness & Hitbox Settings',
     description:
-      'Review the listed Rust aimbot settings, including FOV, smoothing, custom aim-bone selection and activation keys.',
+      'Review the listed R6 aimbot controls, including FOV, smoothness, hitbox selection, and target-line settings for Rainbow Six Siege.',
   },
-  '/rust-no-recoil/': {
-    title: 'Rust No Recoil Cheat | Weapon Control Options',
+  '/r6-cheat-pricing/': {
+    title: 'Rainbow Six Siege Cheat Price | Plans & Add-ons',
     description:
-      'Explore the Rust no recoil cheat weapon settings for yaw, pitch, sway, spread, rapid fire and other listed options.',
+      "Compare the Rainbow Six Siege cheat price with Zadeyo's listed HWID spoofer and Cloud DMA prices, including separate purchases.",
   },
-  '/rust-cheat-price/': {
-    title: 'Rust Cheat Price | Monthly & Lifetime Plans',
+  '/cloud-dma/': {
+    title: 'Cloud DMA Software | Single-PC Setup & Price',
     description:
-      'Compare Rust cheat price options for monthly and lifetime plans, plus listed Cloud DMA and HWID spoofer plan prices.',
+      "Review Zadeyo's Cloud DMA software, including the $50 lifetime listing, the single-PC Hyper-V setup, and stated Windows requirements.",
   },
-  '/cloud-dma-for-rust/': {
-    title: 'Cloud DMA for Rust | Setup & PC Requirements',
+  '/hwid-spoofer/': {
+    title: 'R6 HWID Spoofer | BattlEye Support Listing',
     description:
-      'Read about Cloud DMA for Rust, its Hyper-V setup, Windows requirements, virtualization settings and listed components.',
+      'Review the R6 HWID spoofer listing, including BattlEye support names, the cleaner-included hardware spoofer, and access plans from Zadeyo.',
   },
-  '/rust-hwid-spoofer/': {
-    title: 'Rust HWID Spoofer | EAC Compatibility Details',
+  '/r6-cheat-requirements/': {
+    title: 'R6 Cheat Setup Requirements | Windows & Hyper-V',
     description:
-      'Check the Rust HWID spoofer compatibility entry, included cleaner, supported Windows versions, and access plans.',
-  },
-  '/rust-cheats-review/': {
-    title: 'Rust Cheats Review | Features & Pricing',
-    description:
-      'Rust cheats review of listed configuration options, miscellaneous settings, product updates, and support information.',
+      'Check the R6 cheat setup requirements, including listed Windows, security, virtualization, and memory needs for Siege and Cloud DMA.',
   },
   '/faq/': {
-    title: 'Rust Product FAQ | Features & Setup',
+    title: '[FAQ page title] for common questions',
     description:
-      'Find answers about Rust product features, system requirements, access plans, updates and support.',
+      '[FAQ meta description] Placeholder summary for the FAQ page. Replace this sentence with the real page summary before launch.',
   },
   '/support/': {
-    title: 'Support | Orders and product setup help',
+    title: '[Support page title] for visitor help',
     description:
-      'Support pages for Rust product checkout links, Cloud DMA setup articles, and email routing for order questions.',
+      '[Support meta description] Placeholder summary for the Support page. Replace this sentence with the real summary before launch.',
   },
   '/about/': {
-    title: 'About | Publisher disclosure',
+    title: '[About page title] for this website',
     description:
-      'Who publishes rust-cheats.org, which pages are affiliate product notes, and where product screenshots appear.',
+      '[About meta description] Placeholder summary for the About page. Replace this sentence with the real page summary before launch.',
   },
   '/privacy/': {
-    title: 'Privacy policy | Site data use rules',
+    title: '[Privacy page title] for this website',
     description:
-      'Privacy policy covering analytics, support email, affiliate cookies, and visitor data handling on rust-cheats.org.',
+      '[Privacy meta description] Placeholder summary for the Privacy page. Replace this sentence with the real summary before launch.',
   },
   '/terms/': {
-    title: 'Terms of service | Purchase and refund rules',
+    title: '[Terms page title] for this website',
     description:
-      'Terms for visitors using the guides and checkout bridges. The vendor license and refund rules govern payment after checkout.',
+      '[Terms meta description] Placeholder summary for the Terms page. Replace this sentence with the real summary before launch.',
   },
   '/forum/': {
-    title: 'Rust Community Forum | Discussions',
-    description: 'Rust discussion area for product-related topics and community conversations.',
+    title: '[Forum page title] for discussions',
+    description:
+      '[Forum meta description] Placeholder summary for the Forum page. Replace this sentence with the real page summary before launch.',
   },
   '/trainer-alternatives/': {
-    title: 'Trainer alternatives | Paid vs free tools',
+    title: '[Alternatives page title] placeholder',
     description:
-      'Compare the paid Rust product listing with free trainer-style tools and what each path typically covers.',
+      '[Alternatives meta description] Placeholder summary for the Alternatives page. Replace this sentence with the real page summary before launch.',
   },
 };
 

@@ -1,0 +1,26 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description =
+  'Explore the listed R6 ESP cheat options, including player details, skeleton styles, boxes, snaplines, and gadget indicators.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'R6 ESP Cheat Features',
+    description,
+    url: '/r6-esp/',
+    datePublished: '2026-12-06',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/r6-esp/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'R6 ESP', path: '/r6-esp/' },
+  ]}
+  extraJsonLd={extraJsonLd}
+/>

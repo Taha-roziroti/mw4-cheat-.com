@@ -79,7 +79,6 @@ function resolveInternalHref(href) {
 }
 
 const REDIRECT_ONLY = new Set([
-  '/hwid-spoofer/',
   '/cheats/',
   '/blog/',
   '/contact/',
@@ -164,7 +163,8 @@ function auditPage(route, html, file) {
 
   if (AUDIT_HTML_ROUTES.has(route)) {
     const main = html.match(/<main[\s\S]*?<\/main>/i)?.[0] ?? html;
-    if (/\bplaceholder\b/i.test(main)) {
+    const visible = main.replace(/<[^>]+>/g, ' ');
+    if (/\bplaceholder\b/i.test(visible)) {
       fail('hygiene', `${route}: visible "placeholder" in main content`);
     }
   }

@@ -2,11 +2,11 @@
 export const AFFILIATE_LINK_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
 
 export const CHECKOUT_URLS = {
-  mainProduct: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frust&sf=zadeyo',
+  mainProduct: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frainbow-six-siege&sf=zadeyo',
   cloudDma: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma',
   hwidSpoofer: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer',
-  skinChanger: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frust&sf=zadeyo',
-  ugc: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frust&sf=zadeyo',
+  skinChanger: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frainbow-six-siege&sf=zadeyo',
+  ugc: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frainbow-six-siege&sf=zadeyo',
 };
 
 /** Slugs served by `src/pages/go/[slug].astro` (instant client redirect — no edge 302). */
@@ -16,6 +16,12 @@ const bridgePathSet = new Set(CHECKOUT_BRIDGE_SLUGS.map((s) => `/go/${s}/`));
 
 /** Edge / serve redirects for legacy `/go/*` paths only (bridge slugs use static HTML). */
 export const CHECKOUT_PATH_REDIRECTS = new Map([
+  ['/go/main-product', CHECKOUT_URLS.mainProduct],
+  ['/go/main-product/', CHECKOUT_URLS.mainProduct],
+  ['/go/cloud-dma', CHECKOUT_URLS.cloudDma],
+  ['/go/cloud-dma/', CHECKOUT_URLS.cloudDma],
+  ['/go/hwid-spoofer', CHECKOUT_URLS.hwidSpoofer],
+  ['/go/hwid-spoofer/', CHECKOUT_URLS.hwidSpoofer],
   ['/go/skin-changer', '/'],
   ['/go/skin-changer/', '/'],
   ['/go/ugc', '/'],
@@ -59,14 +65,12 @@ export function isCheckoutBridgePath(pathname) {
 
 export function resolveCheckoutPathRedirect(pathname, search = '') {
   const normalized = pathname.endsWith('/') ? pathname : `${pathname}/`;
-  const withoutTrailing = pathname.replace(/\/$/, '') || '/';
-
+  const withoutTrailing = pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
   const fromMap =
     CHECKOUT_PATH_REDIRECTS.get(pathname) ??
     CHECKOUT_PATH_REDIRECTS.get(normalized) ??
     CHECKOUT_PATH_REDIRECTS.get(withoutTrailing);
   if (fromMap) return mergeSearchParams(fromMap, search);
-
   return null;
 }
 

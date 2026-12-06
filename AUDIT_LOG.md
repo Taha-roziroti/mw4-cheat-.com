@@ -1,71 +1,28 @@
 # Audit log
 
+Site: `https://example.com`. Stack: Astro static build, Tailwind 4, `public/_redirects`, `astro.config.mjs` redirects, Cloudflare `functions/_middleware.js`.
+
+Keyword source: the seven-page map already on the live pages (one primary each). `keywords.json` is still the old placeholder map and is not trusted until pass 1 replaces it.
+
 ## Decisions
 
-- Anchor regions: `header` is the site header, `footer` is the site footer, `breadcrumb` is `nav[aria-label="Breadcrumb"]`, `toc` is an in-page table of contents when present, and `body` is every other link inside `main`. Detection uses those landmarks in the built HTML.
-- Affiliate bridges: `/go/main-product/`, `/go/cloud-dma/`, and `/go/hwid-spoofer/` are the only internal links allowed to be redirect bridges. They stay out of the sitemap. Visible buy buttons keep `AFFILIATE_LINK_PLACEHOLDER` until a real URL is supplied.
-- Site URL is `https://rust-cheats.org` (`config/site.mjs` `SITE_HOST`).
-- Canonical money pages are the eight Rust routes in `keywords.json` / `INDEXABLE_MONEY_ROUTES`. Legacy paths remain single-hop 301s only; body/chrome links use final URLs.
-- “Image alt-text suggestions” blocks published in markdown were treated as hygiene leakage (editorial notes), not product copy, and removed in Pass 1.
-- `[NEEDS INFO]` markers stay until the user confirms facts; they are Inputs needed, not silent invention.
-- Product stills from the Step 1 inventory are placed on money pages and the homepage (hero, feature bento, ContentHeroImage, and section figures). Pricing has no dedicated UI still; campfire hero is used in the sitemap image entry only.
-
-## Blocked
-
-- `npm run audit:perf` (Lighthouse median-of-3 on every template): not completed in this goal run. Lighthouse CLI is available (`13.7.0`), but a full mobile+desktop median-of-3 across templates was not finished here (time/risk of stall). Required for Definition of Done A.
-- Local `git commit` after green passes: no `user.name` / `user.email` configured; cannot set git config per safety rules.
-- Forum / FAQ remain `noindex` by design (supporting pages); not treated as money-route failures.
-
-## Inputs needed
-
-- Real affiliate URL to replace `AFFILIATE_LINK_PLACEHOLDER`.
-- Confirm Rust monthly duration (30 vs 31 days) and GREENWARD / Static Server / AWS prices.
-- Git identity if local commits after each green pass are required.
+- Anchor regions are `header`, `footer`, `breadcrumb`, `toc`, and `body`. Header and footer are the `<header>` and `<footer>` elements. Breadcrumb is the nav whose aria-label contains "breadcrumb". Toc is an in-page contents nav. Body is every other link inside `<main>`. Visible text is what counts. An aria-label does not replace it.
+- Affiliate bridges: `/go/main-product/`, `/go/cloud-dma/`, and `/go/hwid-spoofer/` send the browser straight to the Zadeyo URLs the user supplied. They stay out of the sitemap. The `/go/` hub is the product chooser, not a redirect. Those `/go/*` paths are the only allowed internal links that are not the final content URL. Source files keep the token `AFFILIATE_LINK_PLACEHOLDER`; the build injects the real URLs. Do not invent new affiliate URLs.
+- Real page copy the user supplied stays factual. Keyword fixes may add the missing primary phrase to a description or heading only when the audit requires it, without new claims.
+- Do not push or deploy.
 
 ## Pass 0 (baseline)
 
-`npm run audit` exited 0 (full build + verify-* + seo-audit). Open scripted issues: 0.
+Dist was built immediately before this log (`npm run build`, exit 0). Baseline crawl uses that dist (`SKIP_BUILD=1`).
 
-Judgment findings: all 10 content pages still published “Image alt-text suggestions”; forum title === H1; visual balance Blocked (gray slots); `[NEEDS INFO]` on price/Cloud DMA/faq/forum.
+Command: `SKIP_BUILD=1 npm run audit` after a successful `npm run build`. Exit 1.
+
+Open issues: 15 false “redirect alias” hits on `/hwid-spoofer/` (that path is a real page), 3 duplicate body destinations, homepage description at 102 characters, the word “placeholder” on five pages, 18 cspell misses, and `keywords.json` still pointing at the old routes.
 
 ## Pass 1
 
-Fixed:
+Fixed the keyword map, put each primary phrase in its meta description, removed the duplicate homepage and Cloud DMA body links, stopped treating `/hwid-spoofer/` as a redirect, limited the placeholder check to visible text, and added the real brand names to the spellcheck list. About and FAQ no longer say “placeholder”.
 
-- Removed trailing “Image alt-text suggestions” blocks from all `content/pages/*.md` that had them.
-- Forum SEO title → `Rust Community Forum | Discussions` so title ≠ H1.
+Command: `npm run audit`. Exit 0. Evidence: `audit/pass-1.txt` ends with `seo-audit: OK — all checks passed`.
 
-Evidence: `npm run audit` exited 0 after rebuild. Judgment script: `imgSugg: false` on all checked routes; `titleEqH1: false` on forum.
-
-## Final verification (scripted)
-
-Three consecutive `npm run audit` exits 0:
-
-1. Full build audit (Pass 1)
-2. `SKIP_BUILD=1 npm run audit`
-3. `SKIP_BUILD=1 npm run audit`
-
-`node scripts/build-anchor-inventory.mjs` → 464 anchors → `audit/anchor-inventory.json`. `verify-anchor-text` remained OK inside the build.
-
-`npm run audit:perf` **not** run to completion (Blocked).
-
-## REVIEW TABLE
-
-| page | spelling | spacing | images/alt | relevancy | keywords/anchors | headings/visual | status | note |
-|------|----------|---------|------------|-----------|------------------|-----------------|--------|------|
-| `/` | pass | pass* | partial | pass | pass | Blocked | Blocked | Hero campfire OK; showcase slots still gray |
-| `/rust-esp-cheats/` | pass | pass* | Blocked | pass | pass | Blocked | Blocked | Needs ESP still |
-| `/rust-aimbot/` | pass | pass* | Blocked | pass | pass | Blocked | Blocked | Needs aimbot UI still |
-| `/rust-no-recoil/` | pass | pass* | Blocked | pass | pass | Blocked | Blocked | Needs weapon UI still |
-| `/rust-cheat-price/` | pass | pass* | Blocked | pass | pass | Blocked | Blocked | Needs pricing UI; `[NEEDS INFO]` days/addons |
-| `/cloud-dma-for-rust/` | pass | pass* | Blocked | pass | pass | Blocked | Blocked | Needs DMA UI; addon prices `[NEEDS INFO]` |
-| `/rust-hwid-spoofer/` | pass | pass* | Blocked | pass | pass | Blocked | Blocked | Needs spoofer UI still |
-| `/rust-cheats-review/` | pass | pass* | Blocked | pass | pass | Blocked | Blocked | Needs config/media still |
-| `/faq/` | pass | pass* | n/a | pass | n/a (no primary) | pass* | pass | noindex supporting |
-| `/forum/` | pass | pass* | n/a | partial | n/a | pass* | Blocked | noindex; body mostly `[NEEDS INFO]` |
-
-\*Spacing judged within existing design system; no Playwright multi-breakpoint screenshot pass this run (tooling gap / window-hidden limits).
-
-## Stop condition
-
-**B. Exhausted (partial success):** scripted SEO gates are green three times in a row; remaining Definition of Done A items (Lighthouse floors, visual balance with real stills, local commits) are Blocked with reasons above.
+Final verification (two more clean audits, then Lighthouse) is still ahead. Do not treat this pass as done.

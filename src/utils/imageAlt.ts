@@ -4,8 +4,7 @@ import { PLACEHOLDER_COPY } from '../data/placeholders';
 
 export const SITE_LOGO_ALT = `${PLACEHOLDER_COPY.siteName} logo`;
 
-export const HERO_BACKGROUND_ALT =
-  'Shirtless Rust character in burlap pants standing beside a campfire in a dark forest at night, with the Rust logo in the corner.';
+export const HERO_BACKGROUND_ALT = '[Image description]';
 
 export function blogFeaturedImageAlt(title: string): string {
   const cleaned = title.replace(/\s+/g, ' ').trim();

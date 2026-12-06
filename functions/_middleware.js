@@ -1,6 +1,8 @@
 /**
- * Force HTTPS + apex host on Cloudflare Pages (zone Always Use HTTPS may also be on).
+ * Force HTTPS + apex host, then send product checkout paths straight to the affiliate URL.
  */
+import { resolveCheckoutPathRedirect } from '../src/config/checkout-redirects.mjs';
+
 export async function onRequest(context) {
   const url = new URL(context.request.url);
   let needsRedirect = false;
@@ -10,13 +12,18 @@ export async function onRequest(context) {
     needsRedirect = true;
   }
 
-  if (url.hostname === 'www.rust-cheats.org') {
-    url.hostname = 'rust-cheats.org';
+  if (url.hostname === 'www.example.com') {
+    url.hostname = 'example.com';
     needsRedirect = true;
   }
 
   if (needsRedirect) {
     return Response.redirect(url.toString(), 301);
+  }
+
+  const checkoutRedirect = resolveCheckoutPathRedirect(url.pathname, url.search);
+  if (checkoutRedirect) {
+    return Response.redirect(checkoutRedirect, 302);
   }
 
   return context.next();

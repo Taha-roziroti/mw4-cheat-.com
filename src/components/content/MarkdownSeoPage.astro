@@ -92,6 +92,9 @@ const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(sl
               <ContentHeroImage
                 src={previewShot.src}
                 alt={previewAlt ?? previewShot.alt}
+                width={previewShot.width}
+                height={previewShot.height}
+                priority={true}
                 class="not-prose mb-8"
               />
             ) : null}
@@ -99,7 +102,7 @@ const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(sl
             {showAdditionalCosts ? (
               <AdditionalCostsCallout
                 class="not-prose mt-8"
-                linkRequirements={!entry.body.includes('](/cloud-dma-for-rust/)')}
+                linkRequirements={!entry.body.includes('](/cloud-dma/)')}
               />
             ) : null}
             <div class="not-prose mt-8 lg:hidden">
@@ -134,6 +137,9 @@ const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(sl
               <ContentHeroImage
                 src={previewShot.src}
                 alt={previewAlt ?? previewShot.alt}
+                width={previewShot.width}
+                height={previewShot.height}
+                priority={true}
                 class="not-prose mb-8"
               />
             ) : null}
