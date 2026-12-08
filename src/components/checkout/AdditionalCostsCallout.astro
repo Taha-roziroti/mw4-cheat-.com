@@ -4,7 +4,7 @@ interface Props {
   linkRequirements?: boolean;
 }
 
-const { class: className = '' } = Astro.props;
+const { class: className = '', linkRequirements = false } = Astro.props;
 ---
 
 <aside
@@ -12,13 +12,38 @@ const { class: className = '' } = Astro.props;
   aria-labelledby="cloud-dma-additional-costs"
 >
   <h2 id="cloud-dma-additional-costs" class="text-base font-semibold text-foreground">
-    [H2 section title] Add-on costs
+  Add-on hardware and setup costs
   </h2>
-  <p class="mt-2 text-muted-foreground">[Section paragraph] Additional cost callout placeholder.</p>
+  <p class="mt-2 text-muted-foreground">
+    Cloud DMA workflows may require separate hardware, firmware, or hosting fees beyond the software license. Confirm
+    every line item on the checkout page before you pay.
+  </p>
   <ul class="mt-3 list-disc space-y-2 pl-5 text-muted-foreground">
-    <li>[List item] Add-on line one</li>
-    <li>[List item] Add-on line two</li>
-    <li>[List item] Add-on line three</li>
+    <li>DMA boards, KVM, or capture devices when your build lists them as required</li>
+    <li>Hyper-V capable Windows hosts or dedicated VMs billed by your provider</li>
+    <li>Optional priority support or extended activation windows if offered at checkout</li>
   </ul>
-  <p class="mt-3 text-muted-foreground">[Section paragraph] Requirements link placeholder note.</p>
+  {
+    linkRequirements ? (
+      <p class="mt-3 text-muted-foreground">
+        Review the{' '}
+        <a href="/blog/mw4-cheat-setup-guide/" class="text-primary underline underline-offset-2">
+          MW4 setup guide
+        </a>{' '}
+        and{' '}
+        <a href="/faq/#help-answers" class="text-primary underline underline-offset-2">
+          help center FAQ
+        </a>{' '}
+        before you purchase add-ons.
+      </p>
+    ) : (
+      <p class="mt-3 text-muted-foreground">
+        Ask in{' '}
+        <a href="/support/" class="text-primary underline underline-offset-2">
+          product support
+        </a>{' '}
+        if an add-on line item is unclear.
+      </p>
+    )
+  }
 </aside>

@@ -1,4 +1,4 @@
-const IMAGE_PLACEHOLDER = '/images/showcase/placeholder-16x9.webp';
+const IMAGE_PLACEHOLDER = '/images/gameplay/mw4-gameplay-esp-xylo.webp';
 
 /** Convert [IMAGE: ...] + Alt text lines into markdown images; leave [NEEDS INFO] intact. */
 export function preprocessMarkdownBody(body: string): string {

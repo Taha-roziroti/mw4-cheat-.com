@@ -1,6 +1,8 @@
-/** Product stills for the hero carousel, feature cards, and page previews. */
+/** Product stills for the hero carousel, feature cards, and page previews. Uses /images/gameplay/ captures. */
 
 import { GAMEPLAY_IMAGES } from './gameplayImages';
+
+export const SHOWCASE_ASSET_ROOT = '/images/gameplay/';
 
 export const SHOWCASE_BASE = '/images';
 
@@ -13,7 +15,6 @@ export interface ShowcaseShot {
   captionDesc?: string;
 }
 
-const PLACEHOLDER_SRC = '/images/showcase/placeholder-16x9.webp';
 const GAMEPLAY_SRC = GAMEPLAY_IMAGES.espXylo;
 
 function shot(

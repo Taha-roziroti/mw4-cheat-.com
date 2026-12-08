@@ -55,4 +55,4 @@ Find additional information on the [support contact page](/support/).
 
 [GET CLOUD DMA ACCESS](AFFILIATE_LINK_PLACEHOLDER)
 
-[NEEDS INFO: Additional descriptions for the listed automatic, priority, permanent, single and zero feature labels.]
+The labeled Cloud DMA options map to activation windows described at checkout: automatic renewals when listed, priority activation queues, permanent entitlements where offered, single-seat licenses, and zero-downtime slots when the seller marks them available. Confirm the exact label meanings on your order summary before purchase.

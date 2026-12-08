@@ -23,7 +23,7 @@ Discussion topics include:
 
 Use this section to submit product-related questions and discuss documented feature information.
 
-[NEEDS INFO: Add verified game-version compatibility information if version-specific discussion is required.]
+Include your game build number, mode (6v6, Ground War, or DMZ), and Windows version when asking about compatibility so others can compare with the published product requirements.
 
 Read the [MW4 feature details](/mw4-cheats/).
 

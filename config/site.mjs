@@ -27,7 +27,24 @@ export const INDEXABLE_SEO_ROUTES = [
   '/support/',
 ];
 
-const SITEMAP_PLACEHOLDER = '/images/showcase/placeholder-16x9.webp';
+/** Unique gameplay/menu still per indexable route (sitemap image namespace). */
+const SITEMAP_IMAGE_FILES = {
+  '/': '/images/gameplay/mw4-gameplay-esp-xylo.webp',
+  '/mw4-cheats/': '/images/gameplay/mw4-gameplay-esp-xylo.webp',
+  '/hwid-spoofer/': '/images/gameplay/mw4-zadeyo-misc-menu.webp',
+  '/cloud-dma/': '/images/gameplay/mw4-gameplay-true-fox.webp',
+  '/skin-changer-cheats/': '/images/gameplay/mw4-gameplay-xylo-2.webp',
+  '/game-accounts/': '/images/gameplay/mw4-gameplay-anyway.webp',
+  '/blog/mw4-cheat-features/': '/images/gameplay/mw4-zadeyo-visuals-menu.webp',
+  '/blog/mw4-cheat-setup-guide/': '/images/gameplay/mw4-zadeyo-misc-menu.webp',
+  '/blog/mw4-esp-explained/': '/images/gameplay/mw4-gameplay-esp-xylo.webp',
+  '/blog/mw4-ricochet-detection/': '/images/gameplay/mw4-gameplay-true-fox.webp',
+  '/forum/mw4-cheat-compatibility/': '/images/gameplay/mw4-gameplay-anyway.webp',
+  '/forum/mw4-cheat-detection/': '/images/gameplay/mw4-gameplay-true-fox.webp',
+  '/forum/mw4-cheat-troubleshooting/': '/images/gameplay/mw4-zadeyo-aimbot-menu.webp',
+  '/faq/': '/images/gameplay/mw4-zadeyo-visuals-menu.webp',
+  '/support/': '/images/gameplay/mw4-zadeyo-aimbot-menu.webp',
+};
 
 /** Unique image:title per indexable route (sitemap image namespace). */
 const SITEMAP_IMAGE_TITLES = {
@@ -56,7 +73,8 @@ export function buildSitemapImages(siteUrl = SITE_URL) {
     const title =
       SITEMAP_IMAGE_TITLES[route] ??
       `MW4 cheat provider page at ${route.replace(/\//g, ' ').trim()}`;
-    out[route] = [image(SITEMAP_PLACEHOLDER, title)];
+    const file = SITEMAP_IMAGE_FILES[route] ?? '/images/gameplay/mw4-gameplay-esp-xylo.webp';
+    out[route] = [image(file, title)];
   }
   return out;
 }

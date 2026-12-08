@@ -142,8 +142,8 @@ if (fs.existsSync(showcaseManifest)) {
   if (showcase.includes('placeholder.svg')) {
     errors.push('showcaseImages.ts must not reference placeholder.svg');
   }
-  if (!showcase.includes('/images/showcase/')) {
-    errors.push('showcaseImages.ts must use /images/showcase/');
+  if (!showcase.includes('/images/showcase/') && !showcase.includes('/images/gameplay/')) {
+    errors.push('showcaseImages.ts must reference /images/showcase/ or /images/gameplay/ assets');
   }
 }
 

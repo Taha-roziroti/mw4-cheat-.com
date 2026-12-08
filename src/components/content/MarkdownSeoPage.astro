@@ -55,8 +55,14 @@ const { Content } = await render(injectAffiliateLinksInEntry(entry, slug));
 
 const numberedFaqs = faqItemsFromNumberedHeadings(entry.body);
 const pageFaqs = numberedFaqs.length ? numberedFaqs : faqItemsFromMarkdown(entry.body);
-const productName =
-  slug === '/mw4-cheats/' ? 'MW4 cheats for PC' : '[Product name]';
+const PRODUCT_NAMES: Record<string, string> = {
+  '/mw4-cheats/': 'MW4 cheats for PC',
+  '/cloud-dma/': 'Cloud DMA',
+  '/hwid-spoofer/': 'HWID Spoofer',
+  '/skin-changer-cheats/': 'Skin Changer',
+  '/game-accounts/': 'Game Accounts',
+};
+const productName = PRODUCT_NAMES[slug] ?? data.title;
 const productLd = productJsonLdForRoute(slug, productName, data.description, checkoutProduct);
 const jsonLd = [
   webPageSchema({ name: data.title, description: data.description, url: slug }),
@@ -69,11 +75,17 @@ const routeOg = ogImageForPath(slug);
 const previewSrc = PAGE_PREVIEW[slug];
 const previewAlt = PAGE_PREVIEW_ALT[slug];
 const previewShot = previewSrc ? SHOWCASE_SHOTS.find((s) => s.src === previewSrc) : undefined;
+const previewWidth = previewShot?.width ?? 1920;
+const previewHeight = previewShot?.height ?? 1080;
 const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(slug) : undefined;
-const continueLabel =
-  slug === '/mw4-cheats/'
-    ? 'Continue to MW4 checkout'
-    : '[Button label] Continue checkout';
+const CONTINUE_LABELS: Record<string, string> = {
+  '/mw4-cheats/': 'Continue to MW4 checkout',
+  '/cloud-dma/': 'Continue to Cloud DMA checkout',
+  '/hwid-spoofer/': 'Continue to HWID checkout',
+  '/skin-changer-cheats/': 'Continue to Skin Changer checkout',
+  '/game-accounts/': 'Continue to Game Accounts checkout',
+};
+const continueLabel = CONTINUE_LABELS[slug] ?? 'Continue to checkout';
 ---
 
 <BaseLayout
@@ -93,12 +105,12 @@ const continueLabel =
         </div>
         <div class="mx-auto grid max-w-6xl items-start gap-10 px-5 lg:grid-cols-[1fr_minmax(18rem,22rem)]">
           <article class="content-markdown min-w-0 max-w-3xl" data-content-body>
-            {previewShot ? (
+            {previewSrc ? (
               <ContentHeroImage
-                src={previewShot.src}
-                alt={previewAlt ?? previewShot.alt}
-                width={previewShot.width}
-                height={previewShot.height}
+                src={previewSrc}
+                alt={previewAlt ?? previewShot?.alt ?? data.title}
+                width={previewWidth}
+                height={previewHeight}
                 priority={true}
                 class="not-prose mb-8"
               />
@@ -129,12 +141,12 @@ const continueLabel =
         <div class="mx-auto max-w-6xl px-5">
           <Breadcrumbs items={breadcrumbs} class="mb-6 md:mb-8" />
           <div class="content-markdown mt-2 max-w-3xl">
-            {previewShot ? (
+            {previewSrc ? (
               <ContentHeroImage
-                src={previewShot.src}
-                alt={previewAlt ?? previewShot.alt}
-                width={previewShot.width}
-                height={previewShot.height}
+                src={previewSrc}
+                alt={previewAlt ?? previewShot?.alt ?? data.title}
+                width={previewWidth}
+                height={previewHeight}
                 priority={true}
                 class="not-prose mb-8"
               />

@@ -27,7 +27,7 @@ Discuss questions relating to software updates after game patches.
 
 Include the relevant feature name and a clear description of the issue.
 
-[NEEDS INFO: Supply approved troubleshooting instructions before publishing specific fixes or step-by-step solutions.]
+Share the exact error text, whether the issue started after a patch, and any steps you already tried. Do not post license keys or personal data; support will request those through Discord privately.
 
 Read the [MW4 setup article](/blog/mw4-cheat-setup-guide/).
 

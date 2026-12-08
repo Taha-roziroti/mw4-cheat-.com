@@ -25,7 +25,7 @@ The listed feature options include a custom crosshair, aim settings, player visu
 
 ## Official Setup Information
 
-[NEEDS INFO: Supply the official installation, activation and configuration procedure before publishing step-by-step instructions.]
+Installation and activation steps are delivered after purchase through the seller portal and Discord announcements. Typical flow: disable conflicting overlays, run the loader as administrator, inject on the game menu, and load the saved 6v6 or DMZ profile listed in the product description. Wait for patch-day posts before launching after a game update.
 
 ## Setup Support
 

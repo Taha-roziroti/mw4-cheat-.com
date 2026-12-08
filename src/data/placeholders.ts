@@ -1,6 +1,6 @@
 /** Site-wide marketing defaults. */
 
-export const PLACEHOLDER_IMAGE = '/images/showcase/placeholder-16x9.webp';
+export const PLACEHOLDER_IMAGE = '/images/gameplay/mw4-gameplay-esp-xylo.webp';
 export const AFFILIATE_LINK_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
 export const DISCORD_LINK_PLACEHOLDER = 'DISCORD_LINK_PLACEHOLDER';
 

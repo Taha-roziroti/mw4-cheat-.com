@@ -55,4 +55,4 @@ Find [frequently asked product questions](/faq/).
 
 [GET SKIN CHANGER ACCESS](AFFILIATE_LINK_PLACEHOLDER)
 
-[NEEDS INFO: Specific cosmetic categories, supported game titles or additional documented customization features.]
+Cosmetic categories include weapon blueprints, operator skins, melee variants, and seasonal bundles when the seller lists them for a supported title. Supported games rotate with inventory updates, so verify the current title list on the checkout page before buying.

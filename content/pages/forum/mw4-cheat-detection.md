@@ -22,7 +22,7 @@ Discuss software updates following game patches.
 
 Use this section for clearly identified user-submitted reports and questions.
 
-[NEEDS INFO: Add the moderation policy and verified information required for publishing user detection reports.]
+Anecdotal ban reports are allowed for discussion but cannot be verified by moderators. No posts may promise undetected status, sell accounts, or harass other members. Link to the [RICOCHET guide](/blog/mw4-ricochet-detection/) for factual background.
 
 Read the [RICOCHET information article](/blog/mw4-ricochet-detection/).
 

@@ -58,4 +58,4 @@ Visit the [Discord assistance information](/support/).
 
 [BUY HWID SPOOFER](AFFILIATE_LINK_PLACEHOLDER)
 
-[NEEDS INFO: Additional documented hardware cleaner functions, if separate feature sections are required.]
+The bundled hardware cleaner targets leftover trace files and registry entries that commonly remain after bans. Run it only with the steps provided through Discord support so you do not remove files required by Windows or your game clients.

@@ -2,11 +2,12 @@
 import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
 import { guideArticleSchema } from '../../utils/schema';
 
-const description = '[Page description] Alternatives summary placeholder for this route.';
+const description =
+  'Overview of paid MW4 software versus trainer-style tools. Full feature lists live on the MW4 cheats product page.';
 
 const extraJsonLd = [
   guideArticleSchema({
-    name: '[Page title] Alternatives',
+    name: 'Trainer alternatives for MW4 PC',
     description,
     url: '/trainer-alternatives/',
     datePublished: '2026-03-20',
@@ -19,7 +20,7 @@ const extraJsonLd = [
   id="/trainer-alternatives/"
   breadcrumbs={[
     { name: 'Home', path: '/' },
-    { name: '[Breadcrumb label] Alternatives', path: '/trainer-alternatives/' },
+    { name: 'Trainer alternatives', path: '/trainer-alternatives/' },
   ]}
   extraJsonLd={extraJsonLd}
 />

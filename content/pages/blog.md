@@ -33,7 +33,7 @@ Explore the available player indicators and radar functions.
 
 ## Anti-Cheat Information
 
-[NEEDS INFO: Add verified, approved source material describing RICOCHET detection methods.]
+For RICOCHET background, read the dedicated [anti-cheat guide](/blog/mw4-ricochet-detection/) and join the help center community section.
 
 [Anti-cheat information](/blog/mw4-ricochet-detection/)
 

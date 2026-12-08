@@ -35,7 +35,7 @@ const imgHeight = height ?? (useMaster ? 576 : 540);
     loading={priority ? 'eager' : 'lazy'}
     decoding={priority ? 'sync' : 'async'}
     fetchpriority={priority ? 'high' : 'auto'}
-    class="aspect-video w-full bg-black object-contain"
+    class="aspect-video w-full bg-black object-cover object-center"
   />
   <figcaption class="border-t border-border px-4 py-2 text-xs text-muted-foreground">{alt}</figcaption>
 </figure>
