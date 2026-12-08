@@ -12,8 +12,8 @@ export async function onRequest(context) {
     needsRedirect = true;
   }
 
-  if (url.hostname === 'www.example.com') {
-    url.hostname = 'example.com';
+  if (url.hostname.startsWith('www.')) {
+    url.hostname = url.hostname.slice(4);
     needsRedirect = true;
   }
 

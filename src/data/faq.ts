@@ -1,6 +1,7 @@
 import type { IconName } from '../components/icons/types';
 import { SITE_DOMAIN } from '../config/site';
 import { normalizeInternalPath } from '../utils/path';
+import { MW4_ROUTES } from './placeholders';
 
 export type FaqTopic =
   | 'all'
@@ -32,32 +33,45 @@ function link(text: string, href: string): string {
 
 export const siteFaqs: SiteFaqItem[] = [
   {
-    id: 'updates',
+    id: 'features-meaning',
     topic: 'products',
     icon: 'faqStatus',
-    q: '[FAQ question]',
-    a: a('[FAQ answer] Replace this answer before launch.'),
+    q: 'What do aimbot and ESP mean on an MW4 listing?',
+    a: a(
+      `They are general labels for aim assistance and player visuals. Read ${link('MW4 cheat features explained', MW4_ROUTES.blogFeatures)} before you compare checkout pages.`,
+    ),
   },
   {
-    id: 'pricing-listed',
-    topic: 'plans',
+    id: 'requirements',
+    topic: 'setup',
+    icon: 'faqDiscordHelp',
+    q: 'Where should I check MW4 PC requirements?',
+    a: a(
+      `Use the seller checklist, our ${link('MW4 PC setup requirements guide', MW4_ROUTES.blogSetup)}, and the ${link('compatibility forum', MW4_ROUTES.forumCompatibility)}.`,
+    ),
+  },
+  {
+    id: 'detection',
+    topic: 'safety',
     icon: 'faqComparePlans',
-    q: '[FAQ question two]',
-    a: a(`Published figures are on the ${link('published Siege prices', '/r6-cheat-pricing/')}.`),
+    q: 'Are MW4 cheats detected or ban-proof?',
+    a: a(
+      `No third-party tool is ban-proof. Read ${link('how RICOCHET detects cheats', MW4_ROUTES.blogRicochet)} and discuss experiences in the ${link('detection forum', MW4_ROUTES.forumDetection)}.`,
+    ),
   },
   {
     id: 'support',
     topic: 'setup',
     icon: 'faqDiscordHelp',
-    q: '[FAQ question three]',
-    a: a(`[FAQ answer] Email ${SITE_DOMAIN} for questions about this website.`),
+    q: 'How do I contact support about this website?',
+    a: a(`Email support@${SITE_DOMAIN} for site corrections. Order issues belong to the inbox on your checkout receipt.`),
   },
 ];
 
 export const SITE_FAQ_SECTION_COPY = {
   eyebrow: 'FAQ',
-  title: 'Placeholder questions',
-  subtitle: 'Replace with verified answers about updates, compatibility, checkout, and support.',
+  title: 'MW4 cheats frequently asked questions',
+  subtitle: 'Short answers with links to guides, product pages, and community threads.',
 } as const;
 
 export const CONTEXTUAL_FAQ_SECTION_COPY = {
@@ -66,7 +80,7 @@ export const CONTEXTUAL_FAQ_SECTION_COPY = {
   subtitle: 'Filtered to topics that match the guide you are reading.',
 } as const;
 
-export const SITE_FAQ_FILTER_TOPICS = ['all', 'plans', 'setup', 'products', 'safety'] as const;
+export const SITE_FAQ_FILTER_TOPICS = ['all', 'setup', 'products', 'safety'] as const;
 
 export function faqFilterTopicsForItems(items: SiteFaqItem[]): FaqTopic[] {
   const present = new Set(items.map((item) => item.topic));
@@ -77,7 +91,6 @@ export function faqFilterTopicsForItems(items: SiteFaqItem[]): FaqTopic[] {
   return topics;
 }
 
-/** Shared site FAQ items omit copy duplicated on the dedicated /faq/ page. */
 const PRODUCT_EMBED_FAQ_SKIP = new Set(['risk-disclaimer', 'windows-reqs', 'feature-pages']);
 
 export function getProductFaqs(slug: string, kind: 'tier' | 'utility'): SiteFaqItem[] {
@@ -106,7 +119,6 @@ export function getLandingFaqs(): SiteFaqItem[] {
   return siteFaqs.slice(0, 4);
 }
 
-/** Only FAQs scoped to this exact route. A shared slice repeated the same Q&A on every page. */
 export function getContentPageFaqs(route: string): SiteFaqItem[] {
   return siteFaqs.filter((item) => item.scopes?.includes(route));
 }

@@ -29,7 +29,12 @@ export const CHECKOUT_HUB_PATH = '/go/';
 /** Generic buy buttons open the product choice. Product pages use checkoutPath instead. */
 export const PRIMARY_CHECKOUT_PATH = CHECKOUT_HUB_PATH;
 
-export type CheckoutProductPageId = 'main-product' | 'cloud-dma' | 'hwid-spoofer';
+export type CheckoutProductPageId =
+  | 'main-product'
+  | 'cloud-dma'
+  | 'hwid-spoofer'
+  | 'skin-changer'
+  | 'game-accounts';
 
 export function checkoutPathForProductId(product: CheckoutProductPageId): string {
   switch (product) {
@@ -37,6 +42,10 @@ export function checkoutPathForProductId(product: CheckoutProductPageId): string
       return checkoutPath('cloudDma');
     case 'hwid-spoofer':
       return checkoutPath('hwidSpoofer');
+    case 'skin-changer':
+      return checkoutPath('skinChanger');
+    case 'game-accounts':
+      return checkoutPath('ugc');
     default:
       return checkoutPath('mainProduct');
   }

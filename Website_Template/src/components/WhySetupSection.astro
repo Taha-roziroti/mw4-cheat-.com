@@ -1,0 +1,125 @@
+---
+import { t } from "../i18n";
+import { setupStepIcons } from "../data/sectionIcons";
+import Icon from "./icons/Icon.astro";
+
+const why = t.whyUs;
+const lastRowIndex = why.rows.length - 1;
+---
+
+<section id="why-us" class="py-16 md:py-24" aria-labelledby="why-title">
+  <div class="mx-auto max-w-6xl px-5">
+    <header class="section-header section-header--wide" data-reveal="right">
+      <p class="section-header__eyebrow">{why.eyebrow}</p>
+      <h2 id="why-title" class="section-header__title">{why.title}</h2>
+      <p class="section-header__subtitle">{why.subtitle}</p>
+    </header>
+
+    <div
+      class="why-single mt-10 lg:mt-14"
+      role="group"
+      aria-label={`${why.usLabel} compared with ${why.otherLabel}`}
+    >
+      <p class="why-single-colhead why-single-colhead--us">{why.usLabel}</p>
+      <p class="why-single-colhead why-single-colhead--other">{why.otherLabel}</p>
+      {
+        why.rows.map((row, i) => (
+          <article class:list={["why-single-row", i === lastRowIndex && "why-single-row--last"]}>
+            <div class="why-single-copy">
+              <p class="m-0 font-[family-name:var(--font-heading)] text-lg font-semibold leading-snug text-foreground md:text-xl">
+                {row.title}
+              </p>
+              <p class="text-sm leading-relaxed text-muted-foreground">{row.desc}</p>
+            </div>
+            <div class="why-single-mark why-single-mark--us">
+              <span class="flex size-11 shrink-0 items-center justify-center rounded-full bg-primary/15 ring-1 ring-primary/40">
+                <Icon name="circleCheck" size={20} />
+              </span>
+              <span class="why-single-mark-label">{why.usLabel}</span>
+            </div>
+            <div class="why-single-mark why-single-mark--other">
+              <span class="flex size-11 shrink-0 items-center justify-center rounded-full bg-muted/80 ring-1 ring-border">
+                <Icon name="x" size={18} class="text-muted-foreground" />
+              </span>
+              <span class="why-single-mark-label">{why.otherLabel}</span>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+
+    <div
+      class="mt-16 grid max-w-5xl gap-10 border-t border-border pt-12 text-left sm:grid-cols-3 sm:gap-8 lg:mx-auto lg:text-center"
+      role="group"
+      aria-label="Platform metrics"
+    >
+      {
+        why.metrics.map((metric) => (
+          <div class="space-y-2">
+            <p class="font-[family-name:var(--font-heading)] text-4xl font-semibold tabular-nums tracking-tight text-foreground md:text-5xl">
+              {metric.value}
+            </p>
+            <p class="text-base font-semibold text-foreground">
+              {metric.title}
+            </p>
+            <p class="text-sm leading-relaxed text-muted-foreground">
+              {metric.desc}
+            </p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section
+  id="setup-guide"
+  class="deployment-section border-y border-border py-14 md:py-16 lg:py-20"
+  aria-labelledby="setup-title"
+>
+  <div class="mx-auto max-w-6xl px-5 md:px-6">
+    <header class="section-header section-header--wide deployment-header">
+      <p class="section-header__eyebrow">{t.setup.eyebrow}</p>
+      <h2 id="setup-title" class="section-header__title">
+        {t.setup.titleLead}{" "}
+        <span
+          class="deployment-title-highlight relative inline-block whitespace-nowrap"
+        >
+          {t.setup.titleHighlight}
+          <span class="deployment-title-underline" aria-hidden="true"></span>
+        </span>
+      </h2>
+      <p class="section-header__subtitle">{t.setup.intro}</p>
+    </header>
+
+    <div class="deployment-steps mx-auto mt-10 max-w-5xl lg:mt-12">
+      <div class="deployment-steps-track" aria-hidden="true">
+        <div class="deployment-steps-line deployment-steps-line--base"></div>
+        <div class="deployment-steps-line deployment-steps-line--progress">
+        </div>
+      </div>
+      <ol class="deployment-steps-list list-none p-0">
+        {
+          t.setup.steps.map((step, i) => (
+            <li class="deployment-step">
+              <div
+                class="deployment-step-marker"
+                style={`--step-col: ${i + 1}`}
+              >
+                <Icon
+                  name={setupStepIcons[i] ?? "acqCheck"}
+                  size={20}
+                  class="deployment-step-marker-icon"
+                />
+              </div>
+              <p class="deployment-step-title m-0" style={`--step-col: ${i + 1}`}>
+                {step.title}
+              </p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+
+  </div>
+</section>

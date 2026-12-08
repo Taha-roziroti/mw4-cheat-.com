@@ -1,63 +1,91 @@
-# Rainbow Six Siege search notes
+# SEO Super Booster — Apex Legends Cheats (apexhacks.org)
 
-Site URL: `https://example.com`
+Implementation playbook for this Astro template. Every item below is **enforced in CI** via `npm run build` (`verify-seo.mjs`, `verify-redirects.mjs`).
 
-Market: United States, English (`en-US`).
+## 1. Single canonical host
 
-One primary keyword per page. No second page uses the same primary. These notes match the seven live pages. Keywords from the previous game are not search targets.
+- `SITE_URL` / `SITE_HOST` in `src/data/site.ts` → `https://apexhacks.org` (apex, no `www`).
+- `workers/site.js` and `functions/_middleware.js` → **301** `www` → apex.
+- Every HTML page: self-referencing `rel=canonical`, `hreflang=en`, `hreflang=x-default` on the same apex URL.
 
-| Path | Primary keyword | Title | H1 |
-|---|---|---|---|
-| `/` | Rainbow Six Siege cheats | Rainbow Six Siege Cheats for PC \| R6 Features | Rainbow Six Siege Cheats for PC |
-| `/r6-esp/` | R6 ESP cheat | R6 ESP Cheat \| Player & Gadget ESP Options | R6 ESP Cheat Features |
-| `/r6-aimbot/` | R6 aimbot | R6 Aimbot \| FOV, Smoothness & Hitbox Settings | R6 Aimbot Features and Settings |
-| `/r6-cheat-pricing/` | Rainbow Six Siege cheat price | Rainbow Six Siege Cheat Price \| Plans & Add-ons | Rainbow Six Siege Cheat Price and Plans |
-| `/hwid-spoofer/` | R6 HWID spoofer | R6 HWID Spoofer \| BattlEye Support Listing | R6 HWID Spoofer: Compatibility and Details |
-| `/cloud-dma/` | Cloud DMA software | Cloud DMA Software \| Single-PC Setup & Price | Cloud DMA Software: Single-PC Setup |
-| `/r6-cheat-requirements/` | R6 cheat setup requirements | R6 Cheat Setup Requirements \| Windows & Hyper-V | R6 Cheat Setup Requirements |
+## 2. Page-level metadata discipline
 
-Checked against `content/pages/` on 2026-12-06. The exact primary phrase is in the title, the H1, the opening, and one H2 on every page except the requirements page. On `/r6-cheat-requirements/` the exact phrase is in the title, the H1, and the opening. It is not in an H2. The closest H2 is `R6 cheat setup guide`.
+- One `<h1>` per indexed page; unique `<title>` and `meta description` sitewide (no duplicates).
+- `og:title` / `og:description` match `<title>` / description exactly.
+- `og:image` + `twitter:image` → `https://apexhacks.org/og/*.jpg` at **1200×630** (`og:image:width` / `height`).
+- `rel=image_src` on all indexable pages.
+- `robots`: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
+- No `meta keywords`, no `SearchAction`, no keyword-list JSON-LD.
 
-The exact primary phrase is not in these meta descriptions:
+## 3. Structured data graph
 
-- `/` — the description names Rainbow Six Siege, not the full phrase "Rainbow Six Siege cheats".
-- `/r6-esp/` — the description says "Rainbow Six Siege ESP options".
-- `/r6-aimbot/` — the description says "Rainbow Six Siege aimbot controls".
-- `/r6-cheat-pricing/` — the description does not contain "Rainbow Six Siege cheat price".
-- `/hwid-spoofer/` — the description says "R6 BattlEye support listing".
-- `/cloud-dma/` — the description says "Cloud DMA listing", not "Cloud DMA software".
-- `/r6-cheat-requirements/` — the description does not contain "R6 cheat setup requirements".
+- Shared `@id` `https://apexhacks.org/#product` on home, product, reviews.
+- `Organization` + `WebSite` on every page (`siteIdentityGraph()`); `SITE_PURPOSE` states **Apex Legends only**.
+- `SITE_ABOUT`: exactly **6** `knowsAbout` terms.
+- Product `FAQPage` only on `/faq` (one graph). Reviews: **8** `Review` nodes + `AggregateRating` 4.6 / 8.
+- Forums index: `BreadcrumbList`.
 
-Titles and H1s are different on every page.
+## 4. Intent map (not rendered as keywords)
 
-## Internal links
+Use `SEO_ROUTE_INTENTS` in `src/data/site.ts` when writing copy. Primary queries:
 
-| From | Anchor | To |
-|---|---|---|
-| `/` | player and gadget ESP options | `/r6-esp/` |
-| `/` | aimbot settings page | `/r6-aimbot/` |
-| `/` | published access prices | `/r6-cheat-pricing/` |
-| `/r6-esp/` | main Siege product details | `/` |
-| `/r6-esp/` | Cloud DMA product listing | `/cloud-dma/` |
-| `/r6-esp/` | the PC requirements page | `/r6-cheat-requirements/` |
-| `/r6-aimbot/` | player and gadget ESP settings | `/r6-esp/` |
-| `/r6-aimbot/` | the Siege product listing | `/` |
-| `/r6-aimbot/` | the current pricing page | `/r6-cheat-pricing/` |
-| `/r6-cheat-pricing/` | Siege feature details | `/` |
-| `/r6-cheat-pricing/` | HWID spoofer listing | `/hwid-spoofer/` |
-| `/r6-cheat-pricing/` | Cloud DMA's separate price and setup | `/cloud-dma/` |
-| `/hwid-spoofer/` | main Rainbow Six Siege page | `/` |
-| `/hwid-spoofer/` | Cloud DMA listing | `/cloud-dma/` |
-| `/hwid-spoofer/` | system requirements guide | `/r6-cheat-requirements/` |
-| `/cloud-dma/` | Rainbow Six Siege product features | `/` |
-| `/cloud-dma/` | BattlEye support listing | `/hwid-spoofer/` |
-| `/cloud-dma/` | Windows and Hyper-V checklist | `/r6-cheat-requirements/` |
-| `/r6-cheat-requirements/` | the Siege product page | `/` |
-| `/r6-cheat-requirements/` | the Cloud DMA setup information | `/cloud-dma/` |
-| `/r6-cheat-requirements/` | the spoofer support page | `/hwid-spoofer/` |
+| Route | Focus |
+|-------|--------|
+| `/` | apex legends hacks, ESP, aimbot, availability |
+| `/buy-apex-legends-cheats` | buy apex legends cheats, pricing, plans |
+| `/best-apex-legends-cheats` | best apex legends cheats, 2026 comparison |
+| `/guides/apex-legends-cheats-pc` | apex legends cheats for PC, Windows requirements |
+| `/guides/apex-legends-cheats-undetected` | undetected status, EAC risk (no false guarantees) |
+| `/apex-legends-cheats` | product features, aimbot, ESP, setup |
+| `/forums` | setup, ESP, aimbot, EAC patch day |
+| `/reviews` | buyer feedback |
+| `/faq` | pricing, Windows, delivery |
 
-No anchor in that table is repeated. Purchase lines in the source files use `AFFILIATE_LINK_PLACEHOLDER`.
+## 5. Media & thumbnails
 
-## Still missing
+- Drop raw gameplay PNGs in `assets/gameplay/` as `images_1.png` … `images_11.png` (order = carousel 1–9).
+- Run `npm run prepare:media` → writes `public/media/apex-screenshot-*.webp`, `apex-hero-full.webp`, `apex-cover.webp`, `apex-menu.webp`, `apex-video-thumb.jpg`.
+- Self-hosted `/media/apex-*` (home hero uses `/media/apex-hero-banner.webp`); product preview uses `/videos/catalyst-apex-legends-30fps.webp`.
+- `npm run generate:seo-assets` builds all `/og/*.jpg` from those first-party screenshots (run after `prepare:media`).
+- Product page: gameplay carousel (`preview-marquee-track`, `apex-screenshot-1.webp`).
+- Alt text for each carousel frame lives in `src/data/media.ts` (`PRODUCT_PREVIEW_GALLERY`) — keep descriptions unique for image SEO.
 
-GREENWARD, Static Server, and AWS prices, and the full setup total, are `[NEEDS INFO]` on `/r6-cheat-pricing/` and `/cloud-dma/`.
+## 6. Sitemap super-boost
+
+- Single `public/sitemap.xml` urlset (not an index); regenerated by `scripts/generate-sitemaps.mjs` on build.
+- Every URL includes ≥1 `image:image`; video namespace entry for `/videos/catalyst-apex-legends-30fps.webp`.
+- `<?xml-stylesheet href="/sitemap.css"?>` for human-readable view.
+- No duplicate hreflang in XML (HTML only).
+
+## 7. Crawl rules
+
+- `robots.txt`: `Sitemap: https://apexhacks.org/sitemap.xml`, `Allow: /sitemap.xml`, `Allow: /videos/`, explicit `Googlebot`.
+- `_routes.json` excludes `/sitemap.xml` and `/robots.txt` from Functions.
+
+## 8. Keyword URL aliases (`public/_redirects`)
+
+301 legacy and commercial paths to money pages:
+
+- `/buy-apex-legends-cheats` → `/`
+- `/buy-apex-legends-cheat` → `/apex-legends-cheats`
+- `/apex-legends-esp`, `/apex-legends-aimbot` → relevant forum threads
+- Legacy template paths (`/abi-cheats`, `/dayz-cheats`, …) → `/apex-legends-cheats`
+- Retired sitemap filenames → `/sitemap.xml`
+
+## 9. Build commands
+
+```bash
+npm run generate:forums   # refresh forum SEO content
+npm run generate:seo-assets
+npm run generate:sitemaps
+npm run build             # full pipeline + verification
+```
+
+## 10. Rebrand checklist (new game)
+
+1. Edit `src/data/site.ts` (URL, name, `SEO`, `SITE_PURPOSE`, price).
+2. Edit `src/data/games.ts` (slug, feature groups).
+3. Run `scripts/generate-apex-forums.mjs` (or game-specific generator).
+4. Replace `public/media/apex-*` and hero video.
+5. Update `scripts/verify-seo.mjs` host strings if domain changes.
+6. `npm run build` until verification passes.

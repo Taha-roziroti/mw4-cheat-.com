@@ -1,0 +1,181 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@plugin "@tailwindcss/forms";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--starwind-accordion-content-height);
+    }
+  }
+
+  @keyframes accordion-up {
+    from {
+      height: var(--starwind-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-accent: var(--primary-accent);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-accent: var(--secondary-accent);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-error: var(--error);
+  --color-error-foreground: var(--error-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-outline: var(--outline);
+
+  --radius-xs: calc(var(--radius) - 0.375rem);
+  --radius-sm: calc(var(--radius) - 0.25rem);
+  --radius-md: calc(var(--radius) - 0.125rem);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 0.25rem);
+  --radius-2xl: calc(var(--radius) + 0.5rem);
+  --radius-3xl: calc(var(--radius) + 1rem);
+
+  --color-sidebar: var(--sidebar-background);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-outline: var(--sidebar-outline);
+}
+
+@import "./codcheat-palette.css";
+
+:root {
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Bebas Neue", ui-sans-serif, system-ui, sans-serif;
+  /* Light — same accent family as codcheat.org */
+  --background: var(--cod-ink);
+  --foreground: var(--cod-bg);
+  --card: #ffffff;
+  --card-foreground: var(--cod-bg);
+  --popover: #ffffff;
+  --popover-foreground: var(--cod-bg);
+  --primary: var(--cod-cta);
+  --primary-foreground: #ffffff;
+  --primary-accent: var(--cod-magenta);
+  --secondary: #ececef;
+  --secondary-foreground: var(--cod-bg);
+  --secondary-accent: var(--cod-bg);
+  --muted: #ececef;
+  --muted-foreground: var(--cod-ink-faint);
+  --accent: #f4f4f5;
+  --accent-foreground: var(--cod-bg);
+  --info: var(--cod-magenta-soft);
+  --info-foreground: var(--cod-bg);
+  --success: var(--cod-ok);
+  --success-foreground: #042f1a;
+  --warning: var(--cod-orange);
+  --warning-foreground: var(--cod-bg);
+  --error: var(--cod-warn);
+  --error-foreground: #ffffff;
+  --border: #0d0a1414;
+  --input: #0d0a141f;
+  --outline: var(--cod-ink-muted);
+  --radius: 0.625rem;
+
+  --sidebar-background: #fafafa;
+  --sidebar-foreground: var(--cod-bg);
+  --sidebar-primary: var(--cod-cta);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f4f4f5;
+  --sidebar-accent-foreground: var(--cod-bg);
+  --sidebar-border: #0d0a1414;
+  --sidebar-outline: var(--cod-ink-muted);
+}
+
+.dark {
+  --background: var(--cod-bg);
+  --foreground: var(--cod-ink);
+  --card: var(--cod-bg-panel);
+  --card-foreground: var(--cod-ink);
+  --popover: var(--cod-bg-panel);
+  --popover-foreground: var(--cod-ink);
+  --primary: var(--cod-cta);
+  --primary-foreground: #ffffff;
+  --primary-accent: var(--cod-magenta);
+  --secondary: var(--cod-bg-elevated);
+  --secondary-foreground: var(--cod-ink);
+  --secondary-accent: var(--cod-ink);
+  --muted: var(--cod-bg-hover);
+  --muted-foreground: var(--cod-ink-muted);
+  --accent: var(--cod-bg-elevated);
+  --accent-foreground: var(--cod-ink);
+  --info: var(--cod-magenta-soft);
+  --info-foreground: var(--cod-bg);
+  --success: var(--cod-ok);
+  --success-foreground: #042f1a;
+  --warning: var(--cod-orange);
+  --warning-foreground: var(--cod-bg);
+  --error: var(--cod-warn);
+  --error-foreground: #ffffff;
+  --border: var(--cod-line);
+  --input: #f5f5f51f;
+  --outline: var(--cod-ink-faint);
+
+  --sidebar-background: var(--cod-bg-panel);
+  --sidebar-foreground: var(--cod-ink);
+  --sidebar-primary: var(--cod-cta);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: var(--cod-bg-hover);
+  --sidebar-accent-foreground: var(--cod-ink);
+  --sidebar-border: var(--cod-line);
+  --sidebar-outline: var(--cod-ink-faint);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-outline/50;
+  }
+  body {
+    @apply bg-background text-foreground scheme-light dark:scheme-dark font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    letter-spacing: 0.02em;
+    font-weight: 400;
+    text-transform: none;
+  }
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+@import "./global.css";

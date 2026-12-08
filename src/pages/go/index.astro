@@ -6,8 +6,8 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 ---
 
 <BaseLayout
-  title="Choose a product before Zadeyo checkout"
-  description="Pick the main Rainbow Six Siege plan, Cloud DMA, or the HWID spoofer. Duration is chosen on the vendor page."
+  title="Choose a product | MW4 Cheat Provider"
+  description="Select MW4 Cheats, Cloud DMA, HWID Spoofer, Skin Changer, or Game Accounts, then continue to checkout on the partner site."
   noindex={true}
 >
   <article class="py-10 md:py-14">
@@ -15,17 +15,17 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
       <Breadcrumbs
         items={[
           { name: 'Home', path: '/' },
-          { name: 'Checkout', path: '/go/' },
+          { name: 'Choose a product', path: '/go/' },
         ]}
       />
       <header class="mt-6">
         <h1 class="text-3xl font-semibold tracking-tight text-foreground md:text-4xl">Choose a product</h1>
         <p class="mt-3 text-muted-foreground">
-          Choose the main plan, Cloud DMA, or the HWID spoofer. Duration is chosen on the next page.
+          Pick the product you want. Access duration and plan details are selected on the checkout site.
         </p>
       </header>
       <div class="mt-8">
-        <CheckoutProductChooser intro={GO_CHECKOUT_INTRO} />
+        <CheckoutProductChooser intro={GO_CHECKOUT_INTRO} continueLabel="Continue to checkout" />
       </div>
     </div>
   </article>

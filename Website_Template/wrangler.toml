@@ -1,0 +1,10 @@
+# Static Astro output in dist/, with a tiny worker for HTTPS and checkout 302s.
+# CI: use deploy command `npm run deploy` (or leave deploy empty on classic Pages).
+name = "site-placeholder"
+main = "worker/index.js"
+compatibility_date = "2025-11-30"
+
+[assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true

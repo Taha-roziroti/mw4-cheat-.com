@@ -2,12 +2,11 @@
 import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
 import { guideArticleSchema } from '../../utils/schema';
 
-const description =
-  "This site does not compare free trainers. It lists Zadeyo's Rainbow Six Siege access prices, ESP, aimbot, Cloud DMA, and the HWID spoofer.";
+const description = '[Page description] Alternatives summary placeholder for this route.';
 
 const extraJsonLd = [
   guideArticleSchema({
-    name: 'Paid and free tools | Siege listings only',
+    name: '[Page title] Alternatives',
     description,
     url: '/trainer-alternatives/',
     datePublished: '2026-03-20',
@@ -20,8 +19,7 @@ const extraJsonLd = [
   id="/trainer-alternatives/"
   breadcrumbs={[
     { name: 'Home', path: '/' },
-    { name: 'Trainers', path: '/trainer-alternatives/' },
+    { name: '[Breadcrumb label] Alternatives', path: '/trainer-alternatives/' },
   ]}
   extraJsonLd={extraJsonLd}
-  noindex
 />

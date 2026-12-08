@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { t } from '../i18n';
+import { resolvePageSeo } from '../config/seo';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ContactSupportSection from '../components/ContactSupportSection.astro';
+import { breadcrumbSchema, webPageSchema } from '../utils/schema';
+
+const seo = resolvePageSeo('/support/');
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Support', path: '/support/' },
+];
+---
+
+<BaseLayout
+  title={seo.title}
+  description={seo.description}
+  logoAlt="[Image description]"
+  jsonLd={[
+    webPageSchema({
+      name: t.support.title,
+      description: t.support.subtitle,
+      url: '/support/',
+    }),
+    breadcrumbSchema(breadcrumbs),
+  ]}
+>
+  <section class="border-b border-border bg-muted/20 py-8 md:py-10">
+    <div class="mx-auto max-w-6xl px-5">
+      <Breadcrumbs items={breadcrumbs} />
+    </div>
+  </section>
+
+  <ContactSupportSection titleId="support-page-title" showTicketTips />
+
+  <article class="content-markdown support-page-shell border-t border-border bg-muted/10 py-10 md:py-12">
+    <div class="mx-auto max-w-3xl px-5">
+      <h2>[H2 section title]</h2>
+      <p>
+        [Section paragraph] Read the <a href="/pricing/">pricing page</a> and the
+        <a href="/cloud-dma/">add-on page</a> before you write.
+      </p>
+      <p>
+        [Section paragraph] Product choice starts at <a href="/go/">the product chooser</a>.
+      </p>
+      <h2>[H2 section title two]</h2>
+      <p>[Section paragraph] Ticket placeholder guidance.</p>
+      <p>[Section paragraph] Additional placeholder detail.</p>
+      <h2>[H2 section title three]</h2>
+      <p>
+        [Section paragraph] See the <a href="/feature-a/">feature A page</a>.
+      </p>
+      <p>
+        [Section paragraph] See the <a href="/feature-b/">feature B page</a>.
+      </p>
+      <p>
+        [Section paragraph] See the <a href="/requirements/">requirements page</a>.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

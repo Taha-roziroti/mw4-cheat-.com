@@ -1,0 +1,26 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description = '[Page description] Utility summary placeholder for this route.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: '[Page title] Utility',
+    description,
+    url: '/utility/',
+    datePublished: '2026-12-06',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/utility/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: '[Breadcrumb label] Utility', path: '/utility/' },
+  ]}
+  checkoutProduct="hwid-spoofer"
+  extraJsonLd={extraJsonLd}
+/>

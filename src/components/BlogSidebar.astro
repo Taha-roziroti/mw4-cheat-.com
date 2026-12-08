@@ -1,7 +1,7 @@
 ---
 import '../styles/blog-sidebar.css';
 import Icon from './icons/Icon.astro';
-import { blogPostPath, productPath, ROUTES } from '../utils/path';
+import { blogPostPath, ROUTES } from '../utils/path';
 import { PRIMARY_CHECKOUT_PATH } from '../config/checkout';
 import { t } from '../i18n';
 import type { BlogPostFull } from '../data/blog';
@@ -35,12 +35,22 @@ const toc = post.body
   }));
 
 const productLinks: { label: string; href: string; icon: IconName }[] = [
-  { label: 'All products', href: ROUTES.products, icon: 'sidebarHub' },
-  { label: 'Elite cheats', href: ROUTES.productsElite, icon: 'sidebarElite' },
-  { label: 'Skin Changer', href: productPath('unlock-all'), icon: 'sidebarSkin' },
-  { label: 'HWID Spoofer', href: productPath('hwid-spoofer'), icon: 'sidebarHwid' },
-  { label: 'UGC', href: productPath('ugc'), icon: 'sidebarUgc' },
+  { label: 'PC cheat product overview', href: ROUTES.cheats, icon: 'sidebarHub' },
+  { label: 'Provider comparison page', href: ROUTES.compare, icon: 'sidebarElite' },
+  { label: 'Tutorial article index', href: ROUTES.blog, icon: 'navBlog' },
+  { label: 'Pre-purchase questions', href: ROUTES.faq, icon: 'navFaq' },
+  { label: 'Discussion board hub', href: ROUTES.forum, icon: 'messageCircle' },
 ];
+
+function relatedGuideLabel(slug: string, fallback: string): string {
+  const labels: Record<string, string> = {
+    'mw4-cheat-features': 'Aimbot and ESP definitions',
+    'mw4-cheat-setup-guide': 'PC setup requirements walkthrough',
+    'mw4-esp-explained': 'Player visuals deep dive',
+    'mw4-ricochet-detection': 'RICOCHET enforcement overview',
+  };
+  return labels[slug] ?? fallback;
+}
 ---
 
 <aside
@@ -94,7 +104,7 @@ const productLinks: { label: string; href: string; icon: IconName }[] = [
             <li>
               <a href={blogPostPath(item.slug)} class="blog-sidebar__link" title={item.title}>
                 <Icon name="arrowUpRight" size={13} class="shrink-0 opacity-70" aria-hidden="true" />
-                <span class="blog-sidebar__truncate">{item.title}</span>
+                <span class="blog-sidebar__truncate">{relatedGuideLabel(item.slug, item.title)}</span>
               </a>
             </li>
           ))}

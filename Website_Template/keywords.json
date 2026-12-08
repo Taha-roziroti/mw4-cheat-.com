@@ -1,0 +1,57 @@
+{
+  "website": "example.com",
+  "language": "en-US",
+  "market": "United States",
+  "seo_strategy": "One primary keyword per page. Secondaries are phrases already used on that page.",
+  "pages": [
+    {
+      "path": "/",
+      "page_type": "Homepage",
+      "primary_keyword": "[Primary keyword] Home",
+      "secondary_keywords": ["[Secondary one]", "[Secondary two]"],
+      "intent": "commercial"
+    },
+    {
+      "path": "/feature-a/",
+      "page_type": "Feature spoke",
+      "primary_keyword": "[Primary keyword] Feature A",
+      "secondary_keywords": ["[Secondary one]", "[Secondary two]"],
+      "intent": "commercial"
+    },
+    {
+      "path": "/feature-b/",
+      "page_type": "Feature spoke",
+      "primary_keyword": "[Primary keyword] Feature B",
+      "secondary_keywords": ["[Secondary one]", "[Secondary two]"],
+      "intent": "commercial"
+    },
+    {
+      "path": "/pricing/",
+      "page_type": "Pricing",
+      "primary_keyword": "[Primary keyword] Pricing",
+      "secondary_keywords": ["[Secondary one]", "[Secondary two]"],
+      "intent": "transactional"
+    },
+    {
+      "path": "/cloud-dma/",
+      "page_type": "Setup",
+      "primary_keyword": "[Primary keyword] Cloud DMA",
+      "secondary_keywords": ["[Secondary one]", "[Secondary two]"],
+      "intent": "commercial"
+    },
+    {
+      "path": "/hwid-spoofer/",
+      "page_type": "Utility",
+      "primary_keyword": "[Primary keyword] HWID",
+      "secondary_keywords": ["[Secondary one]", "[Secondary two]"],
+      "intent": "commercial"
+    },
+    {
+      "path": "/requirements/",
+      "page_type": "Guide",
+      "primary_keyword": "[Primary keyword] Requirements",
+      "secondary_keywords": ["[Secondary one]", "[Secondary two]"],
+      "intent": "informational"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+---
+import '../styles/product-cheat-page.css';
+import { t } from '../i18n';
+import { landingProducts } from '../data/landingData';
+import SectionHeader from './SectionHeader.astro';
+import CatalogCard from './CatalogCard.astro';
+
+const s = t.products;
+
+function cardIcon(product: (typeof landingProducts)[number]) {
+  return product.icon;
+}
+
+function cardLabel(product: (typeof landingProducts)[number]) {
+  return product.label;
+}
+---
+
+<section id="products" class="py-16 md:py-24" aria-labelledby="products-title">
+  <div class="mx-auto max-w-6xl px-5">
+    <SectionHeader
+      eyebrow={s.eyebrow}
+      title={s.title}
+      desc={s.subtitle}
+      titleId="products-title"
+      titleAs="h2"
+      motionReveal="up"
+    />
+
+    <div class="mt-12 grid gap-6 sm:grid-cols-2" data-reveal-stagger>
+      {
+        landingProducts.map((product) => (
+          <CatalogCard
+            label={cardLabel(product)}
+            title={product.title}
+            href={product.href}
+            buyUrl={product.buyUrl}
+            features={product.features}
+            more={product.more}
+            icon={cardIcon(product)}
+            badge={product.badge}
+            variant={product.variant}
+            buyLabel={`Checkout: ${product.title}`}
+            showPageLink={false}
+            viewLabel={`${product.title} details`}
+            maxFeatures={5}
+          />
+        ))
+      }
+    </div>
+  </div>
+</section>

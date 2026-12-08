@@ -15,7 +15,7 @@ const { features, productName } = Astro.props;
     <SectionHeader
       eyebrow="Modules"
       title="What's included"
-      desc={`Every module and overlay shipped with ${productName}—toggle and tune in the operator portal.`}
+      desc={`Every module and overlay shipped with ${productName}—toggle and tune in the vendor portal.`}
       titleId="product-features-title"
       titleAs="h2"
       motionReveal="up"
@@ -28,7 +28,7 @@ const { features, productName } = Astro.props;
       {
         features.map((feature) => (
           <li
-            class="flex items-start gap-2.5 rounded-xl border border-border/80 bg-muted/15 px-4 py-3 text-sm text-muted-foreground transition-colors hover:border-primary/25 hover:bg-muted/30"
+            class="flex items-start gap-2.5 rounded-xl border border-border bg-muted/20 px-4 py-3 text-sm text-muted-foreground transition-colors hover:border-muted-foreground/25 hover:bg-muted/35"
           >
             <Icon name="check" size={15} class="product-feature-check mt-0.5 shrink-0 icon-app--primary" />
             <span>{feature}</span>

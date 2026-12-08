@@ -1,0 +1,56 @@
+---
+import type { BreadcrumbItem } from '../utils/schema';
+import {
+  Breadcrumb,
+  BreadcrumbItem as CrumbItem,
+  BreadcrumbLink,
+  BreadcrumbList,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+} from '@/components/starwind/breadcrumb';
+
+interface Props {
+  items: BreadcrumbItem[];
+  class?: string;
+}
+
+const { items, class: className } = Astro.props;
+
+/** Hide on homepage (single “Home” crumb only). */
+const showTrail = items.length > 1;
+---
+
+{
+  showTrail ? (
+    <Breadcrumb
+      class:list={[
+        'site-breadcrumbs inline-flex max-w-full rounded-xl border border-primary/45 bg-card px-4 py-3 shadow-sm',
+        className,
+      ]}
+      aria-label="Breadcrumb"
+    >
+      <BreadcrumbList class="gap-2 text-base sm:gap-3">
+        {items.map((item, index) => {
+          const isLast = index === items.length - 1;
+          return (
+            <>
+              <CrumbItem>
+                {isLast ? (
+                  <BreadcrumbPage class="text-base font-semibold text-primary">{item.name}</BreadcrumbPage>
+                ) : (
+                  <BreadcrumbLink
+                    href={item.path}
+                    class="text-base font-semibold text-foreground underline decoration-primary/50 underline-offset-4 transition-colors hover:text-primary"
+                  >
+                    {item.name}
+                  </BreadcrumbLink>
+                )}
+              </CrumbItem>
+              {!isLast && <BreadcrumbSeparator class="text-primary [&>svg]:size-4" />}
+            </>
+          );
+        })}
+      </BreadcrumbList>
+    </Breadcrumb>
+  ) : null
+}

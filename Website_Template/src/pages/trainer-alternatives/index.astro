@@ -1,0 +1,25 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description = '[Page description] Alternatives summary placeholder for this route.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: '[Page title] Alternatives',
+    description,
+    url: '/trainer-alternatives/',
+    datePublished: '2026-03-20',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/trainer-alternatives/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: '[Breadcrumb label] Alternatives', path: '/trainer-alternatives/' },
+  ]}
+  extraJsonLd={extraJsonLd}
+/>

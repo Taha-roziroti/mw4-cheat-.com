@@ -1,0 +1,43 @@
+---
+import { getCollection } from 'astro:content';
+import MarkdownSeoPage from '../../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../../utils/schema';
+
+export async function getStaticPaths() {
+  const pages = await getCollection('pages');
+  return pages
+    .filter((page) => {
+      const data = page.data as { slug?: string };
+      return data.slug?.startsWith('/blog/') && data.slug !== '/blog/';
+    })
+    .map((page) => {
+      const data = page.data as { slug: string; title: string; description: string };
+      const stem = data.slug.replace(/^\/blog\//, '').replace(/\/$/, '');
+      return { params: { slug: stem } };
+    });
+}
+
+const { slug } = Astro.params;
+const route = `/blog/${slug}/`;
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: `MW4 blog: ${slug}`,
+    description: 'MW4 cheat guide article.',
+    url: route,
+    datePublished: '2026-03-01',
+    articleType: 'BlogPosting',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id={route}
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Blog', path: '/blog/' },
+    { name: 'Article', path: route },
+  ]}
+  useProductShell={false}
+  extraJsonLd={extraJsonLd}
+/>

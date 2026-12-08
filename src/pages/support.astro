@@ -1,75 +1,12 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { t } from '../i18n';
-import { resolvePageSeo } from '../config/seo';
-import Breadcrumbs from '../components/Breadcrumbs.astro';
-import ContactSupportSection from '../components/ContactSupportSection.astro';
-import { breadcrumbSchema, webPageSchema } from '../utils/schema';
-
-const seo = resolvePageSeo('/support/');
-const breadcrumbs = [
-  { name: 'Home', path: '/' },
-  { name: 'Support', path: '/support/' },
-];
+import MarkdownSeoPage from '../components/content/MarkdownSeoPage.astro';
 ---
 
-<BaseLayout
-  title={seo.title}
-  description={seo.description}
-  logoAlt="Support – site logo"
-  jsonLd={[
-    webPageSchema({
-      name: t.support.title,
-      description: t.support.subtitle,
-      url: '/support/',
-    }),
-    breadcrumbSchema(breadcrumbs),
+<MarkdownSeoPage
+  id="/support/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Support', path: '/support/' },
   ]}
->
-  <section class="border-b border-border bg-muted/20 py-8 md:py-10">
-    <div class="mx-auto max-w-6xl px-5">
-      <Breadcrumbs items={breadcrumbs} />
-    </div>
-  </section>
-
-  <ContactSupportSection titleId="support-page-title" showTicketTips />
-
-  <article class="content-markdown support-page-shell border-t border-border bg-muted/10 py-10 md:py-12">
-    <div class="mx-auto max-w-3xl px-5">
-      <h2>Product pages</h2>
-      <p>
-        Read the <a href="/r6-cheat-pricing/">listed Siege prices</a> and the
-        <a href="/cloud-dma/">Cloud DMA setup notes</a> before you write.
-      </p>
-      <p>
-        Product choice starts at <a href="/go/">the product chooser</a>.
-      </p>
-      <h2>What to include</h2>
-      <p>Include the receipt email and the product name from the order.</p>
-      <p>Named add-ons are GREENWARD, Static Server, and AWS. Their prices were not on the pages reviewed here.</p>
-      <h2>Feature pages</h2>
-      <p>
-        Player and gadget markers are on the <a href="/r6-esp/">ESP options page</a>.
-      </p>
-      <p>
-        FOV and hitbox rows are on the <a href="/r6-aimbot/">aimbot options page</a>.
-      </p>
-      <h2>Setup</h2>
-      <p>
-        Windows and Hyper-V lines are on the <a href="/r6-cheat-requirements/">PC requirements notes</a>.
-      </p>
-      <h2>Response expectations</h2>
-      <p>
-        Email replies are manual, often within one business day for US afternoons. Weekends and patch days can add delay.
-        Refund eligibility, chargebacks, and subscription cancellations follow the policy linked at checkout.
-      </p>
-      <h2>Still stuck?</h2>
-      <p>
-        Use the contact cards above for the billing inbox listed on your receipt. Include your product name in the subject so routing skips unrelated queues.
-      </p>
-      <p>
-        If you are filing a chargeback at the same time as a support ticket, license access can pause until the dispute closes. Finish reading the refund paragraph on your receipt before you escalate on two channels at once.
-      </p>
-    </div>
-  </article>
-</BaseLayout>
+  useProductShell={false}
+/>

@@ -2,6 +2,9 @@
    Page CSS is imported only where used to keep inlined HTML smaller. */
 
 /* Centered page sections — max width matches Tailwind max-w-6xl */
+html {
+  overflow-x: clip;
+}
 .section-shell {
   width: 100%;
   max-width: 72rem;
@@ -39,9 +42,9 @@
   margin: 0;
   font-family: var(--font-heading, ui-sans-serif, system-ui, sans-serif);
   font-size: clamp(1.875rem, 3.2vw, 2.25rem);
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.15;
-  letter-spacing: -0.02em;
+  letter-spacing: 0.01em;
   color: var(--foreground);
 }
 
@@ -790,13 +793,7 @@ html:not(.dark) .deployment-cta-secondary:hover {
 }
 
 .why-compare-us-card {
-  background: linear-gradient(
-    180deg,
-    color-mix(in oklch, var(--primary) 26%, var(--card)) 0%,
-    color-mix(in oklch, var(--primary) 14%, var(--card)) 28%,
-    color-mix(in oklch, var(--primary) 5%, var(--card)) 55%,
-    var(--card) 100%
-  );
+  background: color-mix(in oklch, var(--foreground) 4%, var(--card));
 }
 
 .why-compare-other-card {

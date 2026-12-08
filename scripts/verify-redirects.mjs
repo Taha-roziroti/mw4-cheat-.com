@@ -3,31 +3,33 @@ import path from 'node:path';
 import { PATH_REDIRECTS } from './redirects.mjs';
 import { checkoutRedirectLines } from '../src/config/checkout-redirects.mjs';
 
-/** Keep in sync with src/data/site.ts KEYWORD_REDIRECTS */
 const KEYWORD_REDIRECTS = [
+  ['/buy-mw4-cheats', '/mw4-cheats/'],
+  ['/buy-mw4-cheats/', '/mw4-cheats/'],
+  ['/buy-mw4-cheat', '/mw4-cheats/'],
+  ['/buy-mw4-cheat/', '/mw4-cheats/'],
+  ['/mw4-aimbot', '/blog/mw4-cheat-features/'],
+  ['/mw4-aimbot/', '/blog/mw4-cheat-features/'],
+  ['/mw4-esp', '/blog/mw4-esp-explained/'],
+  ['/mw4-esp/', '/blog/mw4-esp-explained/'],
   ['/contact', '/support/'],
   ['/contact/', '/support/'],
-  ['/blog', '/'],
-  ['/blog/', '/'],
-  ['/cloud-dma-setup', '/cloud-dma/'],
-  ['/cloud-dma-setup/', '/cloud-dma/'],
-  ['/guides/cloud-dma-setup', '/cloud-dma/'],
-  ['/guides/cloud-dma-setup/', '/cloud-dma/'],
-  ['/guides/system-requirements', '/r6-cheat-requirements/'],
-  ['/guides/system-requirements/', '/r6-cheat-requirements/'],
+  ['/cloud-dma-setup', '/blog/mw4-cheat-setup-guide/'],
+  ['/cloud-dma-setup/', '/blog/mw4-cheat-setup-guide/'],
+  ['/guides/cloud-dma-setup', '/blog/mw4-cheat-setup-guide/'],
+  ['/guides/cloud-dma-setup/', '/blog/mw4-cheat-setup-guide/'],
+  ['/guides/system-requirements', '/blog/mw4-cheat-setup-guide/'],
+  ['/guides/system-requirements/', '/blog/mw4-cheat-setup-guide/'],
   ['/sitemap-index.xml', '/sitemap.xml'],
   ['/sitemap-0.xml', '/sitemap.xml'],
 ];
 
 const ASTRO_REDIRECTS = [
-  ["'/guides/system-requirements/': '/r6-cheat-requirements/'", 'legacy system requirements'],
-  ["'/guides/cloud-dma-setup/': '/cloud-dma/'", 'legacy cloud setup'],
-  ["'/cloud-dma-setup/': '/cloud-dma/'", 'cloud setup'],
-  ["'/features/': '/r6-esp/'", 'features alias'],
-  ["'/aim/': '/r6-aimbot/'", 'aim alias'],
-  ["'/esp/': '/r6-esp/'", 'esp alias'],
-  ["'/aimbot/': '/r6-aimbot/'", 'aimbot alias'],
-  ["'/pricing/': '/r6-cheat-pricing/'", 'pricing alias'],
+  ["'/guides/system-requirements/': '/blog/mw4-cheat-setup-guide/'", 'legacy system requirements'],
+  ["'/guides/cloud-dma-setup/': '/blog/mw4-cheat-setup-guide/'", 'legacy cloud setup'],
+  ["'/pricing/': '/mw4-cheats/'", 'legacy pricing'],
+  ["'/features/': '/blog/mw4-cheat-features/'", 'features alias'],
+  ["'/esp/': '/blog/mw4-esp-explained/'", 'esp alias'],
   ["'/contact/': '/support/'", 'contact alias'],
 ];
 
@@ -39,15 +41,8 @@ for (const [snippet, label] of ASTRO_REDIRECTS) {
     errors.push(`astro.config.mjs missing ${label}: ${snippet}`);
   }
 }
-const protectedCanonicals = [
-  '/',
-  '/r6-esp/',
-  '/r6-aimbot/',
-  '/r6-cheat-pricing/',
-  '/r6-cheat-requirements/',
-  '/cloud-dma/',
-  '/hwid-spoofer/',
-];
+
+const protectedCanonicals = ['/', '/mw4-cheats/', '/best-mw4-cheats/', '/blog/', '/faq/', '/forum/'];
 for (const canonical of protectedCanonicals) {
   if (astroConfig.includes(`'${canonical}':`)) {
     errors.push(`astro.config.mjs must not redirect the canonical ${canonical} page`);

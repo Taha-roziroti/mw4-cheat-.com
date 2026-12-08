@@ -1,0 +1,61 @@
+---
+import Icon from '../icons/Icon.astro';
+import { Button } from '@/components/starwind/button';
+import { checkoutPathForProductId } from '../../config/checkout';
+import type { CheckoutProductId } from './CheckoutProductPicker.astro';
+import { formatPlanPrice, fromPriceUsd, priceSummary } from '../../data/productPricing';
+
+interface Props {
+  product: CheckoutProductId;
+  class?: string;
+  continueLabel?: string;
+}
+
+const { product, class: className, continueLabel = 'Continue to checkout' } = Astro.props;
+
+const catalog: Record<CheckoutProductId, { label: string; detail: string }> = {
+  'main-product': {
+    label: 'Main plan',
+    detail: priceSummary('main-product'),
+  },
+  'cloud-dma': {
+    label: 'Cloud DMA',
+    detail: priceSummary('cloud-dma'),
+  },
+  'hwid-spoofer': {
+    label: 'HWID Spoofer',
+    detail: priceSummary('hwid-spoofer'),
+  },
+};
+
+const meta = catalog[product];
+const listed = fromPriceUsd(product);
+const multiPrice = priceSummary(product).includes('·');
+const price =
+  listed > 0
+    ? multiPrice
+      ? `From ${formatPlanPrice(listed)}`
+      : formatPlanPrice(listed)
+    : 'At checkout';
+const href = checkoutPathForProductId(product);
+---
+
+<aside
+  class:list={['text-left lg:sticky lg:top-28', className]}
+  aria-labelledby="checkout-direct-title"
+>
+  <div class="overflow-hidden rounded-xl border border-border bg-card shadow-sm">
+    <div class="border-b border-border bg-muted/30 px-5 py-4">
+      <p class="text-sm font-medium text-muted-foreground">Purchase</p>
+      <p id="checkout-direct-title" class="text-base font-semibold text-foreground">{meta.label}</p>
+      <p class="mt-1 text-xs text-muted-foreground">{meta.detail}</p>
+    </div>
+    <div class="space-y-4 px-5 py-5">
+      <p class="text-sm font-semibold tabular-nums text-foreground">{price}</p>
+      <Button as="a" href={href} variant="primary" size="lg" class="w-full rounded-xl" rel="sponsored noopener">
+        {continueLabel}
+        <Icon name="arrowRight" size={17} />
+      </Button>
+    </div>
+  </div>
+</aside>

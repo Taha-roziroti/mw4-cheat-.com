@@ -1,0 +1,157 @@
+---
+import '../../styles/content-markdown.css';
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../Breadcrumbs.astro';
+import CheckoutDirectPanel from '../checkout/CheckoutDirectPanel.astro';
+import CheckoutProductChooser from '../checkout/CheckoutProductChooser.astro';
+import type { CheckoutProductId } from '../checkout/CheckoutProductPicker.astro';
+import AdditionalCostsCallout from '../checkout/AdditionalCostsCallout.astro';
+import { loadContentPage } from '../../utils/loadContentPage';
+import { injectAffiliateLinksInEntry, checkoutPanelProductId, checkoutProductForSlug } from '../../utils/affiliateLinks';
+import { breadcrumbSchema, faqPageSchemaFromPairs, webPageSchema } from '../../utils/schema';
+import { SITE_NAME, ogImageForPath } from '../../data/site';
+import { faqItemsFromMarkdown, faqItemsFromNumberedHeadings } from '../../utils/markdownFaq';
+import { productJsonLdForRoute } from '../../utils/productPageJsonLd';
+import { PAGE_PREVIEW, PAGE_PREVIEW_ALT } from '../../data/previewImages';
+import { checkoutChooserIntroForSlug } from '../../data/checkoutChooserIntro';
+import { SHOWCASE_SHOTS } from '../../data/showcaseImages';
+import ContentHeroImage from './ContentHeroImage.astro';
+
+interface Props {
+  id: string;
+  breadcrumbs: { name: string; path: string }[];
+  checkoutProduct?: CheckoutProductId;
+  showAdditionalCosts?: boolean;
+  noindex?: boolean;
+  useProductShell?: boolean;
+  extraJsonLd?: Record<string, unknown>[];
+}
+
+const {
+  id,
+  breadcrumbs,
+  checkoutProduct: checkoutProductProp,
+  showAdditionalCosts = false,
+  noindex = false,
+  useProductShell = true,
+  extraJsonLd = [],
+} = Astro.props;
+
+const entry = await loadContentPage(id);
+const data = entry.data as { title: string; description: string; slug: string };
+
+if (!('slug' in data) || !('title' in data) || !('description' in data)) {
+  throw new Error(`MarkdownSeoPage requires title, description, and slug: ${id}`);
+}
+
+const slug = data.slug.endsWith('/') || data.slug === '/' ? data.slug : `${data.slug}/`;
+const directPanelProduct = checkoutPanelProductId(slug);
+const checkoutProduct: CheckoutProductId =
+  checkoutProductProp ?? directPanelProduct ?? 'main-product';
+const useCheckoutChooser = !checkoutProductProp && directPanelProduct === null;
+
+const { Content } = await render(injectAffiliateLinksInEntry(entry, slug));
+
+const numberedFaqs = faqItemsFromNumberedHeadings(entry.body);
+const pageFaqs = numberedFaqs.length ? numberedFaqs : faqItemsFromMarkdown(entry.body);
+const productName = '[Product name]';
+const productLd = productJsonLdForRoute(slug, productName, data.description, checkoutProduct);
+const jsonLd = [
+  webPageSchema({ name: data.title, description: data.description, url: slug }),
+  breadcrumbSchema(breadcrumbs),
+  ...(productLd ? [productLd] : []),
+  ...(pageFaqs.length >= 2 ? [faqPageSchemaFromPairs(pageFaqs)] : []),
+  ...extraJsonLd,
+];
+const routeOg = ogImageForPath(slug);
+const previewSrc = PAGE_PREVIEW[slug];
+const previewAlt = PAGE_PREVIEW_ALT[slug];
+const previewShot = previewSrc ? SHOWCASE_SHOTS.find((s) => s.src === previewSrc) : undefined;
+const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(slug) : undefined;
+const continueLabel =
+  slug === '/feature-a/'
+    ? '[Button label] Continue feature A'
+    : slug === '/feature-b/'
+      ? '[Button label] Continue feature B'
+      : slug === '/pricing/'
+        ? '[Button label] Continue pricing'
+        : slug === '/requirements/'
+          ? '[Button label] Continue requirements'
+          : slug === '/cloud-dma/'
+            ? '[Button label] Continue add-on'
+            : slug === '/hwid-spoofer/'
+              ? '[Button label] Continue utility'
+              : '[Button label] Continue checkout';
+---
+
+<BaseLayout
+  title={data.title}
+  description={data.description}
+  ogImage={routeOg}
+  ogImageAlt={data.title}
+  noindex={noindex}
+  jsonLd={jsonLd}
+  logoAlt={`${data.title} – ${SITE_NAME}`}
+>
+  {
+    useProductShell ? (
+      <section class="border-b border-border bg-muted/20 py-10 md:py-14">
+        <div class="mx-auto max-w-6xl px-5">
+          <Breadcrumbs items={breadcrumbs} class="mb-6 md:mb-8" />
+        </div>
+        <div class="mx-auto grid max-w-6xl items-start gap-10 px-5 lg:grid-cols-[1fr_minmax(18rem,22rem)]">
+          <article class="content-markdown min-w-0 max-w-3xl" data-content-body>
+            {previewShot ? (
+              <ContentHeroImage
+                src={previewShot.src}
+                alt={previewAlt ?? previewShot.alt}
+                width={previewShot.width}
+                height={previewShot.height}
+                priority={true}
+                class="not-prose mb-8"
+              />
+            ) : null}
+            <Content />
+            {showAdditionalCosts ? (
+              <AdditionalCostsCallout
+                class="not-prose mt-8"
+                linkRequirements={!entry.body.includes('](/cloud-dma/)')}
+              />
+            ) : null}
+          </article>
+          <div class="not-prose mt-8 lg:mt-0">
+            {useCheckoutChooser ? (
+              <CheckoutProductChooser
+                defaultProduct="main-product"
+                intro={checkoutChooserIntro}
+                continueLabel={continueLabel}
+              />
+            ) : (
+              <CheckoutDirectPanel product={checkoutProduct} continueLabel={continueLabel} />
+            )}
+          </div>
+        </div>
+      </section>
+    ) : (
+      <article class="border-b border-border bg-muted/20 py-10 md:py-14">
+        <div class="mx-auto max-w-6xl px-5">
+          <Breadcrumbs items={breadcrumbs} class="mb-6 md:mb-8" />
+          <div class="content-markdown mt-2 max-w-3xl">
+            {previewShot ? (
+              <ContentHeroImage
+                src={previewShot.src}
+                alt={previewAlt ?? previewShot.alt}
+                width={previewShot.width}
+                height={previewShot.height}
+                priority={true}
+                class="not-prose mb-8"
+              />
+            ) : null}
+            <Content />
+          </div>
+        </div>
+      </article>
+    )
+  }
+</BaseLayout>

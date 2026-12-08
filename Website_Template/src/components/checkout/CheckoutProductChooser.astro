@@ -1,0 +1,22 @@
+---
+import CheckoutProductPicker, { type CheckoutProductId } from './CheckoutProductPicker.astro';
+
+interface Props {
+  defaultProduct?: CheckoutProductId;
+  intro?: string;
+  continueLabel?: string;
+}
+
+const { defaultProduct, intro, continueLabel } = Astro.props;
+---
+
+<div class="mx-auto max-w-lg">
+  {
+    intro ? (
+      <p class="mb-4 text-sm text-muted-foreground">
+        {intro}
+      </p>
+    ) : null
+  }
+  <CheckoutProductPicker defaultProduct={defaultProduct} continueLabel={continueLabel} class="lg:static lg:top-auto" />
+</div>

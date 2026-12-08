@@ -1,0 +1,41 @@
+---
+import {
+  defaultWebpSrc,
+  HERO_IMAGE_SIZES,
+  HERO_IMAGE_WIDTHS,
+  responsiveSrcSet,
+} from '../../utils/responsiveImage';
+
+interface Props {
+  src: string;
+  alt: string;
+  width?: number;
+  height?: number;
+  priority?: boolean;
+  class?: string;
+}
+
+const { src, alt, width, height, priority = false, class: className = '' } = Astro.props;
+const isRaster = /\.(png|jpe?g|webp)$/i.test(src);
+const useMaster = isRaster && !src.includes('placeholder');
+const srcSet = isRaster && !useMaster ? responsiveSrcSet(src, HERO_IMAGE_WIDTHS) : undefined;
+const imgSrc = useMaster || !isRaster ? src : defaultWebpSrc(src, HERO_IMAGE_WIDTHS);
+const imgWidth = width ?? (useMaster ? 1024 : 960);
+const imgHeight = height ?? (useMaster ? 576 : 540);
+---
+
+<figure class={`overflow-hidden rounded-2xl border border-border bg-muted/20 ${className}`}>
+  <img
+    src={imgSrc}
+    srcset={srcSet}
+    sizes={isRaster ? HERO_IMAGE_SIZES : undefined}
+    alt={alt}
+    width={imgWidth}
+    height={imgHeight}
+    loading={priority ? 'eager' : 'lazy'}
+    decoding={priority ? 'sync' : 'async'}
+    fetchpriority={priority ? 'high' : 'auto'}
+    class="aspect-video w-full bg-black object-contain"
+  />
+  <figcaption class="border-t border-border px-4 py-2 text-xs text-muted-foreground">{alt}</figcaption>
+</figure>

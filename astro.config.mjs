@@ -3,29 +3,42 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 import { sitemapSerialize } from './src/config/sitemap.ts';
 import { SITE_URL } from './config/site.mjs';
+import { remarkAffiliate } from './scripts/remark-affiliate.mjs';
+import { remarkContentPlaceholders } from './scripts/remark-content-placeholders.mjs';
+
 export default defineConfig({
   site: SITE_URL,
   trailingSlash: 'always',
   redirects: {
     '/contact/': '/support/',
-    '/blog/': '/',
-    '/guides/cloud-dma-setup/': '/cloud-dma/',
-    '/cloud-dma-setup/': '/cloud-dma/',
-    '/guides/system-requirements/': '/r6-cheat-requirements/',
-    '/system-requirements/': '/r6-cheat-requirements/',
-    '/features/': '/r6-esp/',
-    '/aim/': '/r6-aimbot/',
-    '/esp/': '/r6-esp/',
-    '/aimbot/': '/r6-aimbot/',
-    '/pricing/': '/r6-cheat-pricing/',
-    '/weapon-control/': '/r6-aimbot/',
+    '/guides/cloud-dma-setup/': '/blog/mw4-cheat-setup-guide/',
+    '/cloud-dma-setup/': '/blog/mw4-cheat-setup-guide/',
+    '/guides/system-requirements/': '/blog/mw4-cheat-setup-guide/',
+    '/system-requirements/': '/blog/mw4-cheat-setup-guide/',
+    '/features/': '/blog/mw4-cheat-features/',
+    '/aim/': '/blog/mw4-cheat-features/',
+    '/esp/': '/blog/mw4-esp-explained/',
+    '/aimbot/': '/blog/mw4-cheat-features/',
+    '/weapon-control/': '/blog/mw4-cheat-features/',
+    '/pricing/': '/mw4-cheats/',
     '/review/': '/',
     '/cheats/': '/',
     '/cheats/lite/': '/',
     '/cheats/pro/': '/',
     '/cheats/elite/': '/',
-    '/cheats/compare/': '/',
+    '/cheats/compare/': '/best-mw4-cheats/',
     '/affiliate-disclosure/': '/about/',
+    '/r6-esp/': '/blog/mw4-esp-explained/',
+    '/r6-aimbot/': '/blog/mw4-cheat-features/',
+    '/r6-cheat-pricing/': '/mw4-cheats/',
+    '/r6-cheat-requirements/': '/blog/mw4-cheat-setup-guide/',
+    '/feature-a/': '/blog/mw4-cheat-features/',
+    '/feature-b/': '/blog/mw4-cheat-features/',
+    '/requirements/': '/blog/mw4-cheat-setup-guide/',
+    '/trainer-alternatives/': '/best-mw4-cheats/',
+  },
+  markdown: {
+    remarkPlugins: [remarkContentPlaceholders, remarkAffiliate],
   },
   compressHTML: true,
   prefetch: {
@@ -64,7 +77,6 @@ export default defineConfig({
     },
   },
   build: {
-    /** External CSS when large — better cache reuse than inlining on every HTML file. */
     inlineStylesheets: 'auto',
   },
 });

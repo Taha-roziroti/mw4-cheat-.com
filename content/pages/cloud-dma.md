@@ -1,48 +1,58 @@
 ---
-title: "Cloud DMA Software | Single-PC Setup & Price"
-description: "Review Zadeyo's Cloud DMA software, including the $50 lifetime listing, the single-PC Hyper-V setup, and stated Windows requirements."
+title: "Cloud DMA | DMA Infrastructure Software"
+description: "Explore Cloud DMA, its Hyper-V virtual environment, DMA infrastructure and encrypted activation service."
 slug: "/cloud-dma/"
 ---
 
-# Cloud DMA Software: Single-PC Setup
+# Cloud DMA
 
-Cloud DMA software is listed by Zadeyo as the infrastructure layer for its cheat stack on one gaming PC. The product page describes an installer that provisions a Hyper-V-based virtual environment on that machine and completes activation through an encrypted service link.
+Cloud DMA is an infrastructure layer for the gaming software stack. It uses a Hyper-V-based virtual environment provisioned on the same gaming PC.
 
-## Software details
+Activation is completed through an encrypted service link.
 
-The supplier describes this as a single-PC setup. The installer provisions the Hyper-V environment on the same machine, with activation completed through the service link.
+[IMAGE: Cloud DMA software infrastructure artwork]
+Alt text: Cloud DMA product illustration showing a virtualized software environment
 
-The product page lists Cloud DMA as a lifetime access product for $50.
+[GET CLOUD DMA](AFFILIATE_LINK_PLACEHOLDER)
 
-## Single-PC DMA setup requirements
+## DMA Infrastructure
 
-The published requirements include:
+The product provides the DMA infrastructure layer used by the associated software stack.
 
-- Windows 10 or Windows 11 (64-bit)
-- HVCI enabled
-- Core Isolation enabled
-- TPM enabled
-- Secure Boot enabled
-- CPU virtualization enabled in firmware, using Intel VT-x or AMD-V
-- Ability to enable the Hyper-V role during guided setup
-- Windows Pro, Enterprise or Education recommended
-- Minimum 8 GB system RAM, with 16 GB recommended
-- Stable broadband internet for activation and ongoing service connectivity
+Its listed feature terminology includes DMA and kernel bypass.
 
-These are the requirements stated on the Cloud DMA product page.
+## Hyper-V Virtual Environment
 
-## Cloud DMA for gaming and separate purchases
+The installer provisions a Hyper-V-based virtual environment on the gaming PC.
 
-The product listing names GREENWARD, Static Server and AWS as required separate purchases. Static Server and AWS are identified as different products, and both are required.
+The environment forms the virtualization layer described by the product.
 
-Their individual prices are:
+## Encrypted Activation
 
-GREENWARD: [NEEDS INFO]
+Activation is completed through an encrypted service link.
 
-Static Server: [NEEDS INFO]
+The activation process is part of the Cloud DMA software infrastructure.
 
-AWS: [NEEDS INFO]
+## Access Options
 
-The [Rainbow Six Siege product features](/) explain where Cloud DMA appears in the main product listing. The [BattlEye support listing](/hwid-spoofer/) contains the supplier's HWID spoofer support details. The [Windows and Hyper-V checklist](/r6-cheat-requirements/) brings the setup information together.
+The listed option is lifetime access with unlimited access duration.
 
-For the published Cloud DMA product and lifetime plan, [view the Zadeyo listing](AFFILIATE_LINK_PLACEHOLDER).
+## Patch Updates
+
+The software receives updates after relevant game patches.
+
+## Discord Support
+
+Support is provided through Discord.
+
+Use the [Cloud DMA support channel](DISCORD_LINK_PLACEHOLDER) for assistance.
+
+Read the [hardware identifier page](/hwid-spoofer/).
+
+Explore the [MW4 software details](/mw4-cheats/).
+
+Find additional information on the [support contact page](/support/).
+
+[GET CLOUD DMA ACCESS](AFFILIATE_LINK_PLACEHOLDER)
+
+[NEEDS INFO: Additional descriptions for the listed automatic, priority, permanent, single and zero feature labels.]

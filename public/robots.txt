@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Allow: /sitemap.xml
 
-Sitemap: https://example.com/sitemap.xml
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://mw4-cheat.com/sitemap.xml

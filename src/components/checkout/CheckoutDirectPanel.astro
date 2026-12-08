@@ -3,7 +3,6 @@ import Icon from '../icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
 import { checkoutPathForProductId } from '../../config/checkout';
 import type { CheckoutProductId } from './CheckoutProductPicker.astro';
-import { formatPlanPrice, fromPriceUsd, priceSummary } from '../../data/productPricing';
 
 interface Props {
   product: CheckoutProductId;
@@ -15,28 +14,29 @@ const { product, class: className, continueLabel = 'Continue to checkout' } = As
 
 const catalog: Record<CheckoutProductId, { label: string; detail: string }> = {
   'main-product': {
-    label: 'Main plan',
-    detail: priceSummary('main-product'),
+    label: 'MW4 Cheats',
+    detail: 'Access options at checkout',
   },
   'cloud-dma': {
     label: 'Cloud DMA',
-    detail: priceSummary('cloud-dma'),
+    detail: 'Lifetime access at checkout',
   },
   'hwid-spoofer': {
     label: 'HWID Spoofer',
-    detail: priceSummary('hwid-spoofer'),
+    detail: 'Access options at checkout',
+  },
+  'skin-changer': {
+    label: 'Skin Changer',
+    detail: 'Access options at checkout',
+  },
+  'game-accounts': {
+    label: 'Game Accounts',
+    detail: 'Access options at checkout',
   },
 };
 
 const meta = catalog[product];
-const listed = fromPriceUsd(product);
-const multiPrice = priceSummary(product).includes('·');
-const price =
-  listed > 0
-    ? multiPrice
-      ? `From ${formatPlanPrice(listed)}`
-      : formatPlanPrice(listed)
-    : 'At checkout';
+const price = 'At checkout';
 const href = checkoutPathForProductId(product);
 ---
 
@@ -52,7 +52,7 @@ const href = checkoutPathForProductId(product);
     </div>
     <div class="space-y-4 px-5 py-5">
       <p class="text-sm font-semibold tabular-nums text-foreground">{price}</p>
-      <Button as="a" href={href} variant="primary" size="lg" class="w-full rounded-xl" rel="sponsored noopener">
+      <Button as="a" href={href} variant="primary" size="lg" class="w-full rounded-xl" rel="noopener noreferrer">
         {continueLabel}
         <Icon name="arrowRight" size={17} />
       </Button>

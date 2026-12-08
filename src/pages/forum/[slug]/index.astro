@@ -1,0 +1,33 @@
+---
+import MarkdownSeoPage from '../../../components/content/MarkdownSeoPage.astro';
+import { FORUM_THREAD_SLUGS } from '../../../data/forumThreads';
+import { discussionForumPostingSchema } from '../../../utils/schema';
+
+export function getStaticPaths() {
+  return FORUM_THREAD_SLUGS.map((slug) => ({ params: { slug } }));
+}
+
+const { slug } = Astro.params;
+const route = `/forum/${slug}/`;
+
+const extraJsonLd = [
+  discussionForumPostingSchema({
+    name: `MW4 forum: ${slug}`,
+    text: 'Community discussion thread for Modern Warfare 4 cheat software topics.',
+    url: route,
+    author: 'Community',
+    comments: 2,
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id={route}
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Forum', path: '/forum/' },
+    { name: 'Discussion', path: route },
+  ]}
+  useProductShell={false}
+  extraJsonLd={extraJsonLd}
+/>

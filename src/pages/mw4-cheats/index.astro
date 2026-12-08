@@ -1,0 +1,27 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description =
+  'Explore MW4 cheats featuring aimbot, triggerbot, player ESP, 2D radar, Hajin DMZ loot information and additional features.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'MW4 Cheats for PC',
+    description,
+    url: '/mw4-cheats/',
+    datePublished: '2026-03-01',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/mw4-cheats/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'MW4 cheats', path: '/mw4-cheats/' },
+  ]}
+  checkoutProduct="main-product"
+  extraJsonLd={extraJsonLd}
+/>

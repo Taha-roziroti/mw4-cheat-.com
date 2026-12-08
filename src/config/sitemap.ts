@@ -1,5 +1,5 @@
 import type { SitemapItem } from '@astrojs/sitemap';
-import { INDEXABLE_MONEY_ROUTES } from '../../config/site.mjs';
+import { INDEXABLE_SEO_ROUTES } from '../../config/site.mjs';
 import { blogPosts } from '../data/blog';
 import { parseBlogDate } from '../utils/schema';
 import sitemapLastmod from '../data/sitemap-lastmod.json';
@@ -27,22 +27,10 @@ function pathnameFromUrl(url: string): string {
 export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
   const path = pathnameFromUrl(item.url);
 
-  const indexable = new Set(INDEXABLE_MONEY_ROUTES);
+  const indexable = new Set(INDEXABLE_SEO_ROUTES);
   if (!indexable.has(path)) return undefined;
 
   if (path.includes('/404') || path.startsWith('/go/') || path.includes('/rss.xml')) {
-    return undefined;
-  }
-
-  if (path.startsWith('/cheats/')) {
-    return undefined;
-  }
-
-  if (path.startsWith('/blog/') && path !== '/blog/') {
-    return undefined;
-  }
-
-  if (path.startsWith('/forum/') && path !== '/forum/') {
     return undefined;
   }
 
@@ -59,12 +47,8 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
   }
 
   if (
-    path === '/r6-cheat-pricing/' ||
-    path === '/r6-esp/' ||
-    path === '/r6-aimbot/' ||
-    path === '/r6-cheat-requirements/' ||
-    path === '/cloud-dma/' ||
-    path === '/hwid-spoofer/'
+    path === '/mw4-cheats/' ||
+    path === '/best-mw4-cheats/'
   ) {
     item.priority = 0.9;
     item.changefreq = 'weekly';

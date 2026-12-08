@@ -1,4 +1,5 @@
 import { PRODUCT_BASE } from '../config/site';
+import { MW4_ROUTES } from '../data/placeholders';
 
 /** Normalize internal paths to match trailingSlash: 'always' and canonical URLs. */
 export function withTrailingSlash(path: string): string {
@@ -12,16 +13,16 @@ export function withTrailingSlash(path: string): string {
 
 /** Former /cheats/* URLs → current routes (301 targets match astro.config + scripts/redirects.mjs). */
 export const LEGACY_PATH_MAP: Record<string, string> = {
-  '/cheats': PRODUCT_BASE,
-  '/cheats/': PRODUCT_BASE,
-  '/cheats/lite': PRODUCT_BASE,
-  '/cheats/lite/': PRODUCT_BASE,
-  '/cheats/pro': PRODUCT_BASE,
-  '/cheats/pro/': PRODUCT_BASE,
-  '/cheats/elite': `${PRODUCT_BASE}elite/`,
-  '/cheats/elite/': `${PRODUCT_BASE}elite/`,
-  '/cheats/compare': '/blog/',
-  '/cheats/compare/': '/blog/',
+  '/cheats': MW4_ROUTES.home,
+  '/cheats/': MW4_ROUTES.home,
+  '/cheats/lite': MW4_ROUTES.home,
+  '/cheats/lite/': MW4_ROUTES.home,
+  '/cheats/pro': MW4_ROUTES.home,
+  '/cheats/pro/': MW4_ROUTES.home,
+  '/cheats/elite': MW4_ROUTES.home,
+  '/cheats/elite/': MW4_ROUTES.home,
+  '/cheats/compare': MW4_ROUTES.compare,
+  '/cheats/compare/': MW4_ROUTES.compare,
   '/contact': '/support/',
   '/contact/': '/support/',
 };
@@ -42,13 +43,15 @@ export function normalizeInternalPath(href: string): string {
 }
 
 export const ROUTES = {
-  home: '/',
-  blog: '/blog/',
-  forum: '/forum/',
-  products: PRODUCT_BASE,
-  productsElite: `${PRODUCT_BASE}elite/`,
-  productsUtilities: `${PRODUCT_BASE}utilities/`,
-  faq: '/faq/',
+  home: MW4_ROUTES.home,
+  blog: MW4_ROUTES.blog,
+  forum: MW4_ROUTES.forum,
+  cheats: MW4_ROUTES.cheats,
+  compare: MW4_ROUTES.compare,
+  products: MW4_ROUTES.cheats,
+  productsElite: MW4_ROUTES.cheats,
+  productsUtilities: MW4_ROUTES.faq,
+  faq: MW4_ROUTES.faq,
   terms: '/terms/',
   about: '/about/',
   support: '/support/',
@@ -59,7 +62,10 @@ export function blogPostPath(slug: string): string {
   return `/blog/${slug}/`;
 }
 
-/** @deprecated Use productPath — cheat tier pages live under products. */
+export function forumThreadPath(slug: string): string {
+  return `/forum/${slug}/`;
+}
+
 export function cheatPath(slug: string): string {
   return productPath(slug);
 }

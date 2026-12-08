@@ -461,8 +461,8 @@ function auditCrossPage(files) {
       if (!/rel\s*=\s*["'][^"']*noopener/i.test(tag)) {
         fail('links', `${route}: external link missing noopener ${href.slice(0, 80)}`);
       }
-      if (href.includes('zadeyo.com') && !/rel\s*=\s*["'][^"']*sponsored/i.test(tag)) {
-        fail('links', `${route}: Zadeyo link missing sponsored ${href.slice(0, 80)}`);
+      if (href.includes('AFFILIATE_LINK_PLACEHOLDER') && !/rel\s*=\s*["'][^"']*sponsored/i.test(tag)) {
+        fail('links', `${route}: Affiliate link missing sponsored ${href.slice(0, 80)}`);
       }
     }
   }

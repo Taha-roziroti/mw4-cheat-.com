@@ -1,0 +1,25 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description = '[Page description] Pricing summary placeholder for this route.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: '[Page title] Pricing',
+    description,
+    url: '/pricing/',
+    datePublished: '2026-12-06',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/pricing/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: '[Breadcrumb label] Pricing', path: '/pricing/' },
+  ]}
+  extraJsonLd={extraJsonLd}
+/>

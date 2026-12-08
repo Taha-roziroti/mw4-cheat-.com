@@ -29,8 +29,15 @@ function injectImages(xml) {
     const locMatch = block.match(/<loc>([^<]+)<\/loc>/);
     if (!locMatch) return block;
     const pathname = pathnameFromLoc(locMatch[1]);
-    const images = SITEMAP_IMAGES[pathname];
-    if (!images?.length) return block;
+    const images =
+      SITEMAP_IMAGES[pathname]?.length > 0
+        ? SITEMAP_IMAGES[pathname]
+        : [
+            {
+              loc: `${SITE_URL}/images/showcase/placeholder-16x9.webp`,
+              title: 'MW4 cheat provider showcase',
+            },
+          ];
     if (block.includes('image:image')) return block;
 
     const imageXml = images

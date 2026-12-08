@@ -55,7 +55,8 @@ const { Content } = await render(injectAffiliateLinksInEntry(entry, slug));
 
 const numberedFaqs = faqItemsFromNumberedHeadings(entry.body);
 const pageFaqs = numberedFaqs.length ? numberedFaqs : faqItemsFromMarkdown(entry.body);
-const productName = '[Product name]';
+const productName =
+  slug === '/mw4-cheats/' ? 'MW4 cheats for PC' : '[Product name]';
 const productLd = productJsonLdForRoute(slug, productName, data.description, checkoutProduct);
 const jsonLd = [
   webPageSchema({ name: data.title, description: data.description, url: slug }),
@@ -70,19 +71,11 @@ const previewAlt = PAGE_PREVIEW_ALT[slug];
 const previewShot = previewSrc ? SHOWCASE_SHOTS.find((s) => s.src === previewSrc) : undefined;
 const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(slug) : undefined;
 const continueLabel =
-  slug === '/r6-esp/'
-    ? 'Continue from the ESP page'
-    : slug === '/r6-aimbot/'
-      ? 'Continue from the aimbot page'
-      : slug === '/r6-cheat-pricing/'
-        ? 'Continue from the price page'
-        : slug === '/r6-cheat-requirements/'
-          ? 'Continue from the requirements page'
-          : slug === '/cloud-dma/'
-            ? 'Continue with Cloud DMA'
-            : slug === '/hwid-spoofer/'
-              ? 'Continue with the spoofer'
-              : 'Continue to checkout';
+  slug === '/mw4-cheats/'
+    ? 'Continue to MW4 checkout'
+    : slug === '/best-mw4-cheats/'
+      ? 'Continue after comparing listings'
+      : '[Button label] Continue checkout';
 ---
 
 <BaseLayout
@@ -119,19 +112,8 @@ const continueLabel =
                 linkRequirements={!entry.body.includes('](/cloud-dma/)')}
               />
             ) : null}
-            <div class="not-prose mt-8 lg:hidden">
-              {useCheckoutChooser ? (
-                <CheckoutProductChooser
-                  defaultProduct="main-product"
-                  intro={checkoutChooserIntro}
-                  continueLabel={continueLabel}
-                />
-              ) : (
-                <CheckoutDirectPanel product={checkoutProduct} continueLabel={continueLabel} />
-              )}
-            </div>
           </article>
-          <div class="hidden lg:block">
+          <div class="not-prose mt-8 lg:mt-0">
             {useCheckoutChooser ? (
               <CheckoutProductChooser
                 defaultProduct="main-product"

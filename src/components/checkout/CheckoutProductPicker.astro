@@ -3,9 +3,13 @@ import Icon from '../icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
 import { RadioGroup, RadioGroupItem } from '@/components/starwind/radio-group';
 import { checkoutPathForProductId } from '../../config/checkout';
-import { formatPlanPrice, fromPriceUsd, priceSummary } from '../../data/productPricing';
 
-export type CheckoutProductId = 'main-product' | 'cloud-dma' | 'hwid-spoofer';
+export type CheckoutProductId =
+  | 'main-product'
+  | 'cloud-dma'
+  | 'hwid-spoofer'
+  | 'skin-changer'
+  | 'game-accounts';
 
 interface Props {
   defaultProduct?: CheckoutProductId;
@@ -25,26 +29,37 @@ const products: {
   {
     id: 'main-product',
     label: 'Main plan',
-    detail: priceSummary('main-product'),
-    price: fromPriceUsd('main-product') > 0 ? `From ${formatPlanPrice(fromPriceUsd('main-product'))}` : 'At checkout',
+    detail: 'Access options at checkout',
+    price: 'At checkout',
     href: checkoutPathForProductId('main-product'),
   },
   {
     id: 'cloud-dma',
     label: 'Cloud DMA',
-    detail: priceSummary('cloud-dma'),
-    price: fromPriceUsd('cloud-dma') > 0 ? formatPlanPrice(fromPriceUsd('cloud-dma')) : 'At checkout',
+    detail: 'Lifetime access at checkout',
+    price: 'At checkout',
     href: checkoutPathForProductId('cloud-dma'),
   },
   {
     id: 'hwid-spoofer',
     label: 'HWID Spoofer',
-    detail: priceSummary('hwid-spoofer'),
-    price:
-      fromPriceUsd('hwid-spoofer') > 0
-        ? `From ${formatPlanPrice(fromPriceUsd('hwid-spoofer'))}`
-        : 'At checkout',
+    detail: 'Access options at checkout',
+    price: 'At checkout',
     href: checkoutPathForProductId('hwid-spoofer'),
+  },
+  {
+    id: 'skin-changer',
+    label: 'Skin Changer',
+    detail: 'Access options at checkout',
+    price: 'At checkout',
+    href: checkoutPathForProductId('skin-changer'),
+  },
+  {
+    id: 'game-accounts',
+    label: 'Game Accounts',
+    detail: 'Access options at checkout',
+    price: 'At checkout',
+    href: checkoutPathForProductId('game-accounts'),
   },
 ];
 
@@ -95,7 +110,7 @@ const initial = products.find((p) => p.id === defaultProduct) ?? products[0]!;
         variant="primary"
         size="lg"
         class="w-full rounded-xl"
-        rel="sponsored noopener"
+        rel="noopener noreferrer"
         data-checkout-product-continue
       >
         {continueLabel}

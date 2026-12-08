@@ -1,0 +1,33 @@
+---
+type MotionReveal = 'up' | 'left' | 'right' | 'scale' | '3d';
+
+interface Props {
+  eyebrow: string;
+  title: string;
+  desc?: string;
+  titleId?: string;
+  /** Page hero uses h1; secondary sections should use h2 for one-h1 discipline. */
+  titleAs?: 'h1' | 'h2';
+  centered?: boolean;
+  wide?: boolean;
+  /** Scroll reveal for section headers below the fold (never use on page heroes). */
+  motionReveal?: MotionReveal;
+}
+
+const { eyebrow, title, desc, titleId, titleAs = 'h1', centered = false, wide = false, motionReveal } =
+  Astro.props;
+const TitleTag = titleAs;
+---
+
+<header
+  class:list={[
+    'section-header space-y-0',
+    wide && 'section-header--wide',
+    centered && 'mx-auto text-center',
+  ]}
+  data-reveal={motionReveal}
+>
+  <p class="section-header__eyebrow">{eyebrow}</p>
+  <TitleTag id={titleId} class="section-header__title">{title}</TitleTag>
+  {desc ? <p class="section-header__subtitle">{desc}</p> : null}
+</header>

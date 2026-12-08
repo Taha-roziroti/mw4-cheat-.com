@@ -79,6 +79,9 @@ async function initHeroCarousels(root: ParentNode = document) {
   ]);
 
   nodes.forEach((carouselRoot) => {
+    const slideCount = carouselRoot.querySelectorAll('[data-slot="carousel-item"]').length;
+    if (slideCount <= 1) return;
+
     carouselRoot.dataset.heroEmblaReady = 'true';
 
     const wrapper = carouselRoot.closest('[data-hero-embla-wrap]');
@@ -91,7 +94,7 @@ async function initHeroCarousels(root: ParentNode = document) {
     });
 
     const instance = createCarousel(carouselRoot, {
-      opts: { loop: true, align: 'start', duration: 20 },
+      opts: { loop: slideCount > 1, align: 'start', duration: 20 },
       plugins: [autoplay],
     });
 

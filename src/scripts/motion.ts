@@ -42,6 +42,7 @@ function setupReveals() {
       ...v,
       duration: 0.8,
       ease: 'power2.out',
+      immediateRender: false,
       scrollTrigger: { trigger: el, start: 'top 88%', once: true },
     });
   });
@@ -57,6 +58,7 @@ function setupStagger() {
       duration: 0.7,
       ease: 'power2.out',
       stagger: 0.12,
+      immediateRender: false,
       scrollTrigger: { trigger: group, start: 'top 85%', once: true },
     });
   });
@@ -72,6 +74,7 @@ function setupMarkdownMotion() {
       y: 30,
       duration: 0.75,
       ease: 'power2.out',
+      immediateRender: false,
       scrollTrigger: { trigger: el, start: 'top 88%', once: true },
     });
   });
@@ -83,6 +86,7 @@ function setupMarkdownMotion() {
       scale: 0.96,
       duration: 0.8,
       ease: 'power2.out',
+      immediateRender: false,
       scrollTrigger: { trigger: el, start: 'top 88%', once: true },
     });
   });

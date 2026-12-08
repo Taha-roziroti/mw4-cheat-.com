@@ -7,13 +7,11 @@ import { ogImageForPath } from '../data/site';
 import { PLACEHOLDER_COPY } from '../data/placeholders';
 import { faqPageSchemaFromPairs, itemListSchema, webPageSchema } from '../utils/schema';
 import { faqItemsFromMarkdown } from '../utils/markdownFaq';
-import { productJsonLdForRoute } from '../utils/productPageJsonLd';
 import { HERO_SECTION_LCP_PRELOAD } from '../data/showcaseImages';
 
-const homeEntry = await loadContentPage('home');
+const homeEntry = await loadContentPage('/');
 const home = homeEntry.data as { title: string; description: string; slug: string };
 const homeFaqs = faqItemsFromMarkdown(homeEntry.body);
-const productLd = productJsonLdForRoute('/', home.title, home.description, 'main-product');
 
 const jsonLd = [
   webPageSchema({
@@ -22,14 +20,12 @@ const jsonLd = [
     url: '/',
   }),
   itemListSchema([
-    { name: 'R6 ESP features', url: '/r6-esp/' },
-    { name: 'R6 aimbot details', url: '/r6-aimbot/' },
-    { name: 'Rainbow Six Siege cheat prices', url: '/r6-cheat-pricing/' },
-    { name: 'Cloud DMA software', url: '/cloud-dma/' },
-    { name: 'R6 HWID spoofer', url: '/hwid-spoofer/' },
-    { name: 'R6 cheat setup requirements', url: '/r6-cheat-requirements/' },
+    { name: 'MW4 cheats', url: '/mw4-cheats/' },
+    { name: 'Best MW4 cheats comparison', url: '/best-mw4-cheats/' },
+    { name: 'MW4 cheat guides', url: '/blog/' },
+    { name: 'MW4 cheats FAQ', url: '/faq/' },
+    { name: 'MW4 cheat community', url: '/forum/' },
   ]),
-  ...(productLd ? [productLd] : []),
   ...jsonLdForContentPage({
     route: '/',
     seoTitle: home.title,

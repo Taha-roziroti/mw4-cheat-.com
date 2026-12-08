@@ -1,20 +1,42 @@
 ---
-title: "About this Rainbow Six Siege listing"
-seo_title: "About this Rainbow Six Siege listing"
-description: "This site lists Zadeyo's Rainbow Six Siege features, access prices, Cloud DMA, and the HWID spoofer. It is not the game publisher."
+title: "[Page title] About overview | [Site name] placeholder"
+description: "[Page description] Summary placeholder for About. Replace with verified marketing copy before you publish this route."
 slug: "/about/"
 ---
 
-# About this listing
+# [H1 headline] About
 
-This site publishes the feature names, access prices, and PC notes taken from Zadeyo's Rainbow Six Siege, Cloud DMA, and HWID spoofer pages. It does not sell the game and it is not Ubisoft.
+[Section paragraph 1] Placeholder copy for **About** (/about/). Replace before launch.
 
-## What is listed
+[Section paragraph 2] Placeholder copy for **About** (/about/). Replace before launch.
 
-The public pages cover player and gadget ESP, aimbot controls, the two Siege access prices, the separate Cloud DMA price, and the spoofer's BattlEye list. Prices that were not printed on those pages stay marked as missing.
+[Section paragraph 3] Placeholder copy for **About** (/about/). Replace before launch.
 
-## Who to contact
+[Section paragraph 4] Placeholder copy for **About** (/about/). Replace before launch.
 
-Order questions go to the support page. This site does not handle the vendor checkout itself.
+[Section paragraph 5] Placeholder copy for **About** (/about/). Replace before launch.
 
-See the [order questions on support](/support/).
+[Section paragraph 6] Placeholder copy for **About** (/about/). Replace before launch.
+
+[Section paragraph 7] Placeholder copy for **About** (/about/). Replace before launch.
+
+[Section paragraph 8] Placeholder copy for **About** (/about/). Replace before launch.
+
+[Section paragraph 9] Placeholder copy for **About** (/about/). Replace before launch.
+
+[Section paragraph 10] Placeholder copy for **About** (/about/). Replace before launch.
+
+[Section paragraph 11] Placeholder copy for **About** (/about/). Replace before launch.
+
+[Section paragraph 12] Placeholder copy for **About** (/about/). Replace before launch.
+
+## [H2 section title]
+
+[Section paragraph] Supporting detail for About.
+
+### [H3 subsection title]
+
+[Section paragraph] Additional placeholder text for scanners and layout checks.
+
+![[Image description]](/images/showcase/placeholder-16x9.webp)
+

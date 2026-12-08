@@ -1,0 +1,31 @@
+---
+import { formatPlanPrice, fromPriceUsd, priceSummary } from '../../data/productPricing';
+import Icon from '../icons/Icon.astro';
+import { Button } from '@/components/starwind/button';
+
+interface Props {
+  productSlug: 'main-product' | 'cloud-dma' | 'hwid-spoofer';
+  buyUrl: string;
+  heading?: string;
+}
+
+const { productSlug, buyUrl, heading = 'Checkout' } = Astro.props;
+---
+
+<aside class="text-left lg:sticky lg:top-28" aria-labelledby={`checkout-${productSlug}`}>
+  <div class="overflow-hidden rounded-xl border border-border bg-card shadow-sm">
+    <div class="border-b border-border bg-muted/30 px-5 py-4">
+      <h2 id={`checkout-${productSlug}`} class="text-base font-semibold text-foreground">{heading}</h2>
+      <p class="mt-1 text-xs text-muted-foreground">{priceSummary(productSlug)}</p>
+    </div>
+    <div class="space-y-4 px-5 py-5">
+      <p class="text-sm font-semibold tabular-nums">
+        {fromPriceUsd(productSlug) > 0 ? `From ${formatPlanPrice(fromPriceUsd(productSlug))}` : 'At checkout'}
+      </p>
+      <Button as="a" href={buyUrl} variant="primary" size="lg" class="w-full rounded-xl">
+        Continue to checkout
+        <Icon name="arrowRight" size={17} />
+      </Button>
+    </div>
+  </div>
+</aside>

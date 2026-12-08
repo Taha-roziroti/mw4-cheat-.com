@@ -239,13 +239,9 @@
 .blog-post-cta {
   display: flex;
   gap: 0.875rem;
-  border: 1px solid color-mix(in oklch, var(--primary) 35%, var(--border));
+  border: 1px solid var(--border);
   border-radius: var(--radius-xl);
-  background: linear-gradient(
-    135deg,
-    color-mix(in oklch, var(--primary) 12%, var(--card)) 0%,
-    color-mix(in oklch, var(--card) 95%, var(--muted) 5%) 100%
-  );
+  background: var(--card);
   padding: 1rem 1.125rem;
   text-align: left;
 }

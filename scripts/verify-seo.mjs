@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { SITE_HOST, SITE_URL, INDEXABLE_MONEY_ROUTES } from '../config/site.mjs';
+import { SITE_URL, INDEXABLE_MONEY_ROUTES, INDEXABLE_SEO_ROUTES } from '../config/site.mjs';
 
 const dist = path.join(process.cwd(), 'dist');
 const errors = [];
@@ -19,7 +19,7 @@ const TITLE_MAX = 60;
 const DESC_MIN = 70;
 const DESC_MAX = 155;
 const MIN_ARTICLE_WORDS = 40;
-const WORD_COUNT_SKIP = new Set(['/', '/faq/', '/about/', '/forum/']);
+const WORD_COUNT_SKIP = new Set(['/', '/faq/', '/about/', '/forum/', '/support/']);
 
 function articleWordCount(html) {
   const chunk =
@@ -120,15 +120,15 @@ function checkPage(route) {
     errors.push(`${route}: missing WebSite JSON-LD`);
   }
 
-  const productRoutes = new Set(['/', '/cloud-dma/']);
+  const productRoutes = new Set(['/mw4-cheats/']);
   const hasProduct = html.includes('"@type":"Product"') || html.includes('"@type": "Product"');
   if (hasProduct && !productRoutes.has(route)) {
-    errors.push(`${route}: Product JSON-LD is only used on the homepage and Cloud DMA page`);
+    errors.push(`${route}: Product JSON-LD is only used on the main MW4 cheats product page`);
   }
   if (!hasProduct && productRoutes.has(route)) {
     errors.push(`${route}: missing Product JSON-LD`);
   }
-  const offerRoutes = new Set(['/', '/cloud-dma/']);
+  const offerRoutes = new Set([]);
   const hasOffer = html.includes('"@type":"Offer"') || html.includes('"@type": "Offer"');
   if (hasOffer && !offerRoutes.has(route)) {
     errors.push(`${route}: Offer JSON-LD is only used on the homepage and Cloud DMA page`);
@@ -155,7 +155,7 @@ function checkPage(route) {
 
 const titles = new Map();
 
-for (const route of INDEXABLE_MONEY_ROUTES) {
+for (const route of INDEXABLE_SEO_ROUTES) {
   checkPage(route);
   const html = readHtml(route);
   if (!html) continue;
@@ -184,6 +184,20 @@ if (!fs.existsSync(sitemapPath)) {
   if (!sitemap.includes(SITE_URL)) {
     errors.push('sitemap.xml must use the configured site host');
   }
+
+  const urlBlocks = sitemap.match(/<url>[\s\S]*?<\/url>/g) ?? [];
+  for (const block of urlBlocks) {
+    const loc = block.match(/<loc>([^<]+)<\/loc>/)?.[1];
+    if (!block.includes('image:image')) {
+      errors.push(`sitemap.xml: ${loc ?? 'unknown URL'} missing image:image`);
+    }
+  }
+  for (const route of INDEXABLE_SEO_ROUTES) {
+    const expected = `${SITE_URL}${route === '/' ? '/' : route}`;
+    if (!sitemap.includes(`<loc>${expected}</loc>`)) {
+      errors.push(`sitemap.xml missing indexable route ${route}`);
+    }
+  }
 }
 
 const robots = fs.readFileSync(path.join(process.cwd(), 'public', 'robots.txt'), 'utf8');
@@ -196,4 +210,6 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`verify-seo: OK (${INDEXABLE_MONEY_ROUTES.length} money pages + sitemap/robots)`);
+console.log(
+  `verify-seo: OK (${INDEXABLE_SEO_ROUTES.length} SEO routes + ${INDEXABLE_MONEY_ROUTES.length} money pages + sitemap/robots)`,
+);

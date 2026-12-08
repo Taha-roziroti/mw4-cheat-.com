@@ -4,7 +4,7 @@ import { render } from 'astro:content';
 import { loadContentPage } from '../utils/loadContentPage';
 import { injectAffiliateLinksInEntry } from '../utils/affiliateLinks';
 
-const entry = await loadContentPage('home');
+const entry = await loadContentPage('/');
 const data = entry.data as { slug: string };
 const slug = data.slug.endsWith('/') ? data.slug : `${data.slug}/`;
 const { Content } = await render(injectAffiliateLinksInEntry(entry, slug));

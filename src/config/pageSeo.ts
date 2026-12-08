@@ -1,6 +1,5 @@
 /**
- * Central titles/descriptions (mirrors content/pages frontmatter).
- * Length targets: title ≤60 chars, description ≤155 chars (verify-seo.mjs).
+ * Central titles/descriptions (mirrors content/pages frontmatter where applicable).
  */
 
 export interface PageSeoEntry {
@@ -10,74 +9,110 @@ export interface PageSeoEntry {
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Rainbow Six Siege Cheats for PC | R6 Features',
+    title: 'MW4 Cheat Provider | Private MW4 Cheats',
     description:
-      "Review Zadeyo's Rainbow Six Siege cheats for PC, including listed player ESP, gadget ESP, aimbot, and access plans.",
+      'Explore MW4 cheats, aiming features, player ESP, radar, HWID spoofing, Cloud DMA, skin customization and game accounts.',
   },
-  '/r6-esp/': {
-    title: 'R6 ESP Cheat | Player & Gadget ESP Options',
+  '/mw4-cheats/': {
+    title: 'MW4 Cheats for PC | Aimbot and ESP',
     description:
-      'Explore the listed R6 ESP cheat options, including player details, skeleton styles, boxes, snaplines, and gadget indicators.',
-  },
-  '/r6-aimbot/': {
-    title: 'R6 Aimbot | FOV, Smoothness & Hitbox Settings',
-    description:
-      'Review the listed R6 aimbot controls, including FOV, smoothness, hitbox selection, and target-line settings for Rainbow Six Siege.',
-  },
-  '/r6-cheat-pricing/': {
-    title: 'Rainbow Six Siege Cheat Price | Plans & Add-ons',
-    description:
-      "Compare the Rainbow Six Siege cheat price with Zadeyo's listed HWID spoofer and Cloud DMA prices, including separate purchases.",
-  },
-  '/cloud-dma/': {
-    title: 'Cloud DMA Software | Single-PC Setup & Price',
-    description:
-      "Review Zadeyo's Cloud DMA software, including the $50 lifetime listing, the single-PC Hyper-V setup, and stated Windows requirements.",
+      'Explore MW4 cheats featuring aimbot, triggerbot, player ESP, 2D radar, Hajin DMZ loot information and additional features.',
   },
   '/hwid-spoofer/': {
-    title: 'R6 HWID Spoofer | BattlEye Support Listing',
+    title: 'HWID Spoofer | Hardware Identifier Tool',
     description:
-      'Review the R6 HWID spoofer listing, including BattlEye support names, the cleaner-included hardware spoofer, and access plans from Zadeyo.',
+      'Explore the HWID Spoofer, including hardware identifier changes and its included hardware cleaner.',
   },
-  '/r6-cheat-requirements/': {
-    title: 'R6 Cheat Setup Requirements | Windows & Hyper-V',
+  '/cloud-dma/': {
+    title: 'Cloud DMA | DMA Infrastructure Software',
     description:
-      'Check the R6 cheat setup requirements, including listed Windows, security, virtualization, and memory needs for Siege and Cloud DMA.',
+      'Explore Cloud DMA, its Hyper-V virtual environment, DMA infrastructure and encrypted activation service.',
   },
-  '/faq/': {
-    title: 'FAQ for Rainbow Six Siege access',
+  '/skin-changer-cheats/': {
+    title: 'Skin Changer Cheats | Weapon and Character Skins',
     description:
-      'Answers about the listed Siege access prices, the separate Cloud DMA purchase, and the Windows notes published for this PC setup.',
+      'Explore Skin Changer Cheats for premium weapon skins, character outfits and rare knife variants across major gaming titles.',
   },
-  '/support/': {
-    title: 'Support for Rainbow Six Siege listing questions',
+  '/game-accounts/': {
+    title: 'Game Accounts | Ranked, Leveled and Starter Accounts',
     description:
-      'Send questions about the listed Siege prices, Cloud DMA, the HWID spoofer, and the published Windows notes. This site does not run the vendor checkout.',
+      'Explore ready-made game accounts in ranked, leveled and starter categories with secure credential handoff after checkout.',
   },
-  '/about/': {
-    title: 'About this Rainbow Six Siege listing',
+  '/best-mw4-cheats/': {
+    title: 'Best MW4 Cheats | Feature Information',
     description:
-      "This site lists Zadeyo's Rainbow Six Siege features, access prices, Cloud DMA, and the HWID spoofer. It is not the game publisher.",
+      'Review the listed MW4 aiming, player ESP, radar and DMZ loot features while researching MW4 cheat products.',
   },
-  '/privacy/': {
-    title: 'Privacy policy for this Rainbow Six Siege site',
+  '/blog/': {
+    title: 'MW4 Cheat Guides and Tutorials | Blog',
     description:
-      'How this site handles analytics, support email, and referrals when a shopper opens Zadeyo checkout for Siege, Cloud DMA, or the HWID spoofer.',
+      'Read MW4 cheat guides covering product features, player ESP, setup information and RICOCHET-related topics.',
   },
-  '/terms/': {
-    title: 'Terms for purchases from this Siege listing',
+  '/blog/mw4-cheat-features/': {
+    title: 'MW4 Cheat Features Explained | Aimbot and ESP',
     description:
-      'Rules for using this Rainbow Six Siege listing, including Zadeyo purchases, refunds, and the split between this site and the vendor.',
+      'Learn about MW4 cheat features, including aimbot, triggerbot, player ESP, radar and Hajin DMZ loot information.',
+  },
+  '/blog/mw4-cheat-setup-guide/': {
+    title: 'How to Set Up MW4 Cheats on PC',
+    description:
+      'Review the MW4 saved configuration information for 6v6 and DMZ and find the official product setup information.',
+  },
+  '/blog/mw4-esp-explained/': {
+    title: 'MW4 ESP Explained | Player Visuals and Radar',
+    description:
+      'Understand MW4 ESP features, including player boxes, skeletons, health, armor, distance and 2D radar.',
+  },
+  '/blog/mw4-ricochet-detection/': {
+    title: 'How RICOCHET Detects Cheats | MW4 Guide',
+    description: 'Read information about RICOCHET anti-cheat and Modern Warfare cheat detection.',
   },
   '/forum/': {
-    title: 'No forum on this Rainbow Six Siege site',
+    title: 'MW4 Cheat Community | Discussions',
     description:
-      'This site has no discussion forum. Questions about the listed Siege prices, Cloud DMA, and the HWID spoofer go to the support page.',
+      'Explore MW4 cheat community discussions covering features, detection topics, compatibility and troubleshooting.',
+  },
+  '/forum/mw4-cheat-compatibility/': {
+    title: 'MW4 Cheats Compatibility | Community Discussion',
+    description:
+      'Discuss MW4 cheats compatibility, including the listed 6v6, Ground War and Hajin DMZ game modes.',
+  },
+  '/forum/mw4-cheat-detection/': {
+    title: 'Are MW4 Cheats Detected? Community Discussion',
+    description:
+      'Discuss RICOCHET, MW4 cheat detection topics and community questions about game security.',
+  },
+  '/forum/mw4-cheat-troubleshooting/': {
+    title: 'MW4 Cheats Not Working | Troubleshooting Forum',
+    description:
+      'Discuss MW4 cheats not working, software questions, patch updates and product troubleshooting topics.',
+  },
+  '/faq/': {
+    title: 'MW4 Cheats FAQ | Features and Product Support',
+    description:
+      'Find answers about MW4 cheats, product features, HWID spoofing, Cloud DMA, Skin Changer, game accounts and support.',
+  },
+  '/support/': {
+    title: 'Product Support | Discord Assistance',
+    description:
+      'Contact product support through Discord for assistance with the products and update-related questions.',
+  },
+  '/about/': {
+    title: 'About MW4 Cheat Provider',
+    description:
+      'Learn who publishes mw4-cheat.com, how guides are researched, and where to send corrections about MW4 product pages.',
+  },
+  '/privacy/': {
+    title: 'Privacy Policy | MW4 Cheat Provider',
+    description: 'How mw4-cheat.com handles analytics, email, and checkout sessions for MW4 shoppers in the United States.',
+  },
+  '/terms/': {
+    title: 'Terms of Service | MW4 Cheat Provider',
+    description: 'Terms for using mw4-cheat.com and purchasing third-party MW4 software through linked checkout pages.',
   },
   '/trainer-alternatives/': {
-    title: 'Paid and free tools | Siege listings only',
-    description:
-      "This site does not compare free trainers. It lists Zadeyo's Rainbow Six Siege access prices, ESP, aimbot, Cloud DMA, and the HWID spoofer.",
+    title: 'MW4 Cheat Resources',
+    description: 'This page moved. Compare MW4 cheat providers on the best MW4 cheats comparison guide.',
   },
 };
 

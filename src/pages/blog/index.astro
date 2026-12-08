@@ -1,0 +1,62 @@
+---
+import '../../styles/blog-pages.css';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BlogCard from '../../components/BlogCard.astro';
+import { blogPosts } from '../../data/blog/posts';
+import { getPageSeoEntry } from '../../config/pageSeo';
+import { loadContentPage } from '../../utils/loadContentPage';
+import { render } from 'astro:content';
+import { injectAffiliateLinksInEntry } from '../../utils/affiliateLinks';
+import { breadcrumbSchema, collectionPageSchema, webPageSchema } from '../../utils/schema';
+import { ogImageForPath } from '../../data/site';
+
+const seo = getPageSeoEntry('/blog/')!;
+const entry = await loadContentPage('/blog/');
+const data = entry.data as { title: string; description: string; slug: string };
+const { Content } = await render(injectAffiliateLinksInEntry(entry, '/blog/'));
+const featured = blogPosts.find((p) => p.featured) ?? blogPosts[0];
+const rest = blogPosts.filter((p) => p.slug !== featured?.slug);
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Blog', path: '/blog/' },
+];
+
+const jsonLd = [
+  webPageSchema({ name: data.title, description: data.description, url: '/blog/' }),
+  collectionPageSchema({ name: data.title, description: data.description, url: '/blog/' }),
+  breadcrumbSchema(breadcrumbs),
+];
+---
+
+<BaseLayout title={seo.title} description={seo.description} ogImage={ogImageForPath('/blog/')} jsonLd={jsonLd}>
+  <section class="border-b border-border bg-muted/20 py-10 md:py-12">
+    <div class="mx-auto max-w-6xl px-5">
+      <Breadcrumbs items={breadcrumbs} />
+      <article class="content-markdown mt-8 max-w-3xl" data-content-body>
+        <Content />
+      </article>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-16" aria-labelledby="blog-grid-title">
+    <div class="mx-auto max-w-6xl px-5">
+      <h2 id="blog-grid-title" class="sr-only">Latest MW4 cheat guides</h2>
+      {featured ? <BlogCard post={featured} layout="featured" eager /> : null}
+      <div id="blog-grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-reveal-stagger>
+        {rest.map((post, i) => (
+          <BlogCard post={post} index={i} showDate />
+        ))}
+      </div>
+      <p id="blog-empty" class="mt-8 hidden text-center text-muted-foreground">
+        No articles match this filter yet.
+      </p>
+    </div>
+  </section>
+
+  <script>
+    import { initBlogIndexFilters } from '../../scripts/blog-index';
+    initBlogIndexFilters('No articles match this filter yet.');
+  </script>
+</BaseLayout>

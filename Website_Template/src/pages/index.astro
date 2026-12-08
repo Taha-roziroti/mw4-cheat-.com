@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HomeLanding from '../components/HomeLanding.astro';
+import { loadContentPage } from '../utils/loadContentPage';
+import { jsonLdForContentPage } from '../utils/contentPageJsonLd';
+import { ogImageForPath } from '../data/site';
+import { PLACEHOLDER_COPY } from '../data/placeholders';
+import { faqPageSchemaFromPairs, itemListSchema, webPageSchema } from '../utils/schema';
+import { faqItemsFromMarkdown } from '../utils/markdownFaq';
+import { productJsonLdForRoute } from '../utils/productPageJsonLd';
+import { HERO_SECTION_LCP_PRELOAD } from '../data/showcaseImages';
+
+const homeEntry = await loadContentPage('home');
+const home = homeEntry.data as { title: string; description: string; slug: string };
+const homeFaqs = faqItemsFromMarkdown(homeEntry.body);
+const productLd = productJsonLdForRoute('/', home.title, home.description, 'main-product');
+
+const jsonLd = [
+  webPageSchema({
+    name: home.title,
+    description: home.description,
+    url: '/',
+  }),
+  itemListSchema([
+    { name: '[List item] Feature A', url: '/feature-a/' },
+    { name: '[List item] Feature B', url: '/feature-b/' },
+    { name: '[List item] Pricing', url: '/pricing/' },
+    { name: '[List item] Cloud DMA', url: '/cloud-dma/' },
+    { name: '[List item] HWID utility', url: '/hwid-spoofer/' },
+    { name: '[List item] Requirements', url: '/requirements/' },
+  ]),
+  ...(productLd ? [productLd] : []),
+  ...jsonLdForContentPage({
+    route: '/',
+    seoTitle: home.title,
+    metaDescription: home.description,
+    schemaTypes: ['BreadcrumbList'],
+  }),
+  ...(homeFaqs.length >= 2 ? [faqPageSchemaFromPairs(homeFaqs)] : []),
+];
+---
+
+<BaseLayout
+  title={home.title}
+  description={home.description}
+  jsonLd={jsonLd}
+  ogImage={ogImageForPath('/')}
+  ogImageAlt={PLACEHOLDER_COPY.title}
+  logoAlt={`${PLACEHOLDER_COPY.title} – logo`}
+>
+  <link
+    slot="head"
+    rel="preload"
+    as="image"
+    href={HERO_SECTION_LCP_PRELOAD}
+    type="image/webp"
+    fetchpriority="high"
+  />
+  <HomeLanding />
+</BaseLayout>

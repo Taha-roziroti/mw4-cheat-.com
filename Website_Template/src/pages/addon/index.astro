@@ -1,0 +1,27 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description = '[Page description] Add-on summary placeholder for this route.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: '[Page title] Add-on',
+    description,
+    url: '/addon/',
+    datePublished: '2026-12-06',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/addon/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: '[Breadcrumb label] Add-on', path: '/addon/' },
+  ]}
+  checkoutProduct="cloud-dma"
+  showAdditionalCosts
+  extraJsonLd={extraJsonLd}
+/>

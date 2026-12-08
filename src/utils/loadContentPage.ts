@@ -32,6 +32,7 @@ function pageMatchesId(page: { id: string; data: unknown }, id: string): boolean
   if (stem === wantStem || stem.endsWith(`/${wantStem}`)) return true;
 
   if ((id === 'home' || id === 'index') && data.slug === '/') return true;
+  if (page.id === 'home' && (normalizedId === '/' || id === 'home')) return true;
 
   return false;
 }

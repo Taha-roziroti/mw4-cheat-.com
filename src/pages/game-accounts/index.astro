@@ -1,0 +1,27 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description =
+  'Explore ready-made game accounts in ranked, leveled and starter categories with secure credential handoff after checkout.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'Game Accounts',
+    description,
+    url: '/game-accounts/',
+    datePublished: '2026-03-01',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/game-accounts/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Game Accounts', path: '/game-accounts/' },
+  ]}
+  checkoutProduct="game-accounts"
+  extraJsonLd={extraJsonLd}
+/>

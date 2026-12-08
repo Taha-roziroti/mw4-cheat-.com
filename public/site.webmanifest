@@ -1,7 +1,7 @@
 {
-  "name": "[Site name]",
-  "short_name": "[Site name]",
-  "description": "[Site description]",
+  "name": "MW4 Cheat Provider",
+  "short_name": "MW4 Cheats",
+  "description": "MW4 cheat guides, product research, and PC setup information for US players.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f0f14",

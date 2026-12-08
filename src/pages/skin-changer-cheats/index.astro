@@ -1,0 +1,27 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const description =
+  'Explore Skin Changer Cheats for premium weapon skins, character outfits and rare knife variants across major gaming titles.';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'Skin Changer Cheats',
+    description,
+    url: '/skin-changer-cheats/',
+    datePublished: '2026-03-01',
+    articleType: 'Article',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="/skin-changer-cheats/"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Skin Changer', path: '/skin-changer-cheats/' },
+  ]}
+  checkoutProduct="skin-changer"
+  extraJsonLd={extraJsonLd}
+/>

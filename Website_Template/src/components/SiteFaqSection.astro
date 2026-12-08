@@ -1,0 +1,57 @@
+---
+import type { SiteFaqItem, FaqTopic } from '../data/faq';
+import FaqSection from './FaqSection.astro';
+import {
+  SITE_FAQ_FILTER_TOPICS,
+  SITE_FAQ_SECTION_COPY,
+  CONTEXTUAL_FAQ_SECTION_COPY,
+  faqFilterTopicsForItems,
+} from '../data/faq';
+
+interface Props {
+  items: SiteFaqItem[];
+  id?: string;
+  titleId?: string;
+  titleAs?: 'h1' | 'h2';
+  eyebrow?: string;
+  title?: string;
+  subtitle?: string;
+  showFilters?: boolean;
+  class?: string;
+  /** Full /faq/ experience — all topics chip bar */
+  variant?: 'full' | 'contextual';
+  filterTopics?: FaqTopic[];
+}
+
+const {
+  items,
+  id,
+  titleId = 'faq-heading',
+  titleAs,
+  eyebrow: eyebrowProp,
+  title: titleProp,
+  subtitle: subtitleProp,
+  showFilters: showFiltersProp,
+  class: className,
+  variant = 'contextual',
+  filterTopics: filterTopicsProp,
+} = Astro.props;
+
+const copy = variant === 'full' ? SITE_FAQ_SECTION_COPY : CONTEXTUAL_FAQ_SECTION_COPY;
+const filterTopics =
+  filterTopicsProp ?? (variant === 'full' ? SITE_FAQ_FILTER_TOPICS : faqFilterTopicsForItems(items));
+const showFilters = showFiltersProp ?? filterTopics.length > 1;
+---
+
+<FaqSection
+  id={id}
+  items={items}
+  eyebrow={eyebrowProp ?? copy.eyebrow}
+  title={titleProp ?? copy.title}
+  subtitle={subtitleProp ?? copy.subtitle}
+  titleId={titleId}
+  showFilters={showFilters}
+  filterTopics={filterTopics}
+  titleAs={titleAs ?? (variant === 'full' ? 'h2' : 'h1')}
+  class={className}
+/>

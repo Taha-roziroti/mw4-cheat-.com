@@ -1,0 +1,292 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../Breadcrumbs.astro';
+import CheckoutProductPicker, { type CheckoutProductId } from '../checkout/CheckoutProductPicker.astro';
+import AdditionalCostsCallout from '../checkout/AdditionalCostsCallout.astro';
+import ContentFigures from './ContentFigures.astro';
+import ContentHeroImage from './ContentHeroImage.astro';
+import { defaultWebpSrc, HERO_IMAGE_WIDTHS } from '../../utils/responsiveImage';
+import {
+  breadcrumbsForRoute,
+  defaultEndCtaHref,
+  jsonLdForContentPage,
+} from '../../utils/contentPageJsonLd';
+import { Button } from '@/components/starwind/button';
+import { loadContentPage } from '../../utils/loadContentPage';
+import { getPageSeoEntry } from '../../config/pageSeo';
+import { INDEXABLE_MONEY_ROUTES } from '../../../config/site.mjs';
+import { ogImageForPath } from '../../data/site';
+import SiteFaqSection from '../SiteFaqSection.astro';
+import { faqFilterTopicsForItems, getContentPageFaqs } from '../../data/faq';
+
+interface Props {
+  id: string;
+}
+
+const { id } = Astro.props;
+const entry = await loadContentPage(id);
+
+const data = entry.data;
+const { Content: FullContent } = await render(entry);
+
+const route = 'route' in data ? data.route : 'slug' in data ? data.slug : '/';
+const pageSeo = getPageSeoEntry(route);
+const layoutTitle = pageSeo?.title ?? ('seoTitle' in data ? data.seoTitle : data.title);
+const layoutDescription =
+  pageSeo?.description ?? ('metaDescription' in data ? data.metaDescription : data.description);
+
+const schemaTypes = 'schemaTypes' in data ? data.schemaTypes : ['WebPage'];
+const breadcrumbs = breadcrumbsForRoute(route);
+const jsonLd = jsonLdForContentPage({
+  route,
+  seoTitle: layoutTitle,
+  metaDescription: layoutDescription,
+  schemaTypes,
+  articlePublished: 'articlePublished' in data ? data.articlePublished : undefined,
+});
+const ctaHref =
+  ('endCtaHref' in data ? data.endCtaHref : undefined) ??
+  defaultEndCtaHref(route, 'checkout' in data ? data.checkout : undefined);
+const sidebarDefaultProduct: CheckoutProductId =
+  'checkout' in data && data.checkout === 'cloud-dma'
+    ? 'cloud-dma'
+    : 'checkout' in data && data.checkout === 'hwid-spoofer'
+      ? 'hwid-spoofer'
+      : 'main-product';
+const useProductShell =
+  'layout' in data && (data.layout === 'product' || data.layout === 'pricing');
+const ogType = 'layout' in data && data.layout === 'article' ? 'article' : 'website';
+const lcpPreload =
+  route === '/' && 'heroImage' in data && data.heroImage
+    ? defaultWebpSrc(data.heroImage.src, HERO_IMAGE_WIDTHS)
+    : null;
+
+const logoAltByRoute: Record<string, string> = {
+  '/': 'Home – logo',
+  '/pricing/': '[Image description]',
+  '/addon/': '[Image description]',
+  '/utility/': '[Image description]',
+  '/feature-a/': '[Image description]',
+  '/feature-b/': '[Image description]',
+  '/feature-b/': '[Image description]',
+  '/review/': '[Image description]',
+};
+const logoAlt = logoAltByRoute[route];
+const moneyGuideShell = INDEXABLE_MONEY_ROUTES.includes(route);
+const pageFaqs = getContentPageFaqs(route);
+const pageFaqTopics = pageFaqs ? faqFilterTopicsForItems(pageFaqs) : [];
+---
+
+<BaseLayout
+  title={layoutTitle}
+  description={layoutDescription}
+  jsonLd={jsonLd}
+  ogType={ogType}
+  ogImage={ogImageForPath(route)}
+  ogImageAlt={
+    ('heroImage' in data ? data.heroImage?.alt : undefined) ??
+    layoutTitle
+  }
+  articlePublishedTime={'articlePublished' in data ? data.articlePublished : undefined}
+  logoAlt={logoAlt}
+>
+  {lcpPreload ? (
+    <link slot="head" rel="preload" as="image" href={lcpPreload} type="image/webp" fetchpriority="high" />
+  ) : null}
+  {
+    useProductShell && (data.checkout || data.layout === 'pricing') ? (
+      <section
+        class:list={[
+          'money-page-shell border-b border-border bg-muted/20 py-10 md:py-14',
+          moneyGuideShell && 'money-page-shell--guide',
+        ]}
+      >
+        <div class="mx-auto max-w-6xl px-5">
+          <Breadcrumbs items={breadcrumbs} class="mb-6 md:mb-8" />
+        </div>
+        <div class="money-page-grid mx-auto grid max-w-6xl items-start gap-10 px-5 lg:grid-cols-[1fr_minmax(18rem,22rem)]">
+          <div class="min-w-0">
+            <article
+              class:list={[
+                'content-markdown',
+                data.route === '/' && 'home-page-shell',
+                data.heroImage && data.route === '/' && 'product-hero-after-h1',
+              ]}
+              data-content-body
+            >
+              {data.heroImage && data.route === '/' ? (
+                <ContentHeroImage
+                  src={data.heroImage.src}
+                  alt={data.heroImage.alt}
+                  priority={true}
+                  class="hero-after-title"
+                />
+              ) : null}
+              {FullContent ? <FullContent /> : null}
+              {data.heroImage && data.route !== '/' ? (
+                <ContentHeroImage
+                  src={data.heroImage.src}
+                  alt={data.heroImage.alt}
+                  priority={false}
+                  class="mt-8"
+                />
+              ) : null}
+              <ContentFigures figures={data.figures} />
+            </article>
+            <div class="not-prose mt-8 lg:hidden">
+              <CheckoutProductPicker defaultProduct={sidebarDefaultProduct} />
+            </div>
+            {data.showAdditionalCostsCallout ? (
+              <AdditionalCostsCallout class="not-prose mt-8" />
+            ) : null}
+          </div>
+          <div class="hidden lg:block">
+            <CheckoutProductPicker defaultProduct={sidebarDefaultProduct} />
+          </div>
+        </div>
+      </section>
+    ) : (
+      <article
+        class:list={[
+          'content-markdown guide-page-shell border-b border-border bg-muted/20 py-10 md:py-14',
+          moneyGuideShell && 'money-page-shell--guide',
+        ]}
+      >
+        <div class="mx-auto max-w-6xl px-5">
+          <Breadcrumbs items={breadcrumbs} class="mb-6 md:mb-8" />
+          <div class="mt-2 max-w-3xl" data-content-body>
+            {FullContent ? <FullContent /> : null}
+            <ContentFigures figures={data.figures} />
+            {data.showAdditionalCostsCallout ? (
+              <AdditionalCostsCallout class="not-prose my-10" />
+            ) : null}
+          </div>
+        </div>
+      </article>
+    )
+  }
+
+  {
+    pageFaqs && pageFaqs.length > 0 ? (
+      <SiteFaqSection
+        id="page-faq"
+        titleId="page-faq-title"
+        titleAs="h2"
+        items={pageFaqs}
+        showFilters={pageFaqTopics.length > 1}
+        filterTopics={pageFaqTopics}
+        class="border-t border-border"
+      />
+    ) : null
+  }
+
+  {
+    data.endCtaLabel ? (
+      <div class="border-t border-border bg-muted/20 py-10 md:py-12">
+        <div class="mx-auto flex max-w-6xl flex-col items-start gap-4 px-5" data-reveal="up">
+          <p class="text-lg font-semibold text-foreground">{data.endCtaLabel}</p>
+          <Button as="a" href={ctaHref} variant="primary" size="lg" class="rounded-xl">
+            Continue to checkout
+          </Button>
+        </div>
+      </div>
+    ) : null
+  }
+</BaseLayout>
+
+<style is:global>
+  @media (max-width: 639px) {
+    .content-markdown {
+      padding-inline: 0.25rem;
+    }
+    .content-markdown :where(h1) {
+      font-size: 1.75rem;
+    }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .content-markdown {
+      max-width: 40rem;
+    }
+  }
+  .content-markdown :where(h1) {
+    font-family: var(--font-heading, inherit);
+    font-size: clamp(1.875rem, 4vw, 2.5rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.12;
+    margin-bottom: 1rem;
+    color: var(--foreground);
+  }
+  .content-markdown :where(h2) {
+    font-family: var(--font-heading, inherit);
+    font-size: 1.375rem;
+    font-weight: 700;
+    margin-top: 2.5rem;
+    margin-bottom: 0.75rem;
+    scroll-margin-top: 7rem;
+  }
+  .content-markdown :where(h3) {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .content-markdown :where(p, ul, ol) {
+    color: var(--muted-foreground);
+    line-height: 1.7;
+    margin-top: 0.75rem;
+  }
+  .content-markdown :where(ul) {
+    list-style: disc;
+    padding-left: 1.25rem;
+  }
+  .content-markdown :where(ol) {
+    list-style: decimal;
+    padding-left: 1.25rem;
+  }
+  .content-markdown :where(li + li) {
+    margin-top: 0.35rem;
+  }
+  .content-markdown :where(a:not([data-slot='button'])) {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .content-markdown :where(strong) {
+    color: var(--foreground);
+    font-weight: 600;
+  }
+  .content-markdown :where(table) {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 0.875rem;
+  }
+  .content-markdown :where(th, td) {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+  }
+  .content-markdown :where(th) {
+    background: color-mix(in oklab, var(--muted) 50%, transparent);
+    color: var(--foreground);
+    font-weight: 600;
+  }
+  .product-hero-after-h1 {
+    display: flex;
+    flex-direction: column;
+  }
+  .product-hero-after-h1 h1 {
+    order: 1;
+    margin-bottom: 0.75rem;
+  }
+  .product-hero-after-h1 .hero-after-title {
+    order: 2;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+  }
+  .product-hero-after-h1 h1 ~ * {
+    order: 3;
+  }
+</style>

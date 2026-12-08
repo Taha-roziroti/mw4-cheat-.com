@@ -1,16 +1,15 @@
-/** Short chooser copy keyed by page slug. */
-
-export const GO_CHECKOUT_INTRO =
-  'The vendor page asks for 31 days or lifetime. This page only asks which product.';
+/** Short copy above the product picker on pages without a single default checkout SKU. */
 
 export const CHECKOUT_CHOOSER_INTRO: Record<string, string> = {
-  '/r6-cheat-pricing/': 'Choose Siege access, Cloud DMA, or the HWID spoofer. Duration is chosen on the vendor page.',
-  '/r6-esp/': 'The ESP listing is part of Siege access. Cloud DMA and the spoofer are separate products.',
-  '/r6-aimbot/': 'The aimbot rows are part of Siege access. Cloud DMA and the spoofer are separate products.',
-  '/r6-cheat-requirements/': 'These notes are requirements only. Pick a product here if you continue to checkout.',
+  '/best-mw4-cheats/':
+    'Select the product you want to purchase. Plan length and billing are handled on the checkout site.',
+  '/blog/':
+    'Select the product you want to purchase. Plan length and billing are handled on the checkout site.',
 };
 
+export const GO_CHECKOUT_INTRO =
+  'Select MW4 Cheats, Cloud DMA, HWID Spoofer, Skin Changer, or Game Accounts. Plan length and billing are handled on the checkout site.';
+
 export function checkoutChooserIntroForSlug(slug: string): string | undefined {
-  const key = slug.endsWith('/') ? slug : `${slug}/`;
-  return CHECKOUT_CHOOSER_INTRO[key];
+  return CHECKOUT_CHOOSER_INTRO[slug];
 }

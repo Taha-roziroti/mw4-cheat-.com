@@ -1,0 +1,26 @@
+version: '0.2'
+language: en-US
+dictionaries:
+  - softwareTerms
+  - typescript
+  - companies
+words:
+  - frontmatter
+  - hypervisor
+  - Hyper-V
+  - HVCI
+  - HWID
+  - hwid
+  - srcset
+  - webp
+  - Astro
+  - Starwind
+  - Embla
+  - spoofer
+  - bento
+ignorePaths:
+  - dist/**
+  - node_modules/**
+  - package-lock.json
+  - src/i18n/en.ts
+  - src/data/faq.ts

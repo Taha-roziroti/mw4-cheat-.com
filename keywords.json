@@ -1,57 +1,21 @@
 {
-  "website": "example.com",
+  "website": "mw4-cheat.com",
   "language": "en-US",
   "market": "United States",
-  "seo_strategy": "One primary keyword per page. Secondaries are phrases already used on that page.",
+  "seo_strategy": "One primary keyword per page. No competing synonym URLs.",
   "pages": [
-    {
-      "path": "/",
-      "page_type": "Homepage",
-      "primary_keyword": "Rainbow Six Siege cheats",
-      "secondary_keywords": ["player ESP", "aimbot", "Cloud DMA"],
-      "intent": "commercial"
-    },
-    {
-      "path": "/r6-esp/",
-      "page_type": "Feature spoke",
-      "primary_keyword": "R6 ESP cheat",
-      "secondary_keywords": ["player ESP", "gadget ESP"],
-      "intent": "commercial"
-    },
-    {
-      "path": "/r6-aimbot/",
-      "page_type": "Feature spoke",
-      "primary_keyword": "R6 aimbot",
-      "secondary_keywords": ["hitbox", "FOV"],
-      "intent": "commercial"
-    },
-    {
-      "path": "/r6-cheat-pricing/",
-      "page_type": "Pricing",
-      "primary_keyword": "Rainbow Six Siege cheat price",
-      "secondary_keywords": ["HWID spoofer", "Cloud DMA"],
-      "intent": "transactional"
-    },
-    {
-      "path": "/cloud-dma/",
-      "page_type": "Setup",
-      "primary_keyword": "Cloud DMA software",
-      "secondary_keywords": ["Hyper-V", "single-PC"],
-      "intent": "commercial"
-    },
-    {
-      "path": "/hwid-spoofer/",
-      "page_type": "Utility",
-      "primary_keyword": "R6 HWID spoofer",
-      "secondary_keywords": ["BattlEye", "Hardware Spoofer"],
-      "intent": "commercial"
-    },
-    {
-      "path": "/r6-cheat-requirements/",
-      "page_type": "Guide",
-      "primary_keyword": "R6 cheat setup requirements",
-      "secondary_keywords": ["Windows 11", "Hyper-V"],
-      "intent": "informational"
-    }
+    { "path": "/", "primary_keyword": "MW4 cheat provider", "intent": "commercial investigation" },
+    { "path": "/mw4-cheats/", "primary_keyword": "MW4 cheats", "intent": "transactional" },
+    { "path": "/best-mw4-cheats/", "primary_keyword": "best MW4 cheats", "intent": "commercial investigation" },
+    { "path": "/blog/", "primary_keyword": "MW4 cheat guides", "intent": "informational" },
+    { "path": "/blog/mw4-cheat-features/", "primary_keyword": "MW4 cheat features", "intent": "informational" },
+    { "path": "/blog/mw4-cheat-setup-guide/", "primary_keyword": "how to set up MW4 cheats", "intent": "informational" },
+    { "path": "/blog/mw4-esp-explained/", "primary_keyword": "MW4 ESP explained", "intent": "informational" },
+    { "path": "/blog/mw4-ricochet-detection/", "primary_keyword": "how RICOCHET detects cheats", "intent": "informational" },
+    { "path": "/forum/", "primary_keyword": "MW4 cheat community", "intent": "community" },
+    { "path": "/forum/mw4-cheat-compatibility/", "primary_keyword": "MW4 cheats compatibility", "intent": "community" },
+    { "path": "/forum/mw4-cheat-detection/", "primary_keyword": "are MW4 cheats detected", "intent": "community" },
+    { "path": "/forum/mw4-cheat-troubleshooting/", "primary_keyword": "MW4 cheats not working", "intent": "community" },
+    { "path": "/faq/", "primary_keyword": "MW4 cheats FAQ", "intent": "informational" }
   ]
 }

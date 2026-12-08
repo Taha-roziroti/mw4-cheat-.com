@@ -1,0 +1,105 @@
+/**
+ * Explicit phone / tablet breakpoints for audited indexable templates.
+ */
+
+@media (max-width: 639px) {
+  .legal-page-shell {
+    padding-inline: 1rem;
+  }
+  .legal-page-shell h1 {
+    font-size: 1.75rem;
+  }
+  .guide-page-shell h1 {
+    font-size: 1.75rem;
+  }
+  .support-page-shell,
+  .contact-page-shell,
+  .faq-page-shell,
+  .home-page-shell,
+  .money-page-shell--guide {
+    padding-inline: 1rem;
+  }
+  .money-page-grid {
+    padding-inline: 1rem;
+    gap: 1.5rem;
+  }
+  .blog-page-shell,
+  .forum-page {
+    padding-inline: 1rem;
+  }
+  .forum-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+  }
+  .forum-hero h1 {
+    font-size: 2rem;
+  }
+  .forum-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+  .forum-layout {
+    grid-template-columns: 1fr;
+  }
+  .blog-page-shell h1 {
+    font-size: 1.75rem;
+  }
+  .money-page-shell--guide :where(h1) {
+    font-size: 1.75rem;
+  }
+  .support-section__inner {
+    padding-inline: 1rem;
+  }
+  .support-section__cards {
+    grid-template-columns: 1fr;
+  }
+  .share-links {
+    padding-inline: 1rem;
+  }
+  .content-markdown :where(table) {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .legal-page-shell {
+    max-width: 42rem;
+    margin-inline: auto;
+  }
+  .guide-page-shell {
+    padding-inline: 1.25rem;
+  }
+  .support-page-shell .mx-auto,
+  .contact-page-shell .mx-auto,
+  .faq-page-shell .mx-auto,
+  .blog-page-shell .mx-auto,
+  .money-page-grid {
+    max-width: 40rem;
+    margin-inline: auto;
+  }
+  article.money-page-shell--guide {
+    padding-inline: 1.25rem;
+  }
+  .home-page-shell {
+    padding-inline: 1.25rem;
+  }
+  .forum-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .forum-sidebar {
+    order: -1;
+  }
+  .support-section__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .legal-page-shell {
+    max-width: 48rem;
+  }
+}

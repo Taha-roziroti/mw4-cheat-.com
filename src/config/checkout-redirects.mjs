@@ -1,48 +1,40 @@
-/** Visible buy links use these URLs directly so checkout does not pass through a bridge page. */
+/** Partner checkout URLs (used directly on product pages and after product selection). */
 export const AFFILIATE_LINK_PLACEHOLDER = 'AFFILIATE_LINK_PLACEHOLDER';
 
 export const CHECKOUT_URLS = {
-  mainProduct: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frainbow-six-siege&sf=zadeyo',
+  mainProduct: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fmw4&sf=zadeyo',
   cloudDma: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fcloud-dma',
   hwidSpoofer: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fhwid-spoofer',
-  skinChanger: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frainbow-six-siege&sf=zadeyo',
-  ugc: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Frainbow-six-siege&sf=zadeyo',
+  skinChanger: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fskin-changer&sf=zadeyo',
+  ugc: 'https://zadeyo.com/go/TAHA?to=%2Fproducts%2Fugc&sf=zadeyo',
 };
 
-/** Slugs served by `src/pages/go/[slug].astro` (instant client redirect — no edge 302). */
-export const CHECKOUT_BRIDGE_SLUGS = ['main-product', 'cloud-dma', 'hwid-spoofer'];
+/** Slugs served by `src/pages/go/[slug].astro` (instant client redirect). */
+export const CHECKOUT_BRIDGE_SLUGS = [
+  'main-product',
+  'cloud-dma',
+  'hwid-spoofer',
+  'skin-changer',
+  'ugc',
+];
 
 const bridgePathSet = new Set(CHECKOUT_BRIDGE_SLUGS.map((s) => `/go/${s}/`));
 
-/** Edge / serve redirects for legacy `/go/*` paths only (bridge slugs use static HTML). */
-export const CHECKOUT_PATH_REDIRECTS = new Map([
-  ['/go/main-product', CHECKOUT_URLS.mainProduct],
-  ['/go/main-product/', CHECKOUT_URLS.mainProduct],
-  ['/go/cloud-dma', CHECKOUT_URLS.cloudDma],
-  ['/go/cloud-dma/', CHECKOUT_URLS.cloudDma],
-  ['/go/hwid-spoofer', CHECKOUT_URLS.hwidSpoofer],
-  ['/go/hwid-spoofer/', CHECKOUT_URLS.hwidSpoofer],
-  ['/go/skin-changer', '/'],
-  ['/go/skin-changer/', '/'],
-  ['/go/ugc', '/'],
-  ['/go/ugc/', '/'],
-]);
+const SLUG_TO_PRODUCT = {
+  'main-product': 'mainProduct',
+  'cloud-dma': 'cloudDma',
+  'hwid-spoofer': 'hwidSpoofer',
+  'skin-changer': 'skinChanger',
+  ugc: 'ugc',
+};
+
+/** Edge / serve redirects for legacy `/go/*` paths (none use external URLs here). */
+export const CHECKOUT_PATH_REDIRECTS = new Map();
 
 export function checkoutDestinationForSlug(slug) {
-  switch (slug) {
-    case 'main-product':
-      return CHECKOUT_URLS.mainProduct;
-    case 'cloud-dma':
-      return CHECKOUT_URLS.cloudDma;
-    case 'hwid-spoofer':
-      return CHECKOUT_URLS.hwidSpoofer;
-    case 'skin-changer':
-      return CHECKOUT_URLS.skinChanger;
-    case 'ugc':
-      return CHECKOUT_URLS.ugc;
-    default:
-      return null;
-  }
+  const product = SLUG_TO_PRODUCT[slug];
+  if (!product) return null;
+  return CHECKOUT_URLS[product] ?? null;
 }
 
 function mergeSearchParams(destination, search) {

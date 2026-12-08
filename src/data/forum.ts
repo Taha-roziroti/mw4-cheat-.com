@@ -36,27 +36,60 @@ export function getForumPost(slug: string): ForumPost | undefined {
 
 export const forumPosts: ForumPost[] = [
   {
-    slug: 'welcome-placeholder',
-    category: 'General',
-    categoryTone: 'purple',
-    title: 'Forum thread placeholder',
-    excerpt: 'Replace this thread with real community topics when you launch.',
+    slug: 'mw4-cheat-compatibility',
+    category: 'Guides',
+    categoryTone: 'blue',
+    title: 'MW4 Cheats Compatibility: PC Requirements Discussion',
+    excerpt:
+      'Discuss Windows 10 and 11 requirements, HVCI, TPM, Secure Boot, and supported PC configurations.',
     author: 'Moderator',
     age: '1d ago',
-    commentsCount: 1,
+    commentsCount: 2,
     upvotes: 0,
-    flair: 'Placeholder',
+    flair: 'Compatibility',
     body: [
-      'This forum layout is functional: votes, replies, and categories render without sample game-specific posts.',
-      'Add threads in `src/data/forum.ts` or connect a backend when you are ready.',
+      'Share your Windows version and firmware settings when asking about Modern Warfare 4 third-party software.',
+      'See the setup guide and FAQ before posting loader errors.',
     ],
-    comments: [
-      {
-        author: 'Member',
-        age: '1d ago',
-        score: 0,
-        body: 'Reply placeholder — swap with real discussion content.',
-      },
+    comments: [],
+    sourcePath: '/forum/mw4-cheat-compatibility/',
+  },
+  {
+    slug: 'mw4-cheat-detection',
+    category: 'Community',
+    categoryTone: 'green',
+    title: 'Are MW4 Cheats Detected? Community Discussion',
+    excerpt:
+      'Discuss RICOCHET updates, account enforcement, and player experiences—without detection-free guarantees.',
+    author: 'Moderator',
+    age: '1d ago',
+    commentsCount: 2,
+    upvotes: 0,
+    flair: 'Detection',
+    body: [
+      'Anecdotal reports only—no seller can promise permanent safety.',
+      'Link to the RICOCHET guide for official context.',
     ],
+    comments: [],
+    sourcePath: '/forum/mw4-cheat-detection/',
+  },
+  {
+    slug: 'mw4-cheat-troubleshooting',
+    category: 'Guides',
+    categoryTone: 'blue',
+    title: 'MW4 Cheats Not Working? Troubleshooting Discussion',
+    excerpt:
+      'Loader problems, compatibility errors, and issues after game updates—share exact error text.',
+    author: 'Moderator',
+    age: '1d ago',
+    commentsCount: 2,
+    upvotes: 0,
+    flair: 'Support',
+    body: [
+      'Include your OS build, recent patches, and steps you already tried.',
+      'Check the setup guide and compatibility thread first.',
+    ],
+    comments: [],
+    sourcePath: '/forum/mw4-cheat-troubleshooting/',
   },
 ];

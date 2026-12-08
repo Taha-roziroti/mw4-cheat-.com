@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CheckoutProductChooser from '../../components/checkout/CheckoutProductChooser.astro';
+import { GO_CHECKOUT_INTRO } from '../../data/checkoutChooserIntro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+---
+
+<BaseLayout
+  title="[Page title] Checkout hub"
+  description="[Page description] Choose a product placeholder before affiliate checkout."
+  noindex={true}
+>
+  <article class="py-10 md:py-14">
+    <div class="mx-auto max-w-3xl px-5">
+      <Breadcrumbs
+        items={[
+          { name: 'Home', path: '/' },
+          { name: '[Breadcrumb label] Checkout', path: '/go/' },
+        ]}
+      />
+      <header class="mt-6">
+        <h1 class="text-3xl font-semibold tracking-tight text-foreground md:text-4xl">[H1 headline] Checkout</h1>
+        <p class="mt-3 text-muted-foreground">[Section paragraph] Product chooser placeholder intro.</p>
+      </header>
+      <div class="mt-8">
+        <CheckoutProductChooser intro={GO_CHECKOUT_INTRO} />
+      </div>
+    </div>
+  </article>
+</BaseLayout>

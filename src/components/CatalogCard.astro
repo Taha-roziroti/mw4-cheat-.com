@@ -46,7 +46,7 @@ const {
 } = Astro.props;
 
 const displayFeatures = features.slice(0, maxFeatures);
-const buyRel = buyUrl.startsWith('http') ? 'sponsored noopener' : undefined;
+const buyRel = buyUrl.startsWith('http') ? 'noopener noreferrer' : undefined;
 
 const statusBadgeIcon = (text: string): IconName => {
   if (/limited/i.test(text)) return 'alert';
