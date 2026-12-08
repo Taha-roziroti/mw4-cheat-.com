@@ -32,7 +32,7 @@ Use Discord for product-related support, including:
 
 Software builds are refreshed after game patches when the relevant product is affected.
 
-1. Watch the [Discord support channel](DISCORD_LINK_PLACEHOLDER) for patch announcements, estimated downtime, and go-live notes.
+1. Watch the [Discord patch announcement feed](DISCORD_LINK_PLACEHOLDER) for downtime windows and go-live notes.
 2. When an update is posted, pull the latest build through the same delivery method tied to your order.
 3. For MW4-specific release timing, see the home page patch updates section and the [community forum](/forum/) troubleshooting threads.
 
@@ -44,4 +44,4 @@ Read the [FAQ and product answers](/faq/).
 
 ## Product Information
 
-For MW4 feature information, visit the [MW4 cheats page](/mw4-cheats/).
+For MW4 feature information, visit the [MW4 cheats feature list](/mw4-cheats/).

@@ -77,6 +77,6 @@ The listed categories include ranked, leveled and starter game accounts. Stock r
 
 The product description specifies secure credential handoff after checkout.
 
-For additional assistance, visit the [product support page](/support/).
+For additional assistance, [open the support desk](/support/).
 
 Review the [MW4 cheat features](/mw4-cheats/).

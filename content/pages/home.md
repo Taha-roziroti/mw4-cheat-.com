@@ -14,33 +14,19 @@ MW4 and related PC products are revised after major Call of Duty title updates w
 
 **Scope:** MW4 Cheats, HWID Spoofer, Cloud DMA, Skin Changer and Game Accounts each follow the same announcement channel; only products affected by a given patch receive a new build.
 
-## Discord Support
+## Get help on Discord
 
 Product support is provided through Discord.
 
-Use the [Discord support channel](DISCORD_LINK_PLACEHOLDER) for assistance.
+Use [message support on Discord](DISCORD_LINK_PLACEHOLDER) for live assistance.
 
-Visit the [product support page](/support/) for support information.
+Read the [MW4 support hub](/support/) for patch notes, contact steps, and escalation paths.
 
-## Frequently Asked Questions
+## FAQ and guides
 
-### What features are included with MW4 Cheats?
+Quick answers live on the dedicated FAQ page instead of repeating the same blocks here.
 
-The product includes aimbot, triggerbot, player ESP, 2D radar, loot information and additional functions.
-
-### Are products updated after game patches?
-
-The software products receive updates after game patches.
-
-### How can I get support?
-
-Support is provided through Discord.
-
-### What other products are available?
-
-The website also features HWID Spoofer, Cloud DMA, Skin Changer and Game Accounts.
-
-Browse [all product answers](/faq/).
+Open the [full MW4 cheats FAQ](/faq/) for feature, patch, and product questions.
 
 ## Guides and Community
 
@@ -49,10 +35,10 @@ The website also publishes product-related information and discussion topics.
 - [MW4 article library](/blog/)
 - [Community discussions](/forum/)
 
-## Explore MW4 Cheats
+## Next steps
 
-View the product features and available access options.
+View feature lists, requirements, and checkout paths on the MW4 cheats product page.
 
-[See MW4 cheat details](/mw4-cheats/)
+[Open MW4 cheats product page](/mw4-cheats/)
 
-[BUY MW4 CHEATS](AFFILIATE_LINK_PLACEHOLDER)
+[Get MW4 cheats access](AFFILIATE_LINK_PLACEHOLDER)

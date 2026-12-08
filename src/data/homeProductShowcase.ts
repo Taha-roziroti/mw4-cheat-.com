@@ -19,7 +19,7 @@ export interface HomeProductShowcaseRow {
 export const HOME_PRODUCT_SHOWCASE: HomeProductShowcaseRow[] = [
   {
     id: 'mw4-cheats',
-    title: 'MW4 Cheats',
+    title: 'MW4 cheat modules',
     description:
       'PC game software with aimbot, triggerbot, player ESP, 2D radar, loot information and additional in-game visual functions.',
     href: '/mw4-cheats/',
@@ -32,7 +32,7 @@ export const HOME_PRODUCT_SHOWCASE: HomeProductShowcaseRow[] = [
   },
   {
     id: 'hwid-spoofer',
-    title: 'HWID Spoofer',
+    title: 'HWID spoofer suite',
     description:
       'Hardware identifier tooling with spoofing for disk serials, MAC addresses, GPU IDs and an included cleaner.',
     href: '/hwid-spoofer/',
@@ -45,7 +45,7 @@ export const HOME_PRODUCT_SHOWCASE: HomeProductShowcaseRow[] = [
   },
   {
     id: 'cloud-dma',
-    title: 'Cloud DMA',
+    title: 'Cloud DMA stack',
     description:
       'Infrastructure built around a Hyper-V virtual environment and an encrypted activation service for remote DMA workflows.',
     href: '/cloud-dma/',
@@ -58,7 +58,7 @@ export const HOME_PRODUCT_SHOWCASE: HomeProductShowcaseRow[] = [
   },
   {
     id: 'skin-changer',
-    title: 'Skin Changer',
+    title: 'Skin changer catalog',
     description:
       'Cosmetic customization with premium weapon skins, character outfits and rare knife variants across supported titles.',
     href: '/skin-changer-cheats/',
@@ -71,7 +71,7 @@ export const HOME_PRODUCT_SHOWCASE: HomeProductShowcaseRow[] = [
   },
   {
     id: 'game-accounts',
-    title: 'Game Accounts',
+    title: 'Ready-made accounts',
     description:
       'Ready-made gaming accounts in ranked, leveled and starter options. Inventory rotates as new stock becomes available.',
     href: '/game-accounts/',

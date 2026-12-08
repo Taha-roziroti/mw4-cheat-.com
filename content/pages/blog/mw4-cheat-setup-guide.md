@@ -31,7 +31,7 @@ The listed feature options include a custom crosshair, aim settings, player visu
 
 Product support is provided through Discord.
 
-For assistance, use the [Discord support channel](DISCORD_LINK_PLACEHOLDER).
+For assistance, use [Discord setup help](DISCORD_LINK_PLACEHOLDER).
 
 Review the [MW4 product page](/mw4-cheats/).
 

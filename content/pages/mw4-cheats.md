@@ -11,7 +11,7 @@ MW4 cheats for PC include aiming functions, player visuals, radar information an
 [IMAGE: MW4 product artwork showing gameplay-inspired visuals]
 Alt text: Modern Warfare 4 product artwork with player visual and aiming feature elements
 
-[BUY MW4 CHEATS](AFFILIATE_LINK_PLACEHOLDER)
+[Purchase MW4 cheats](AFFILIATE_LINK_PLACEHOLDER)
 
 ## Aimbot Features
 
