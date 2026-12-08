@@ -1,5 +1,7 @@
 /** Product stills for the hero carousel, feature cards, and page previews. */
 
+import { GAMEPLAY_IMAGES } from './gameplayImages';
+
 export const SHOWCASE_BASE = '/images';
 
 export interface ShowcaseShot {
@@ -12,6 +14,7 @@ export interface ShowcaseShot {
 }
 
 const PLACEHOLDER_SRC = '/images/showcase/placeholder-16x9.webp';
+const GAMEPLAY_SRC = GAMEPLAY_IMAGES.espXylo;
 
 function shot(
   src: string,
@@ -26,40 +29,56 @@ function shot(
 
 export const SHOWCASE_SHOTS: ShowcaseShot[] = [
   shot(
-    PLACEHOLDER_SRC,
+    GAMEPLAY_SRC,
     'MW4 gameplay and MW4 cheat provider showcase',
     'MW4 provider overview',
-    'Placeholder hero still for Modern Warfare 4 PC research',
-    1024,
-    576,
+    'Gameplay screenshot with ESP and radar overlays',
+    1920,
+    1080,
   ),
   shot(
-    PLACEHOLDER_SRC,
+    GAMEPLAY_IMAGES.zadeyoVisuals,
     'MW4 cheats gameplay screenshot showing product overview',
     'MW4 cheats',
-    'Placeholder product still',
-    1024,
-    576,
+    'Visuals menu with player ESP and loot settings',
+    1920,
+    1080,
   ),
   shot(
-    PLACEHOLDER_SRC,
+    GAMEPLAY_IMAGES.zadeyoAimbot,
     'Modern Warfare 4 PC gameplay guide thumbnail',
     'MW4 guides',
-    'Placeholder guide thumbnail',
-    1024,
-    646,
+    'Aimbot configuration panel screenshot',
+    1920,
+    1080,
   ),
 ];
 
-const HERO_BRAND_MARK = '/images/hero/mw4-cheat-provider-mark.png';
-const HERO_WIDE_ART = '/images/hero/mw4-cheat-provider-mark-hero-1920.webp';
+const HERO_BRAND_MARK = GAMEPLAY_IMAGES.siteMark;
+const HERO_WIDE_ART = GAMEPLAY_IMAGES.espXylo;
 
 export const HERO_SHOWCASE_SLIDES = [
   {
-    src: HERO_WIDE_ART,
-    alt: 'Modern Warfare 4 gameplay artwork for MW4 cheat software',
-    caption: 'MW4 Cheat Provider',
-    captionDesc: 'Gameplay-inspired hero artwork for PC software research',
+    src: GAMEPLAY_IMAGES.espXylo,
+    alt: 'Modern Warfare 4 gameplay with ESP overlays for MW4 cheat software',
+    caption: 'MW4 gameplay',
+    captionDesc: 'In-match ESP and targeting example',
+    width: 1920,
+    height: 1080,
+  },
+  {
+    src: GAMEPLAY_IMAGES.zadeyoVisuals,
+    alt: 'MW4 cheat visuals menu showing player ESP and loot toggles',
+    caption: 'Visuals menu',
+    captionDesc: 'Player ESP, loot, and radar settings',
+    width: 1920,
+    height: 1080,
+  },
+  {
+    src: GAMEPLAY_IMAGES.zadeyoAimbot,
+    alt: 'MW4 aimbot settings menu with smoothing and FOV controls',
+    caption: 'Aimbot menu',
+    captionDesc: 'Aim keys, bones, and FOV configuration',
     width: 1920,
     height: 1080,
   },

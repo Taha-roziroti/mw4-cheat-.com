@@ -5,7 +5,7 @@ import sharp from 'sharp';
 const root = process.cwd();
 /** Only native master widths. Do not emit 320–960 crops (they look soft when scaled up). */
 const widths = [1920, 2560, 3840];
-const dirs = ['public/images/showcase', 'public/images/hero'];
+const dirs = ['public/images/showcase', 'public/images/hero', 'public/images/gameplay'];
 
 /** Cloudflare Pages sets CF_PAGES=1; skip heavy sharp pass when variants are already committed. */
 const skipOnCi =
@@ -50,7 +50,10 @@ async function optimizeDir(relativeDir, { pngOnly = true } = {}) {
 }
 
 for (const dir of dirs) {
-  const pngOnly = dir !== 'public/images/showcase' && dir !== 'public/images/hero';
+  const pngOnly =
+    dir !== 'public/images/showcase' &&
+    dir !== 'public/images/hero' &&
+    dir !== 'public/images/gameplay';
   await optimizeDir(dir, { pngOnly });
 }
 
