@@ -47,8 +47,7 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
   }
 
   if (
-    path === '/mw4-cheats/' ||
-    path === '/best-mw4-cheats/'
+    path === '/mw4-cheats/'
   ) {
     item.priority = 0.9;
     item.changefreq = 'weekly';

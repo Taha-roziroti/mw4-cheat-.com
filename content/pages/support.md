@@ -34,7 +34,7 @@ Software builds are refreshed after game patches when the relevant product is af
 
 1. Watch the [Discord patch announcement feed](DISCORD_LINK_PLACEHOLDER) for downtime windows and go-live notes.
 2. When an update is posted, pull the latest build through the same delivery method tied to your order.
-3. For MW4-specific release timing, see the home page patch updates section and the [community forum](/forum/) troubleshooting threads.
+3. For MW4-specific release timing, see the home page patch updates section and the [troubleshooting thread](/forum/mw4-cheat-troubleshooting/) on the help center.
 
 ## Frequently Asked Questions
 

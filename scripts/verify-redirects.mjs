@@ -42,7 +42,7 @@ for (const [snippet, label] of ASTRO_REDIRECTS) {
   }
 }
 
-const protectedCanonicals = ['/', '/mw4-cheats/', '/best-mw4-cheats/', '/blog/', '/faq/', '/forum/'];
+const protectedCanonicals = ['/', '/mw4-cheats/', '/faq/'];
 for (const canonical of protectedCanonicals) {
   if (astroConfig.includes(`'${canonical}':`)) {
     errors.push(`astro.config.mjs must not redirect the canonical ${canonical} page`);

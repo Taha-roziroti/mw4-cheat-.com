@@ -1,10 +1,8 @@
 ---
-title: "MW4 Cheats FAQ | Features and Product Support"
-description: "Find answers about MW4 cheats, product features, HWID spoofing, Cloud DMA, Skin Changer, game accounts and support."
+title: "MW4 Help Center | FAQ, Guides and Community"
+description: "MW4 cheat FAQ, setup guides, ESP explainers, and community threads for compatibility, detection, and troubleshooting."
 slug: "/faq/"
 ---
-
-# MW4 Cheats FAQ
 
 Find answers about the products, their listed features, access options, patch updates and Discord support.
 

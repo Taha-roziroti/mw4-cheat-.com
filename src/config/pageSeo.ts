@@ -38,16 +38,6 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     description:
       'Explore ready-made game accounts in ranked, leveled and starter categories with secure credential handoff after checkout.',
   },
-  '/best-mw4-cheats/': {
-    title: 'Best MW4 Cheats | Feature Information',
-    description:
-      'Review the listed MW4 aiming, player ESP, radar and DMZ loot features while researching MW4 cheat products.',
-  },
-  '/blog/': {
-    title: 'MW4 Cheat Guides and Tutorials | Blog',
-    description:
-      'Read MW4 cheat guides covering product features, player ESP, setup information and RICOCHET-related topics.',
-  },
   '/blog/mw4-cheat-features/': {
     title: 'MW4 Cheat Features Explained | Aimbot and ESP',
     description:
@@ -67,11 +57,6 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     title: 'How RICOCHET Detects Cheats | MW4 Guide',
     description: 'Read information about RICOCHET anti-cheat and Modern Warfare cheat detection.',
   },
-  '/forum/': {
-    title: 'MW4 Cheat Community | Discussions',
-    description:
-      'Explore MW4 cheat community discussions covering features, detection topics, compatibility and troubleshooting.',
-  },
   '/forum/mw4-cheat-compatibility/': {
     title: 'MW4 Cheats Compatibility | Community Discussion',
     description:
@@ -88,9 +73,9 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
       'Discuss MW4 cheats not working, software questions, patch updates and product troubleshooting topics.',
   },
   '/faq/': {
-    title: 'MW4 Cheats FAQ | Features and Product Support',
+    title: 'MW4 Help Center | FAQ, Guides and Community',
     description:
-      'Find answers about MW4 cheats, product features, HWID spoofing, Cloud DMA, Skin Changer, game accounts and support.',
+      'MW4 cheat FAQ, setup guides, ESP explainers, and community threads for compatibility, detection, and troubleshooting.',
   },
   '/support/': {
     title: 'Product Support | Discord Assistance',

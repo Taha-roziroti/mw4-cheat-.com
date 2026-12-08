@@ -1,0 +1,125 @@
+---
+import '../styles/blog-pages.css';
+import '../styles/content-markdown.css';
+import '../styles/help-hub.css';
+import { render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import BlogCard from './BlogCard.astro';
+import { blogPosts } from '../data/blog/posts';
+import { forumPosts } from '../data/forum';
+import { getPageSeoEntry } from '../config/pageSeo';
+import { loadContentPage } from '../utils/loadContentPage';
+import { injectAffiliateLinksInEntry } from '../utils/affiliateLinks';
+import { breadcrumbSchema, collectionPageSchema, faqPageSchemaFromPairs, webPageSchema } from '../utils/schema';
+import { faqItemsFromMarkdown, faqItemsFromNumberedHeadings } from '../utils/markdownFaq';
+import { ogImageForPath } from '../data/site';
+
+const seo = getPageSeoEntry('/faq/')!;
+const entry = await loadContentPage('/faq/');
+const data = entry.data as { title: string; description: string; slug: string };
+const { Content } = await render(injectAffiliateLinksInEntry(entry, '/faq/'));
+
+const numberedFaqs = faqItemsFromNumberedHeadings(entry.body);
+const pageFaqs = numberedFaqs.length ? numberedFaqs : faqItemsFromMarkdown(entry.body);
+
+const featured = blogPosts.find((p) => p.featured) ?? blogPosts[0];
+const rest = blogPosts.filter((p) => p.slug !== featured?.slug);
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Help center', path: '/faq/' },
+];
+
+const jsonLd = [
+  webPageSchema({ name: data.title, description: data.description, url: '/faq/' }),
+  collectionPageSchema({ name: data.title, description: data.description, url: '/faq/' }),
+  breadcrumbSchema(breadcrumbs),
+  ...(pageFaqs.length >= 2 ? [faqPageSchemaFromPairs(pageFaqs)] : []),
+];
+---
+
+<BaseLayout title={seo.title} description={seo.description} ogImage={ogImageForPath('/faq/')} jsonLd={jsonLd}>
+  <section class="border-b border-border bg-muted/20 py-10 md:py-12">
+    <div class="mx-auto max-w-6xl px-5">
+      <Breadcrumbs items={breadcrumbs} />
+      <header class="mt-8 max-w-3xl">
+        <h1 class="m-0 font-[family-name:var(--font-heading)] text-4xl font-normal leading-tight tracking-tight text-foreground md:text-5xl">
+          MW4 help center
+        </h1>
+        <p class="mt-4 text-base leading-relaxed text-muted-foreground md:text-lg">
+          FAQ answers, cheat guides, and community threads in one place. Article and discussion pages stay linked below for full depth.
+        </p>
+      </header>
+
+      <nav class="help-hub__subnav mt-8" aria-label="Help sections">
+        <a href="#help-answers">FAQ answers</a>
+        <a href="#help-guides">Guides</a>
+        <a href="#help-community">Community</a>
+      </nav>
+    </div>
+  </section>
+
+  <div class="mx-auto max-w-6xl px-5 py-10 md:py-14">
+    <section id="help-answers" class="help-hub__section" aria-labelledby="help-answers-title">
+      <h2 id="help-answers-title" class="help-hub__section-title">FAQ answers</h2>
+      <p class="help-hub__section-lead">
+        Product features, patch updates, support channels, and catalog questions consolidated from the MW4 FAQ.
+      </p>
+      <article class="content-markdown faq-page-shell max-w-3xl" data-content-body>
+        <Content />
+      </article>
+    </section>
+
+    <section id="help-guides" class="help-hub__section" aria-labelledby="help-guides-title">
+      <h2 id="help-guides-title" class="help-hub__section-title">Guides & tutorials</h2>
+      <p class="help-hub__section-lead">
+        Long-form articles on features, ESP, setup, and anti-cheat background. Filters and sorting work the same as the former blog index.
+      </p>
+      {featured ? <BlogCard post={featured} layout="featured" eager /> : null}
+      <div id="blog-grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-reveal-stagger>
+        {rest.map((post, i) => (
+          <BlogCard post={post} index={i} showDate />
+        ))}
+      </div>
+      <p id="blog-empty" class="mt-8 hidden text-center text-muted-foreground">
+        No articles match this filter yet.
+      </p>
+    </section>
+
+    <section id="help-community" class="help-hub__section" aria-labelledby="help-community-title">
+      <h2 id="help-community-title" class="help-hub__section-title">Community discussions</h2>
+      <p class="help-hub__section-lead">
+        Compatibility, detection, and troubleshooting threads. Open a topic for votes and comments on the dedicated thread page.
+      </p>
+      <div class="help-hub__forum-grid">
+        {forumPosts.map((post) => (
+          <a href={post.sourcePath ?? `/forum/${post.slug}/`} class="help-hub__forum-card">
+            <span class="help-hub__forum-meta">{post.flair ?? post.category} · {post.commentsCount} comments</span>
+            <h3>{post.title}</h3>
+            <p>{post.excerpt}</p>
+            <span class="help-hub__forum-meta text-primary">Open discussion thread</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+
+  <script>
+    import { initBlogIndexFilters } from '../scripts/blog-index';
+    initBlogIndexFilters('No articles match this filter yet.');
+
+    const scrollToHash = () => {
+      const id = window.location.hash.replace(/^#/, '');
+      if (!id) return;
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', scrollToHash);
+    } else {
+      scrollToHash();
+    }
+    window.addEventListener('hashchange', scrollToHash);
+  </script>
+</BaseLayout>

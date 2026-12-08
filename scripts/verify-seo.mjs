@@ -19,7 +19,7 @@ const TITLE_MAX = 60;
 const DESC_MIN = 70;
 const DESC_MAX = 155;
 const MIN_ARTICLE_WORDS = 40;
-const WORD_COUNT_SKIP = new Set(['/', '/faq/', '/about/', '/forum/', '/support/']);
+const WORD_COUNT_SKIP = new Set(['/', '/faq/', '/about/', '/support/']);
 
 function articleWordCount(html) {
   const chunk =

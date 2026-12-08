@@ -15,8 +15,12 @@
 /cheats/pro/ / 301
 /cheats/elite / 301
 /cheats/elite/ / 301
-/cheats/compare /best-mw4-cheats/ 301
-/cheats/compare/ /best-mw4-cheats/ 301
+/cheats/compare /mw4-cheats/ 301
+/cheats/compare/ /mw4-cheats/ 301
+/best-mw4-cheats /mw4-cheats/ 301
+/best-mw4-cheats/ /mw4-cheats/ 301
+/blog/ /faq/ 301
+/forum/ /faq/ 301
 /guides/system-requirements /blog/mw4-cheat-setup-guide/ 301
 /guides/system-requirements/ /blog/mw4-cheat-setup-guide/ 301
 /system-requirements /blog/mw4-cheat-setup-guide/ 301
@@ -56,8 +60,8 @@
 /feature-b/ /blog/mw4-cheat-features/ 301
 /requirements /blog/mw4-cheat-setup-guide/ 301
 /requirements/ /blog/mw4-cheat-setup-guide/ 301
-/trainer-alternatives /best-mw4-cheats/ 301
-/trainer-alternatives/ /best-mw4-cheats/ 301
+/trainer-alternatives /mw4-cheats/ 301
+/trainer-alternatives/ /mw4-cheats/ 301
 /buy-mw4-cheats /mw4-cheats/ 301
 /buy-mw4-cheats/ /mw4-cheats/ 301
 /buy-mw4-cheat /mw4-cheats/ 301

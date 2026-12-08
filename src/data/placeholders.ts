@@ -18,7 +18,7 @@ export const PLACEHOLDER_COPY = {
 export const MW4_ROUTES = {
   home: '/',
   cheats: '/mw4-cheats/',
-  compare: '/best-mw4-cheats/',
+  compare: '/mw4-cheats/',
   blog: '/blog/',
   faq: '/faq/',
   forum: '/forum/',

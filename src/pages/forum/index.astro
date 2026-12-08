@@ -1,12 +1,3 @@
 ---
-import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+return Astro.redirect('/faq/', 301);
 ---
-
-<MarkdownSeoPage
-  id="/forum/"
-  breadcrumbs={[
-    { name: 'Home', path: '/' },
-    { name: 'Forum', path: '/forum/' },
-  ]}
-  useProductShell={false}
-/>

@@ -26,14 +26,14 @@ Read the [MW4 support hub](/support/) for patch notes, contact steps, and escala
 
 Quick answers live on the dedicated FAQ page instead of repeating the same blocks here.
 
-Open the [full MW4 cheats FAQ](/faq/) for feature, patch, and product questions.
+Browse the [MW4 help center](/faq/) for FAQ answers, guides, and community threads.
 
 ## Guides and Community
 
 The website also publishes product-related information and discussion topics.
 
-- [MW4 article library](/blog/)
-- [Community discussions](/forum/)
+- [MW4 setup and feature guides](/faq/#help-guides)
+- [Community discussion threads](/faq/#help-community)
 
 ## Next steps
 
