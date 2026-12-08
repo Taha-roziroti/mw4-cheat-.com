@@ -1,0 +1,58 @@
+---
+import ResponsiveImage from './ResponsiveImage.astro';
+import { HOME_PRODUCT_SHOWCASE } from '../data/homeProductShowcase';
+import { HERO_IMAGE_SIZES, HERO_IMAGE_WIDTHS } from '../utils/responsiveImage';
+import '../styles/home-product-showcase.css';
+---
+
+<section
+  class="home-product-showcase border-t border-border bg-background py-12 md:py-16"
+  id="product-overview"
+  aria-labelledby="product-overview-heading"
+>
+  <div class="home-product-showcase__inner mx-auto max-w-6xl px-5">
+    <header class="home-product-showcase__intro">
+      <h2 id="product-overview-heading" class="home-product-showcase__title">Product overview</h2>
+      <p class="home-product-showcase__lead">
+        Compare each catalog line with a visual preview, then open the product page for feature lists and checkout options.
+      </p>
+    </header>
+
+    <ul class="home-product-showcase__list m-0 list-none p-0">
+      {
+        HOME_PRODUCT_SHOWCASE.map((row, index) => (
+          <li
+            class:list={[
+              'home-product-showcase__row',
+              index % 2 === 1 && 'home-product-showcase__row--reverse',
+            ]}
+          >
+            <div class="home-product-showcase__media">
+              <figure class="home-product-showcase__figure">
+                <ResponsiveImage
+                  src={row.image}
+                  alt={row.alt}
+                  width={row.width}
+                  height={row.height}
+                  widths={HERO_IMAGE_WIDTHS}
+                  sizes={HERO_IMAGE_SIZES}
+                  direct={row.direct}
+                  loading={index === 0 ? 'eager' : 'lazy'}
+                  fetchPriority={index === 0 ? 'high' : undefined}
+                  class="home-product-showcase__img"
+                />
+              </figure>
+            </div>
+            <div class="home-product-showcase__copy">
+              <h3 class="home-product-showcase__row-title">{row.title}</h3>
+              <p class="home-product-showcase__row-text">{row.description}</p>
+              <a href={row.href} class="home-product-showcase__link">
+                {row.linkLabel}
+              </a>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

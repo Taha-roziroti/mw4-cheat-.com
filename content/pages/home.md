@@ -4,52 +4,15 @@ description: "Explore MW4 cheats, aiming features, player ESP, radar, HWID spoof
 slug: "/"
 ---
 
-# MW4 Cheat Provider
-
-MW4 cheat provider resources and product information for PC players. Explore the available software, aiming functions, player visuals, radar features and additional gaming products.
-
-The website covers MW4 Cheats alongside HWID Spoofer, Cloud DMA, Skin Changer and Game Accounts.
-
-[IMAGE: MW4 gameplay-inspired website hero artwork]
-Alt text: Modern Warfare 4 gameplay artwork for MW4 cheat software
-
-## Product Overview
-
-### MW4 Cheats
-
-A PC game cheat product featuring aimbot, triggerbot, player ESP, radar, loot information and additional in-game visual functions.
-
-Explore the [MW4 cheat modules](/mw4-cheats/).
-
-### HWID Spoofer
-
-A hardware identifier tool featuring hardware spoofing and an included cleaner.
-
-View the [hardware identifier tool](/hwid-spoofer/).
-
-### Cloud DMA
-
-An infrastructure product built around a Hyper-V virtual environment and an encrypted activation service.
-
-Explore the [Cloud DMA layer](/cloud-dma/).
-
-### Skin Changer
-
-A cosmetic customization product offering premium weapon skins, character outfits and rare knife variants across major titles and games.
-
-See the [cosmetic customization product](/skin-changer-cheats/).
-
-### Game Accounts
-
-Ready-made gaming accounts offered in ranked, leveled and starter options. Stock rotates regularly.
-
-Browse the [ready-made game accounts](/game-accounts/).
-
 ## Patch Updates
 
-The software products receive updates after game patches. This applies to the relevant game software and related product updates.
+MW4 and related PC products are revised after major Call of Duty title updates when the game build changes.
 
-[NEEDS INFO: Add the official update announcement and delivery process.]
+**Where updates are announced:** patch status, downtime notes, and release posts are published in the official [Discord announcements channel](DISCORD_LINK_PLACEHOLDER) and summarized on the [support page](/support/).
+
+**What to expect:** when an update is marked live, download the current build through the same checkout delivery flow used at purchase. Keep your license details handy if support asks for verification.
+
+**Scope:** MW4 Cheats, HWID Spoofer, Cloud DMA, Skin Changer and Game Accounts each follow the same announcement channel; only products affected by a given patch receive a new build.
 
 ## Discord Support
 

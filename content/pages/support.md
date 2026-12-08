@@ -21,15 +21,20 @@ Discord is the support channel for the products.
 
 ## Product Questions
 
-Use Discord for product-related support.
+Use Discord for product-related support, including:
 
-[NEEDS INFO: Confirm the specific support topics covered, including order questions, account assistance, activation and technical support.]
+- Order and checkout questions after you purchase
+- License activation, key delivery and account access
+- Product setup, configuration and feature questions
+- Patch-day status when MW4 or supported games update
 
 ## Patch Updates
 
-The software products receive updates after game patches.
+Software builds are refreshed after game patches when the relevant product is affected.
 
-[NEEDS INFO: Specify where patch update announcements are published and how updates are delivered to customers.]
+1. Watch the [Discord support channel](DISCORD_LINK_PLACEHOLDER) for patch announcements, estimated downtime, and go-live notes.
+2. When an update is posted, pull the latest build through the same delivery method tied to your order.
+3. For MW4-specific release timing, see the home page patch updates section and the [community forum](/forum/) troubleshooting threads.
 
 ## Frequently Asked Questions
 

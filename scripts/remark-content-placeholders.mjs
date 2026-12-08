@@ -29,7 +29,7 @@ export function remarkContentPlaceholders() {
         isHome &&
         alt === 'Modern Warfare 4 gameplay artwork for MW4 cheat software'
       ) {
-        src = '/images/hero/mw4-cheat-provider-mark.png';
+        src = '/images/hero/mw4-cheat-provider-mark-hero-1920.webp';
       }
 
       parent.children.splice(index, 2, {

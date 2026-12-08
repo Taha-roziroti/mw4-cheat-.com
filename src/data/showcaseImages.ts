@@ -52,19 +52,20 @@ export const SHOWCASE_SHOTS: ShowcaseShot[] = [
 ];
 
 const HERO_BRAND_MARK = '/images/hero/mw4-cheat-provider-mark.png';
+const HERO_WIDE_ART = '/images/hero/mw4-cheat-provider-mark-hero-1920.webp';
 
 export const HERO_SHOWCASE_SLIDES = [
   {
-    src: HERO_BRAND_MARK,
-    alt: 'Golden brush-style character on a black square background',
+    src: HERO_WIDE_ART,
+    alt: 'Modern Warfare 4 gameplay artwork for MW4 cheat software',
     caption: 'MW4 Cheat Provider',
-    captionDesc: 'Site mark used in the hero carousel',
-    width: 225,
-    height: 225,
+    captionDesc: 'Gameplay-inspired hero artwork for PC software research',
+    width: 1920,
+    height: 1080,
   },
 ] as const;
 
 export const PRIMARY_SHOWCASE_IMAGE = SHOWCASE_SHOTS[0]!.src;
 
 export const HERO_SECTION_BACKGROUND = HERO_BRAND_MARK;
-export const HERO_SECTION_LCP_PRELOAD = '/images/hero/mw4-cheat-provider-mark-1920.webp';
+export const HERO_SECTION_LCP_PRELOAD = HERO_WIDE_ART;

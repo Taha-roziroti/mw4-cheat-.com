@@ -118,6 +118,23 @@ html::-webkit-scrollbar,
   padding-bottom: 4.5rem;
 }
 
+#hero .hero-page-title {
+  font-family: var(--font-heading, ui-sans-serif, system-ui, sans-serif);
+  font-size: clamp(2.75rem, 7vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.03em;
+  text-wrap: balance;
+}
+
+#hero .hero-page-lead {
+  margin: 0;
+  font-size: clamp(1.0625rem, 2vw, 1.25rem);
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--foreground);
+}
+
 @media (min-width: 768px) {
   #hero {
     padding-top: calc(var(--floating-nav-clearance) + 4rem);

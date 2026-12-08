@@ -1,0 +1,109 @@
+.home-product-showcase__intro {
+  max-width: 40rem;
+  margin-bottom: 2.5rem;
+}
+
+.home-product-showcase__title {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-heading, ui-sans-serif, system-ui, sans-serif);
+  font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+  color: var(--foreground);
+}
+
+.home-product-showcase__lead {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--muted-foreground);
+}
+
+.home-product-showcase__list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.75rem;
+}
+
+@media (min-width: 768px) {
+  .home-product-showcase__list {
+    gap: 3.25rem;
+  }
+}
+
+.home-product-showcase__row {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .home-product-showcase__row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2rem 2.5rem;
+  }
+
+  .home-product-showcase__row--reverse .home-product-showcase__media {
+    order: 2;
+  }
+
+  .home-product-showcase__row--reverse .home-product-showcase__copy {
+    order: 1;
+  }
+}
+
+.home-product-showcase__figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--muted) 30%, transparent);
+  box-shadow: 0 12px 40px color-mix(in oklab, #000 22%, transparent);
+}
+
+.home-product-showcase__img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  background: #000;
+}
+
+.home-product-showcase__copy {
+  min-width: 0;
+}
+
+.home-product-showcase__row-title {
+  margin: 0 0 0.65rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--foreground);
+}
+
+.home-product-showcase__row-text {
+  margin: 0 0 1rem;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+}
+
+.home-product-showcase__link {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dark .home-product-showcase__link {
+  color: var(--cod-accent-hover);
+}
+
+.home-product-showcase__link:hover {
+  text-decoration-thickness: 2px;
+}
