@@ -297,11 +297,13 @@ a.nav-link[data-nav-link] .icon-app {
 }
 
 /* Primary header nav: never wrap link labels (all pages share one Header). */
-[data-floating-nav] nav[aria-label='Primary'] {
+[data-floating-nav] nav[aria-label='Primary'],
+[data-floating-nav] nav[aria-label='Mobile primary'] {
   flex-wrap: nowrap;
 }
 
-[data-floating-nav] nav[aria-label='Primary'] a.nav-link[data-nav-link] {
+[data-floating-nav] a.nav-link[data-nav-link],
+[data-floating-nav] .site-header__menu-link[data-nav-link] {
   white-space: nowrap;
   word-break: keep-all;
   overflow-wrap: normal;

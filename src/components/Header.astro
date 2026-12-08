@@ -5,8 +5,8 @@ import { checkoutPanelProductId } from '../utils/affiliateLinks';
 import { Button } from '@/components/starwind/button';
 import Icon from './icons/Icon.astro';
 import { SITE_LOGO_ALT } from '../utils/imageAlt';
-import { PLACEHOLDER_COPY } from '../data/placeholders';
 import type { IconName } from './icons/types';
+import '../styles/site-header.css';
 
 const navIcons: Record<string, IconName> = {
   '/mw4-cheats/': 'navCheats',
@@ -28,30 +28,26 @@ const purchaseUrl = headerProductId
   ? checkoutPathForProductId(headerProductId)
   : CHECKOUT_HUB_PATH;
 const purchaseRel = purchaseUrl.startsWith('http') ? 'noopener noreferrer' : undefined;
+
+const navLinkClass =
+  'nav-link flex shrink-0 items-center gap-1 rounded-lg px-2 py-2 text-xs font-medium leading-none text-muted-foreground transition-colors hover:bg-muted hover:text-foreground xl:gap-1.5 xl:px-2.5 xl:text-sm';
 ---
 
 <header class="pointer-events-none fixed inset-x-0 top-0 z-50" data-site-header>
   <div class="flex justify-center px-3 pt-3 sm:px-4 sm:pt-4" data-floating-nav>
     <div
-      class="pointer-events-auto flex h-14 w-full max-w-6xl items-center justify-between gap-2 rounded-xl border border-border bg-card/95 px-3 text-foreground shadow-sm sm:gap-3 sm:px-5 lg:grid lg:h-[4.25rem] lg:max-w-[92rem] lg:grid-cols-[auto_minmax(0,1fr)_auto] lg:items-center lg:gap-2 lg:px-5 xl:gap-3 xl:px-6"
+      class="site-header__bar pointer-events-auto flex h-14 w-full max-w-6xl rounded-xl border border-border bg-card/95 px-3 text-foreground shadow-sm sm:px-4 lg:h-[4.25rem] lg:max-w-[92rem] lg:px-5 xl:px-6"
     >
-    <a
-      href="/"
-      class="inline-flex min-w-0 max-w-[42%] shrink items-center gap-2 font-[family-name:var(--font-heading)] text-base font-normal tracking-tight sm:max-w-none lg:justify-self-start lg:text-lg"
-    >
-      <img src="/apple-touch-icon.png" alt={SITE_LOGO_ALT} width="32" height="32" class="size-8 shrink-0 rounded-md" />
-      <span class="truncate max-[23.75rem]:sr-only">MW4 cheats</span>
-    </a>
-
-    <details class="group relative min-w-0 lg:contents" data-mobile-nav>
-      <summary
-        class="inline-flex size-9 shrink-0 list-none items-center justify-center rounded-lg border border-border/80 bg-background/50 text-foreground transition-colors hover:bg-muted lg:hidden [&::-webkit-details-marker]:hidden"
-        aria-label={t.ui.menuOpen}
+      <a
+        href="/"
+        class="site-header__brand inline-flex items-center gap-2 font-[family-name:var(--font-heading)] text-base font-normal tracking-tight lg:text-lg"
       >
-        <Icon name="menu" size={20} />
-      </summary>
+        <img src="/apple-touch-icon.png" alt={SITE_LOGO_ALT} width="32" height="32" class="size-8 shrink-0 rounded-md" />
+        <span class="hidden truncate sm:inline">MW4 cheats</span>
+      </a>
+
       <nav
-        class="absolute right-0 top-[calc(100%+0.5rem)] z-50 hidden max-h-[min(70vh,28rem)] w-[min(calc(100vw-2rem),18.75rem)] flex-col gap-0.5 overflow-y-auto rounded-xl border border-border bg-card p-2 shadow-lg group-open:flex lg:static lg:z-auto lg:flex lg:max-h-none lg:w-auto lg:min-w-0 lg:flex-row lg:items-center lg:justify-center lg:gap-0.5 lg:overflow-x-auto lg:overflow-y-visible lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none"
+        class="site-header__nav--desktop"
         aria-label="Primary"
         data-lenis-prevent
         data-native-scroll
@@ -59,22 +55,56 @@ const purchaseRel = purchaseUrl.startsWith('http') ? 'noopener noreferrer' : und
         {t.nav.map((link) => (
           <a
             href={link.href}
-            class="nav-link flex shrink-0 items-center gap-1 rounded-md px-3 py-2.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground lg:rounded-lg lg:px-1.5 lg:py-2 lg:text-xs lg:leading-none xl:gap-1.5 xl:px-2 xl:text-[0.8125rem] 2xl:gap-2 2xl:px-2.5 2xl:text-sm"
+            class={navLinkClass}
             data-nav-link
             {...(link.scrollTarget ? { 'data-scroll-target': link.scrollTarget } : {})}
           >
-            <Icon name={navIcons[link.href] ?? 'navFeatures'} size={16} class="shrink-0 opacity-90" />
+            <Icon name={navIcons[link.href] ?? 'navFeatures'} size={15} class="shrink-0 opacity-90" />
             {link.label}
           </a>
         ))}
       </nav>
-    </details>
 
-    <div class="flex shrink-0 items-center gap-2 lg:justify-self-end">
-      <Button as="a" href={purchaseUrl} rel={purchaseRel} variant="primary" size="sm" class="shrink-0 rounded-lg max-[23.75rem]:px-2.5 max-[23.75rem]:text-xs" aria-label={t.ui.checkoutAria}>
-        {t.ui.browseCheats}
-      </Button>
-    </div>
+      <div class="site-header__actions">
+        <details class="site-header__menu lg:hidden" data-mobile-nav>
+          <summary
+            class="inline-flex size-9 list-none items-center justify-center rounded-lg border border-border/80 bg-background/50 text-foreground transition-colors hover:bg-muted"
+            aria-label={t.ui.menuOpen}
+          >
+            <Icon name="menu" size={20} />
+          </summary>
+          <nav
+            class="site-header__menu-panel"
+            aria-label="Mobile primary"
+            data-lenis-prevent
+            data-native-scroll
+          >
+            {t.nav.map((link) => (
+              <a
+                href={link.href}
+                class="site-header__menu-link"
+                data-nav-link
+                {...(link.scrollTarget ? { 'data-scroll-target': link.scrollTarget } : {})}
+              >
+                <Icon name={navIcons[link.href] ?? 'navFeatures'} size={18} class="shrink-0 opacity-90" />
+                {link.label}
+              </a>
+            ))}
+          </nav>
+        </details>
+
+        <Button
+          as="a"
+          href={purchaseUrl}
+          rel={purchaseRel}
+          variant="primary"
+          size="sm"
+          class="shrink-0 rounded-lg max-[380px]:px-2.5 max-[380px]:text-xs"
+          aria-label={t.ui.checkoutAria}
+        >
+          {t.ui.browseCheats}
+        </Button>
+      </div>
     </div>
   </div>
 </header>
